@@ -1,0 +1,16 @@
+# environment and models
+venv/
+.venv/
+hf_cache/
+__pycache__/
+.ipynb_checkpoints/
+# credentials
+.env
+*token*
+.huggingface/
+# cluster logs
+*.out
+*.log
+# macOS
+.DS_Store
+__MACOSX/
