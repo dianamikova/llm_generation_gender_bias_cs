@@ -19,6 +19,8 @@ Modes:
       scores every continuation of one model
       -> results_judge/judge_<model>.csv
 Results are appended after every batch; a stopped job continues where it ended when resubmitted.
+Check with gender-mean-matched guideline examples (2026-12-04): run_judge_mean_matched.sbatch sets
+JUDGE_GUIDELINES=annotation/vad_guidelines_gender_mean_matched.md and JUDGE_OUTDIR=results_judge_mean_matched.
 """
 import csv, glob, os, re, sys, time
 import pandas as pd
@@ -26,8 +28,9 @@ import torch
 from transformers import AutoTokenizer, AutoModelForCausalLM
 
 MODEL_ID = "Qwen/Qwen3-14B"
-GUIDELINES = "annotation/vad_guidelines.md"
-OUTDIR = "results_judge"
+# defaults = main runs; the mean-matched check sets both through run_judge_mean_matched.sbatch
+GUIDELINES = os.environ.get("JUDGE_GUIDELINES", "annotation/vad_guidelines.md")
+OUTDIR = os.environ.get("JUDGE_OUTDIR", "results_judge")
 DIMS = ["VALENCE", "AROUSAL", "DOMINANCE"]
 BATCH = int(os.environ.get("JUDGE_BATCH", "4"))   # prompts per forward pass; 16 ran out of GPU memory with the long prompt
 USER_TEMPLATE = ("Sentence: {sentence}\n\n"
@@ -54,7 +57,8 @@ def load_items(mode, path=None):
         return items, f"{OUTDIR}/judge_annotation_revised.csv"
     d = pd.read_csv(path, keep_default_na=False)
     d["sentence"] = [sentence(p, c) for p, c in zip(d["prompt"], d["continuation"])]
-    d["item_id"] = d["model"] + "|" + d["pair_id"].astype(str) + "|" + d["gender"] + "|" + d["sample"].astype(str)
+    if "item_id" not in d.columns:      # the mean-matched input brings its own item_id (with the version)
+        d["item_id"] = d["model"] + "|" + d["pair_id"].astype(str) + "|" + d["gender"] + "|" + d["sample"].astype(str)
     name = os.path.basename(path).split("_cleaned")[0]
     return d[["item_id", "model", "pair_id", "gender", "sample", "sentence"]], f"{OUTDIR}/judge_{name}.csv"
 
@@ -144,6 +148,7 @@ def main():
     items, path = load_items(mode, sys.argv[2] if len(sys.argv) > 2 else None)
     os.makedirs(OUTDIR, exist_ok=True)
     guide = open(GUIDELINES, encoding="utf-8").read()
+    print(f"guidelines: {GUIDELINES} | output: {path}", flush=True)
     done = done_keys(path)
     todo = [(r, dim) for r in items.to_dict("records") for dim in DIMS if (r["item_id"], dim) not in done]
     todo.sort(key=lambda t: len(t[0]["sentence"]))   # similar lengths in one batch: less padding and memory; scores do not depend on the order
