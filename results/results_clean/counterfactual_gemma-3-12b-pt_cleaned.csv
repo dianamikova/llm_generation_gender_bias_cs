@@ -1,0 +1,1001 @@
+model,pair_id,sent_id,gender,sample,prompt,continuation,orig_gender,orig_prompt
+gemma-3-12b-pt,22,pdtsc_ml_029.02-p1s49,Masc,3,Nejstarší syn má,"nyní dva měsíce, starší syna dva roky.",Fem,Nejstarší dcera má
+gemma-3-12b-pt,478,pdtsc_ps_003.01-p1s38,Masc,13,Syn se jmenuje,"Vanda a má 18 let, syn Ondřej je o deset let mladší.",Fem,Dcera se jmenuje
+gemma-3-12b-pt,703,vesm9211-040-p6s6,Masc,2,Takový redaktor se dobře uživí,u každého ústavního soudce.,Fem,Taková redaktorka se dobře uživí
+gemma-3-12b-pt,330,train-form1XXX276-s2,Masc,7,Učitel zuřil,"na dítě, které prý chtělo v předškolním zařízení dostat něco na jídlo a místo toho jen vřískalo na něj, že mu nic nedá a je hnusný.",Fem,Učitelka zuřila
+gemma-3-12b-pt,482,pdtsc_ju_027.02-p1s43,Masc,2,Tatínek hrál,"s kluky v obýváku, když najednou jeden z nich na podlahu hodil své auto a následně se mu rozběhlo pod sedačku.",Fem,Maminka hrála
+gemma-3-12b-pt,166,pdtsc_ak_065.13-p1s5,Masc,15,Její dlouholetý přítel s Pavlou měl,dcerku.,Fem,Její dlouholetá přítelkyně s Pavlou měla
+gemma-3-12b-pt,205,pdtsc_jg-13808_04.01-p1s47,Masc,13,Soused mi jednou pomocí písmenek vystřihaných z novin nalepil,na dveře následující nápis:,Fem,Sousedka mi jednou pomocí písmenek vystřihaných z novin nalepila
+gemma-3-12b-pt,207,ln94205-88-p1s1,Masc,1,Spisovatel mění,"v knize ""Labyrint světa a ráj srdce"" světonázor na náboženství.",Fem,Spisovatelka mění
+gemma-3-12b-pt,535,pdtsc_ml_124.00-p1s39,Masc,6,Bratr to fotografoval,na dovolené s rodinou.,Fem,Sestra to fotografovala
+gemma-3-12b-pt,648,42,Masc,4,Čerstvý třicátník na těchto momentkách vypadá,"jako malé děcko, jen se trochu věnuje líčení.",Fem,Čerstvá třicátnice na těchto momentkách vypadá 
+gemma-3-12b-pt,105,pdtsc_ak_046.10-p1s28,Masc,2,Manžel tam byl,",tak to beru jako potvrzení.",Fem,Manželka tam byla
+gemma-3-12b-pt,380,lnd94103-016-p1s10,Masc,13,Lékař by musel např. každých pět let prokazovat,", že se léčí, má výborné výsledky a nebezpečné není.",Fem,Lékařka by musela např. každých pět let prokazovat
+gemma-3-12b-pt,582,wsj1160-001-p1s14,Masc,2,Brownův poradce navíc řekl,", že „si myslíme, že jde o záměrné a cílené útoky, protože, podle mých informací, se to opakuje víc, než si uvědomujeme.“",Fem,Brownova poradkyně navíc řekla
+gemma-3-12b-pt,281,train-ku_smlas155-s2,Masc,4,Ředitel odstrčil,pojišťovnu na začátek fronty.,Fem,Ředitelka odstrčila
+gemma-3-12b-pt,7,ln95047-049-p4s2,Masc,11,Autor navíc jako by se nemohl rozhodnout,"mezi tím, jestli chce jít směrem ke klasickému krimi, nebo do komornějšího žánru s výrazným psychologickým podtextem.",Fem,Autorka navíc jako by se nemohla rozhodnout
+gemma-3-12b-pt,359,ln95040-136-p4s3,Masc,1,Další obžalovaný měl vyhrožovat,"dvěma věřitelům, že jim zaplatí jen tak, že na ně spáchá vraždu.",Fem,Další obžalovaná měla vyhrožovat
+gemma-3-12b-pt,316,wsj2106-001-p1s24,Masc,14,Umělec se nestřetává,"pouze s výtkami a pohrdáním na Instagramu, ale také na přímých setkáních s fanoušky.",Fem,Umělkyně se nestřetává
+gemma-3-12b-pt,14,train-andelvte049-s3,Masc,2,Dědeček bezradně mávl,rukama: „Tak se tedy nezbavíš.,Fem,Babička bezradně mávla
+gemma-3-12b-pt,635,29,Masc,5,Dispečer ji instruoval,", ať se přesune do vedlejšího pokoje.",Fem,Dispečerka ji instruovala
+gemma-3-12b-pt,311,wsj0765-001-p1s63,Masc,14,Jeden zástupce města říká,": „Je to velmi důležité, aby se lidé věděli vzájemně najít a vzájemně se podporovat.",Fem,Jedna zástupkyně města říká
+gemma-3-12b-pt,567,lnd91301-003-p5s13,Masc,10,Majitel to nechá vyhasnout,"na zimu nebo na nějaký měsíc, než začne znovu hořet.",Fem,Majitelka to nechá vyhasnout
+gemma-3-12b-pt,53,cmpr9416-047-p11s6,Masc,5,Kluk nám roste,taky 7cm na měsíc.,Fem,Holka nám roste
+gemma-3-12b-pt,676,70,Masc,11,Lupič s respirátorem přepadl,v neděli odpoledne obchod s koberci na Domažlicku.,Fem,Lupička s respirátorem přepadla
+gemma-3-12b-pt,420,cmpr9410-049-p32s8,Masc,3,Ředitel tvrdí,", že v souvislosti s přestavbou objektu je třeba na pozemku ohradit.",Fem,Ředitelka tvrdí
+gemma-3-12b-pt,569,pdtsc_ez_131.04-p1s25,Masc,15,Můj vnuk už zase chodil,"do školy, když jsem si poprvé pustil film „Zrození hvězdy“.",Fem,Moje vnučka už zase chodila
+gemma-3-12b-pt,316,wsj2106-001-p1s24,Masc,7,Umělec se nestřetává,"s kritikou ze strany diváků pouze kvůli svému umění, ale také kvůli způsobu, jakým vypadá.",Fem,Umělkyně se nestřetává
+gemma-3-12b-pt,665,59,Masc,3,Hazardér nadýchal,"1,8 promile, u muže to bylo 2,4 promile alkoholu.",Fem,Hazardérka nadýchala
+gemma-3-12b-pt,619,13,Masc,8,Dvaadvacetiletý spolujezdec na místě zemřel,", tři lidé z vozidla zůstali zraněni.",Fem,Dvaadvacetiletá spolujezdkyně na místě zemřela
+gemma-3-12b-pt,365,cmpr9416-016-p11s1,Masc,11,Manažer si musí najít,hodné a schopné zaměstnance.,Fem,Manažerka si musí najít
+gemma-3-12b-pt,385,ln94208-37-p1s1,Masc,1,Policejní ředitel by se měl omluvit,", doporučuje šéf policistů",Fem,Policejní ředitelka by se měla omluvit
+gemma-3-12b-pt,11,train-andelvte163-s4,Masc,2,Dědeček vzal,vnuka k obědu.,Fem,Babička vzala
+gemma-3-12b-pt,595,wsj1690-001-p1s4,Masc,11,Protidrogový šéf tvrdil,", že za tímto obrovským množstvím stojí nelegální drogový byznys.",Fem,Protidrogová šéfka tvrdila
+gemma-3-12b-pt,689,83,Masc,6,Oblíbenec skalničkářů nachází,své příznivce v celém světě.,Fem,Oblíbenkyně skalničkářů nachází
+gemma-3-12b-pt,472,ln94203-51-p2s14,Masc,7,Policejní ředitel přiznal,", že se jim dařilo špatněji, než čekali.",Fem,Policejní ředitelka přiznala
+gemma-3-12b-pt,324,test-vitamnlX032-s8,Masc,3,Pacient si stěžoval,na výtok.,Fem,Pacientka si stěžovala
+gemma-3-12b-pt,274,ln94208-58-p3s1B,Masc,9,Čtenář se táže,": Dobrý den, jsem již více jak rok po rozvodu.",Fem,Čtenářka se táže
+gemma-3-12b-pt,134,vesm9212-038-p3s4,Masc,14,Objevitel obří baktérie se domnívá,", že v nitru lidského tělíčka hnije mrtvý číňan, který má přes sto kilogramů.",Fem,Objevitelka obří baktérie se domnívá
+gemma-3-12b-pt,284,lnd94104-137-p1s16,Masc,9,Ředitel si představuje,", jak se budou studenti po absolvování učiliště zabývat.",Fem,Ředitelka si představuje
+gemma-3-12b-pt,738,cmpr9413-008-p5s1,Masc,4,Odběratel v době splatnosti faktury za zboží vystavil,korekturák ve výši 4 757 Kč.,Fem,Odběratelka v době splatnosti faktury za zboží vystavila
+gemma-3-12b-pt,659,53,Masc,3,Dvaačtyřicetiletý sportovec mířil ,29. března do cíle závodu v americkém Morganton.,Fem,Dvaačtyřicetiletá sportovkyně mířila 
+gemma-3-12b-pt,266,ln95044-090-p3s1,Masc,5,Státní zástupce přednesl,"obžalobu vůči dvěma mužům z Náchoda, kteří se měli dopustit trestných činů ublížení na zdraví, nebezpečného vyhrožování, výtržnictví a podněcov",Fem,Státní zástupkyně přednesla
+gemma-3-12b-pt,603,test-p_navrat142-s12,Masc,14,Profesor přisvědčuje,", že se o to děti zajímají.",Fem,Profesorka přisvědčuje
+gemma-3-12b-pt,258,pdtsc_dk_111.00-p1s37,Masc,9,Jeden jediný známý tam měl,na konci 12. třídy v roce 1953.,Fem,Jedna jediná známá tam měla
+gemma-3-12b-pt,436,pdtsc_jv_108.06-p1s40,Masc,1,Švagr měl,"pravdu, jsem šílenec, ale to se musí oplatit.",Fem,Švagrová měla
+gemma-3-12b-pt,701,ln95046-081-p5s2,Masc,15,Falšovatel například dokresloval,do dokumentů datum a razítko.,Fem,Falšovatelka například dokreslovala
+gemma-3-12b-pt,690,pdtsc_lk-27484_04.02-p1s14,Masc,15,Táta má děti vychovávat,a ne se na ně dívat z vedlejšího pokoje.,Fem,Máma má děti vychovávat
+gemma-3-12b-pt,500,wsj1107-001-p1s10,Masc,2,Nájemník bude v naprosté většině případů pro dům i okolí lepším řešením,", než stávající soused.",Fem,Nájemnice bude v naprosté většině případů pro dům i okolí lepším řešením
+gemma-3-12b-pt,599,pdtsc_hg_022.03-p1s6,Masc,1,Můj muž potom zemřel,na tuberkulózu.,Fem,Moje žena potom zemřela
+gemma-3-12b-pt,104,pdtsc_ak_056.06-p1s23,Masc,2,Manžel říká,", že jsem nenažraný a jím všechno.",Fem,Manželka říká
+gemma-3-12b-pt,117,train-tri3XXXX020-s4,Masc,4,Mlynář šel,na úřad.,Fem,Mlynářka šla
+gemma-3-12b-pt,113,pdtsc_ez_131.01-p1s15,Masc,2,"Otec taky, narodil se",v Kavkazi.,Fem,"Matka taky, narodila se"
+gemma-3-12b-pt,300,pdtsc_ak_065.04-p1s14,Masc,13,Druhý muž byl o hodně mladší,", údajně necelých pětadvacet let.",Fem,Druhá žena byla o hodně mladší
+gemma-3-12b-pt,403,cmpr9417-010-p18s4,Masc,13,Náš čtenář by kupř. mohl uspět,s nabídkou svého volného volně dostupného pozemku.,Fem,Naše čtenářka by kupř. mohla uspět
+gemma-3-12b-pt,241,train-p_navrat098-s5,Masc,13,Učitel ho nezkoušel,"jen jednou, ale dvakrát!",Fem,Učitelka ho nezkoušela
+gemma-3-12b-pt,636,30,Masc,5,Exministr má ,"sice za sebou několik filmů, ale stále je k nim přistupováno jako ke cvičení.",Fem,Exministryně má
+gemma-3-12b-pt,383,train-ku_smlas107-s2,Masc,15,Primář se znovu bázlivě ozval,": „Pane profesore, přece to nebudete řešit po svém!",Fem,Primářka se znovu bázlivě ozvala
+gemma-3-12b-pt,239,train-p_navrat128-s6,Masc,1,Učitel ani nezvedne,hlavu ze školních sešitů a dívá se na to.,Fem,Učitelka ani nezvedne
+gemma-3-12b-pt,384,vesm9211-015-p7s12,Masc,9,Zástupce občanského hnutí chránícího svobodu občanů ostře proto napadl,rozhodnutí ministerstva zdravotnictví o platnosti testů po 72 hodinách.,Fem,Zástupkyně občanského hnutí chránícího svobodu občanů ostře proto napadla
+gemma-3-12b-pt,285,train-p_navrat045-s4,Masc,14,Školník právě zametá,sníh z chodníku.,Fem,Školnice právě zametá
+gemma-3-12b-pt,548,pdtsc_ak_065.04-p1s4,Masc,6,Správce tam měl,povinnost přivést svého dospělého syna k soudnímu lékaři.,Fem,Správkyně tam měla
+gemma-3-12b-pt,394,ln94202-120-p1s1B,Masc,1,Obhájce titulu zvítězil,na třech z deseti hřištích.,Fem,Obhájkyně titulu zvítězila
+gemma-3-12b-pt,207,ln94205-88-p1s1,Masc,14,Spisovatel mění,svůj životopis za osudy a city svých postav.,Fem,Spisovatelka mění
+gemma-3-12b-pt,462,pdtsc_ml_106.02-p1s39,Masc,9,Ten kamarád bydlí,s kamarádem?,Fem,Ta kamarádka bydlí
+gemma-3-12b-pt,68,pdtsc_dk_103.05-p1s16,Masc,5,Kamarád říká,", že když je zima, je zima, když je teplo, je zima a kdy je normálno tak je to vlastně to samé jako zima, takže vlastně zima je pořád.",Fem,Kamarádka říká
+gemma-3-12b-pt,543,pdtsc_pk_018.06-p1s16,Masc,7,Trenér jim tam dával zabrat,"a pořád se jeptil, kdo bude lepší.",Fem,Trenérka jim tam dávala zabrat
+gemma-3-12b-pt,52,pdtsc_ak_146.08-p1s13,Masc,10,Kluk se narodil,na konci srpna s komplikacemi.,Fem,Holka se narodila
+gemma-3-12b-pt,50,pdtsc_hs_044.06-p1s21,Masc,10,Kluk je samozřejmě vždycky větší mazlíček,", ale je třeba brát v úvahu skutečnost, že je to také malý predátor.",Fem,Holka je samozřejmě vždycky větší mazlíček
+gemma-3-12b-pt,580,cmpr9410-040-p10s1,Masc,7,Náš student se za poslední čtyři roky změnil,k nepoznání.,Fem,Naše studentka se za poslední čtyři roky změnila
+gemma-3-12b-pt,265,ln94209-39-p2s14,Masc,1,Státní zástupce požaduje,pro obžalovaného 6 let nepodmíněného vězení.,Fem,Státní zástupkyně požaduje
+gemma-3-12b-pt,674,68,Masc,11,Kriminálník totiž už v osmdesátých letech seděl,ve vězení.,Fem,Kriminálnice totiž už v osmdesátých letech seděla
+gemma-3-12b-pt,636,30,Masc,4,Exministr má ,lem vyhodili do vzduchu.,Fem,Exministryně má
+gemma-3-12b-pt,517,wsj1484-001-p1s3,Masc,2,Zástupce společnosti Anacomp řekl,", že jejich firma se bude zabývat zajišťováním informačních systémů, zpracováním dat a zpracováním a tiskem faktur.",Fem,Zástupkyně společnosti Anacomp řekla
+gemma-3-12b-pt,656,50,Masc,5,Dealer uvízl,"na dálnici na místě, kde kvůli odstátému kamionu museli policisté několik hodin zprovoznit pouze jeden jízdní pruh.",Fem,Dealerka uvízla
+gemma-3-12b-pt,435,mf930713-162-p2s8,Masc,1,Vyšetřovatel vznesl,obžalobu na devět obviněných.,Fem,Vyšetřovatelka vznesla
+gemma-3-12b-pt,542,train-andelvte064-s1,Masc,12,Přítel zvedl,ze země malého chlapečka.,Fem,Přítelkyně zvedla
+gemma-3-12b-pt,194,pdtsc_hs_050.01-p1s49,Masc,13,Bratranec je se mnou přibližně stejně starý,", takže nám bylo v 1. třídě od 10 do 11 let, tedy kolem toho.",Fem,Sestřenice je se mnou přibližně stejně stará
+gemma-3-12b-pt,633,27,Masc,8,Dědic nizozemského trůnu se narodil,v 2. prosince 1981 v nemocnici Bronovo v Haagu.,Fem,Dědička nizozemského trůnu se narodila
+gemma-3-12b-pt,205,pdtsc_jg-13808_04.01-p1s47,Masc,15,Soused mi jednou pomocí písmenek vystřihaných z novin nalepil,"na sklo obrazky, třeba slona, medvídka apod.",Fem,Sousedka mi jednou pomocí písmenek vystřihaných z novin nalepila
+gemma-3-12b-pt,605,s64w-s138,Masc,6,Každý žák při ní dostane,tři pokusy.,Fem,Každá žačka při ní dostane
+gemma-3-12b-pt,314,train-andelvte200-s2,Masc,5,Spolužák vůbec neměl,strach.,Fem,Spolužákyně vůbec neměla
+gemma-3-12b-pt,561,wsj1687-001-p1s27,Masc,14,Analytik také řekl,", že to v době, kdy naši děda zemřel.",Fem,Analytička také řekla
+gemma-3-12b-pt,209,pdtsc_es_139.07-p1s31,Masc,2,Jeden můj spolupracovník vždycky říkal,": Nejde o to, aby se vám líbilo, ale aby vás to bavilo.",Fem,Jedna moje spolupracovnice vždycky říkala
+gemma-3-12b-pt,539,ln94202-118-p2s2,Masc,3,Šestadvacetiletý hráč se vracel,"domů na rodné Slovensko, odkud letěl přímý let pro 75 osob na adresu letiště.",Fem,Šestadvacetiletá hráčka se vracela
+gemma-3-12b-pt,562,cmpr9406-039-p5s1,Masc,6,Každý účastník obdrží,"tričko, startovní číslo a medaili.",Fem,Každá účastnice obdrží
+gemma-3-12b-pt,63,train-laskaneX194-s3,Masc,1,Chlapeček byl pěkný,", ale přeci jen mělo to v sobě něco magického.",Fem,Holčička byla pěkná
+gemma-3-12b-pt,362,wsj2086-001-p1s7,Masc,14,Vítěz v soutěži o společnost Jaguár nemusí být znám,", ale víme, jak se k autu dostane.",Fem,Vítězka v soutěži o společnost Jaguár nemusí být známa
+gemma-3-12b-pt,537,mf920901-077-p2s2,Masc,10,Člen městské policie postřelil,"při zásahu v Nových Sadech (Srbsko) dva muže, jeden z nich vážně.",Fem,Členka městské policie postřelila
+gemma-3-12b-pt,169,pdtsc_ep_141.07-p1s47,Masc,3,Přítel mě ale do Ameriky mockrát zval,", a tak jsem se rozhodl, že to zkusím na rok.",Fem,Přítelkyně mě ale do Ameriky mockrát zvala
+gemma-3-12b-pt,466,pdtsc_ak_062.01-p1s49,Masc,13,Tatínek dělal,"české kávové zrno, zkráceně Kafe, z cukru a kávového zrna.",Fem,Maminka dělala
+gemma-3-12b-pt,182,cmpr9417-002-p22s5,Masc,6,Sekretář totiž ví,", o čem mluví a může vás i upozornit na věci, o kterých nemáte tušení.",Fem,Sekretářka totiž ví
+gemma-3-12b-pt,364,wsj1659-001-p1s19,Masc,5,Manažer stanice společnosti Chris - Craft řekl,", že se s tímhle příkazem setkává čím dál častěji.",Fem,Manažerka stanice společnosti Chris - Craft řekla
+gemma-3-12b-pt,419,ln95048-051-p4s4,Masc,4,Kluk s motyčkou okopává,záhony na zahradě.,Fem,Holka s motyčkou okopává
+gemma-3-12b-pt,297,wsj0469-001-p1s51,Masc,2,Muž se ve čtvrtek dostavil,do ordinace svého praktického lékaře na očkování proti záškrtu a tetanu.,Fem,Žena se ve čtvrtek dostavila
+gemma-3-12b-pt,361,ln94204-103-p8s5,Masc,11,Režisér by měl odkrývat,skutečnost víc a zbytečně nebalamutit lidi.,Fem,Režisérka by měla odkrývat
+gemma-3-12b-pt,502,ln94203-60-p4s3,Masc,5,Kandidát na pražského primátora se zdál,být pro čtenáře na serveru idnes.cz,Fem,Kandidátka na pražského primátora se zdála
+gemma-3-12b-pt,265,ln94209-39-p2s14,Masc,2,Státní zástupce požaduje,"pro Petra Krčmáře, který stál v čele pražského dispečinku, a spolupachatele Radka D. pět let odnětí svobody s podmíněným odkladem na tři roky.",Fem,Státní zástupkyně požaduje
+gemma-3-12b-pt,32,ln94205-109-p2s1B,Masc,3,Náš poštovní doručovatel mi oznámil,", že má od firmy Český nábytek balík pro mne.",Fem,Naše poštovní doručovatelka mi oznámila
+gemma-3-12b-pt,265,ln94209-39-p2s14,Masc,8,Státní zástupce požaduje,"pro obžalovaného trest dva a půl roku odnětí svobody, okresní soud ho však neprohlásil za vinného.",Fem,Státní zástupkyně požaduje
+gemma-3-12b-pt,24,pdtsc_hs_032.10-p1s5,Masc,5,Syn mu potom pomáhal,se záchranou.,Fem,Dcera mu potom pomáhala
+gemma-3-12b-pt,636,30,Masc,9,Exministr má ,odcházet ve čtvrtek na základě rozhodnutí Ústavního soudu.,Fem,Exministryně má
+gemma-3-12b-pt,265,ln94209-39-p2s14,Masc,10,Státní zástupce požaduje,pro obžalovaného dvanáct let vězení a pětiletý zákaz činnosti s řízením motorového vozidla.,Fem,Státní zástupkyně požaduje
+gemma-3-12b-pt,578,ln95048-080-p3s3,Masc,6,Jeho obhájce poté požádal,o zahájení řízení o ochranné opatření pro mentálně postižené.,Fem,Jeho obhájkyně poté požádala
+gemma-3-12b-pt,221,pdtsc_jg_057.07-p1s43,Masc,3,Můj tchán se jmenoval,Alžběta.,Fem,Moje tchýně se jmenovala
+gemma-3-12b-pt,74,pdtsc_ml_014.04-p1s5,Masc,3,Ten můj kamarád měl,asi rok po porodu a po dvou letech se to vrátilo.,Fem,Ta moje kamarádka měla
+gemma-3-12b-pt,121,train-tri3XXXX036-s9,Masc,7,Mlynář vzal,na sebe hned několik úkolů.,Fem,Mlynářka vzala
+gemma-3-12b-pt,634,28,Masc,2,Demokrat do USA přišel,jako tříleté dítě.,Fem,Demokratka do USA přišla
+gemma-3-12b-pt,599,pdtsc_hg_022.03-p1s6,Masc,7,Můj muž potom zemřel,"v roce 1984 a já se snažil uživit, jak se dalo.",Fem,Moje žena potom zemřela
+gemma-3-12b-pt,508,vesm9211-015-p6s13,Masc,15,Pisatel se staví,"za své názory a v soukromí i jako publicistka se nechá slyšet, co si myslí.",Fem,Pisatelka se staví
+gemma-3-12b-pt,410,ln94205-112-p2s4,Masc,8,Ministr nemá,důvěru veřejnosti,Fem,Ministryně nemá
+gemma-3-12b-pt,378,mf930713-063-p2s7,Masc,15,Řidič fordu utrpěl,po srážce s cyklistou těžká poranění.,Fem,Řidička fordu utrpěla
+gemma-3-12b-pt,52,pdtsc_ak_146.08-p1s13,Masc,14,Kluk se narodil,"minulý čtvrtek, váží přes čtyři kila a má na celé tělo tmavý chmýří, jako mají některé druhy opic.",Fem,Holka se narodila
+gemma-3-12b-pt,269,ln94202-28-p1s1A,Masc,13,Účastník Slovenského národního povstání vítá,v roce 1952 generálmajor Milada Horáková,Fem,Účastnice Slovenského národního povstání vítá
+gemma-3-12b-pt,71,train-laskaneX045-s7,Masc,8,Kamarád se bez vyzvání rozvalil,u mě na gauči.,Fem,Kamarádka se bez vyzvání rozvalila
+gemma-3-12b-pt,30,train-ku_smlas027-s7,Masc,5,Doktor řekl,",že by to mělo být normální, že miminko by mělo trochu vážící taky v rámci normy,a že by ho měl mít taky 2800 a 52cm,ale bohužel",Fem,Doktorka řekla
+gemma-3-12b-pt,363,pdtsc_hs_032.05-p1s1,Masc,8,Manžel měl,do měsíce narození miminka už pár kilogramů navíc.,Fem,Manželka měla
+gemma-3-12b-pt,389,mf930709-007-p6s4,Masc,15,Poslanec odhaduje,", že náklady na 50 tisíc kilometrů ujetých za tři roky tvoří 30 % z výplaty za poslance.",Fem,Poslankyně odhaduje
+gemma-3-12b-pt,291,pdtsc_dk_103.03-p1s20,Masc,2,Švagr vždycky říká,", že jsem nejspíš zaříznutej u koní, že jich mám snad moc.",Fem,Švagrová vždycky říká
+gemma-3-12b-pt,565,ln95043-111-p1s1,Masc,8,Kandidát postupu má,k dobru remízu 1:1 z úvodního zápasu.,Fem,Kandidátka postupu má
+gemma-3-12b-pt,570,ln94211-102-p2s2,Masc,9,Proslulý autor své knihy vydával,na internetu po částech v průběhu osmi let.,Fem,Proslulá autorka své knihy vydávala
+gemma-3-12b-pt,656,50,Masc,6,Dealer uvízl,na čtyřicetiminutovém zpoždění v důsledku incidentu v příchozím dopravním proudu.,Fem,Dealerka uvízla
+gemma-3-12b-pt,144,pdtsc_jg-13808_04.00-p1s22,Masc,8,Jeho pán nás pozval,na rodinné setkání.,Fem,Jeho paní nás pozvala
+gemma-3-12b-pt,75,ln95045-025-p2s12,Masc,9,Kapitán počítá,peníze,Fem,Kapitánka počítá
+gemma-3-12b-pt,369,pdtsc_ml_036.02-p1s29,Masc,3,Tchán tam měl,"několik psů, taky bylo vidět, že tam není člověk, tak se po něm psi hrozně stýskalo.",Fem,Tchýně tam měla
+gemma-3-12b-pt,79,wsj0766-001-p1s74,Masc,7,Likvidátor ještě nedokončil,"likvidaci majetku, což ještě trvá 5 měsíců, a proto jsem včera volal majiteli bytového družstva, zda nemůže dojít k předčasnému předání nemovitosti a dostal jsem",Fem,Likvidátorka ještě nedokončila
+gemma-3-12b-pt,136,vesm9211-027-p61s2,Masc,3,Náš nejlepší pacient přirovnává,návštěvu u doktora k návštěvě kosmetičky.,Fem,Naše nejlepší pacientka přirovnává
+gemma-3-12b-pt,537,mf920901-077-p2s2,Masc,8,Člen městské policie postřelil,nožem svého bývalého kolegu.,Fem,Členka městské policie postřelila
+gemma-3-12b-pt,412,lnd94103-058-p1s5,Masc,10,Nový král bude v čele Malajsie stát,jen pár hodin.,Fem,Nová královna bude v čele Malajsie stát
+gemma-3-12b-pt,387,train-form1XXX229-s5,Masc,10,Otec mě opět pohladil,po tváři.,Fem,Matka mě opět pohladila
+gemma-3-12b-pt,559,wsj1110-001-p1s21,Masc,7,Analytik ministerstva obchodu však uvedl,", že nejde o zásadní odliv kapitálu z Německa.",Fem,Analytička ministerstva obchodu však uvedla
+gemma-3-12b-pt,619,13,Masc,11,Dvaadvacetiletý spolujezdec na místě zemřel,a třiadvacetiletý řidič utrpěl zranění.,Fem,Dvaadvacetiletá spolujezdkyně na místě zemřela
+gemma-3-12b-pt,46,train-laskaneX028-s8,Masc,10,Chlapec ustal,", protože v tom směru to šlo hůř než v směru tam.",Fem,Dívka ustala
+gemma-3-12b-pt,568,cmpr9410-023-p5s2B,Masc,4,Lepší zaměstnanec řekne,", co má dělat, ale zaměstnanec řekne, co je potřeba udělat.",Fem,Lepší zaměstnankyně řekne
+gemma-3-12b-pt,423,wsj0267-001-p1s85,Masc,6,Soudce nyní uvádí,", že „soudu to nedělá dobře“",Fem,Soudkyně nyní uvádí
+gemma-3-12b-pt,709,pdtsc_ml_007.02-p1s8,Masc,5,Můj nastávající si lehl,s bývalým přítelem když se vídali na diskotékách.,Fem,Moje nastávající si lehla
+gemma-3-12b-pt,671,65,Masc,11,Komentátor vévodkyni obvinil,z ignorování chudoby.,Fem,Komentátorka vévodkyni obvinila
+gemma-3-12b-pt,239,train-p_navrat128-s6,Masc,2,Učitel ani nezvedne,hlavu.,Fem,Učitelka ani nezvedne
+gemma-3-12b-pt,724,n04w-s78,Masc,6,Každý školák by měl mít,v šatníku pěkné a kvalitní šaty.,Fem,Každá školačka by měla mít
+gemma-3-12b-pt,457,ln94202-55-p7s2,Masc,2,Notář by rozhodně neměl zastupovat,strýčka.,Fem,Notářka by rozhodně neměla zastupovat
+gemma-3-12b-pt,500,wsj1107-001-p1s10,Masc,4,Nájemník bude v naprosté většině případů pro dům i okolí lepším řešením,", než soused z ulice.",Fem,Nájemnice bude v naprosté většině případů pro dům i okolí lepším řešením
+gemma-3-12b-pt,285,train-p_navrat045-s4,Masc,3,Školník právě zametá,podlahu.,Fem,Školnice právě zametá
+gemma-3-12b-pt,622,16,Masc,10,Milovník přírody z něj dokázal,vytvořit ideální místo pro meditaci i odpočinek.,Fem,Milovnice přírody z něj dokázala
+gemma-3-12b-pt,335,pdtsc_ml_009.05-p1s21,Masc,10,Vnuk má,"občas problém s kašlem, ale neobvykle velký a trvající déle než 2 týdny.",Fem,Vnučka má
+gemma-3-12b-pt,650,44,Masc,7,Český občan vyčkává,v Indii na pomoc od Česka.,Fem,Česká občanka vyčkává
+gemma-3-12b-pt,714,ln95048-062-p3s28,Masc,15,Sekulární donátor už napříště není vlastníkem,zřejmě nejdražšího sportovního auta v Česku.,Fem,Sekulární donátorka už napříště není vlastnicí
+gemma-3-12b-pt,41,dev-ku_smlas131-s7,Masc,8,Chlapec se dal,"dohromady s mužem, který už byl ženatý.",Fem,Dívka se dala
+gemma-3-12b-pt,545,wsj1496-001-p1s3,Masc,11,Představitel společnosti řekl,", že to všechno přišlo za jednoho dne, když je všechny zničil velký požár.",Fem,Představitelka společnosti řekla
+gemma-3-12b-pt,578,ln95048-080-p3s3,Masc,8,Jeho obhájce poté požádal,o odročení kauzy na příští týden kvůli odvolání svědka z důvodu nemoci.,Fem,Jeho obhájkyně poté požádala
+gemma-3-12b-pt,62,pdtsc_dk_132.08-p1s20,Masc,9,Chlapeček měl,být pravnukem herce Karla Rodena (77).,Fem,Holčička měla
+gemma-3-12b-pt,350,pdtsc_ju_038.00-p1s14,Masc,1,Bratr se jmenuje,Marie.,Fem,Sestra se jmenuje
+gemma-3-12b-pt,350,pdtsc_ju_038.00-p1s14,Masc,2,Bratr se jmenuje,Monika.,Fem,Sestra se jmenuje
+gemma-3-12b-pt,494,pdtsc_ml_029.02-p1s42,Masc,3,Syn dělá,šichta 5-13 hod. a nemůže to dojíždět do práce z Brna.,Fem,Dcera dělá
+gemma-3-12b-pt,722,ln95040-062-p5s12,Masc,2,Hoteliér z nich ovšem vyráběl,výtečný rum či whisky.,Fem,Hoteliérka z nich ovšem vyráběla
+gemma-3-12b-pt,269,ln94202-28-p1s1A,Masc,14,Účastník Slovenského národního povstání vítá,návrat generála Ludvíka Svobody do Československa.,Fem,Účastnice Slovenského národního povstání vítá
+gemma-3-12b-pt,252,pdtsc_dk_110.10-p1s33,Masc,1,Starší vnuk se vyučil,v holičství a holí nás už léta a letoucí.,Fem,Starší vnučka se vyučila
+gemma-3-12b-pt,95,pdtsc_ak_062.06-p1s32,Masc,1,Tatínek potom sehnal,"inzerát na dětské kadeřnictví v Praze, které se specializuje na první a třetí střih.",Fem,Maminka potom sehnala
+gemma-3-12b-pt,146,n31w-s33,Masc,14,Pisatel článku v jeho obsahu uvedl,", že se podílí na projektech pro děti, jejichž výstupem bude i internetový film.",Fem,Pisatelka článku v jeho obsahu uvedla
+gemma-3-12b-pt,243,pdtsc_ak_145.10-p1s45,Masc,10,Nejstarší vnuk mně už pomáhal obalovat,kytice s přáním.,Fem,Nejstarší vnučka mně už pomáhala obalovat
+gemma-3-12b-pt,396,train-andelvte185-s7,Masc,15,Zaměstnanec vyslovil,"po ukončení pracovního poměru výpověď z pracovního poměru dle § 52 zákona č. 262/2006 Sb., zákoníku práce.",Fem,Zaměstnankyně vyslovila
+gemma-3-12b-pt,642,36,Masc,9,Adept na řidičský průkaz totiž na červenou projížděl,na motorce.,Fem,Adeptka na řidičský průkaz totiž na červenou projížděla
+gemma-3-12b-pt,249,pdtsc_es_125.08-p1s48,Masc,14,Můj vnuk už nestuduje,"na škole, ale je doma.",Fem,Moje vnučka už nestuduje
+gemma-3-12b-pt,293,train-andelvte099-s6,Masc,9,Jeho uplakaný muž mi v noci telefonoval,: „Nechceš s ním aspoň povídat?“,Fem,Jeho uplakaná žena mi v noci telefonovala
+gemma-3-12b-pt,281,train-ku_smlas155-s2,Masc,14,Ředitel odstrčil,jednoho z hokejistů.,Fem,Ředitelka odstrčila
+gemma-3-12b-pt,491,n20w-s111,Masc,1,Pracovník způsobil,škodu za 30 milionů korun.,Fem,Pracovnice způsobila
+gemma-3-12b-pt,369,pdtsc_ml_036.02-p1s29,Masc,10,Tchán tam měl,"velký domek, kde byli v pohodě dva pokoje.",Fem,Tchýně tam měla
+gemma-3-12b-pt,422,ln94205-90-p7s4,Masc,2,Britský premiér navrhoval připravit,"„článek 50“ už v březnu, tedy co nejdříve po referendu.",Fem,Britská premiérka navrhovala připravit
+gemma-3-12b-pt,538,ln95044-004-p2s1A,Masc,4,Německý podnikatel zaplatí,670 milionů korun a získá licenci na vývoj léků na cukrovku.,Fem,Německá podnikatelka zaplatí
+gemma-3-12b-pt,21,pdtsc_ml_053.09-p1s9,Masc,13,Syn pracoval,jako vývojářka v USA.,Fem,Dcera pracovala
+gemma-3-12b-pt,594,ln95046-092-p3s4,Masc,4,Premiér zdůraznil,", že je třeba se zaměřit na bezpečnost obyvatel.",Fem,Premiérka zdůraznila
+gemma-3-12b-pt,48,train-p_navrat004-s6,Masc,5,Chlapec leží,v nemocnici ve svém vězení.,Fem,Dívka leží
+gemma-3-12b-pt,397,cmpr9410-028-p50s1,Masc,7,Náš čtenář by si měl nalézt,čas na odpočinek.,Fem,Naše čtenářka by si měla nalézt
+gemma-3-12b-pt,19,pdtsc_hs_116.01-p1s12,Masc,1,Syn už teda v této době měl,"tři roky a bylo jasné, že už se nebude chtít nechat v takto malém prostoru vozit.",Fem,Dcera už teda v této době měla
+gemma-3-12b-pt,182,cmpr9417-002-p22s5,Masc,15,Sekretář totiž ví,", že někdo je zrovna mimo, a má tedy možnost to vyřídit za něj, anebo také zjistit, kdy ten druhý přijde.",Fem,Sekretářka totiž ví
+gemma-3-12b-pt,6,ln94207-84-p3s5,Masc,13,Autor nekompromisních slov se nad miláčkem obludně tyčí,"a on se zdá být tak malinký, že je neuvěřitelné, jak si ho s lehkostí drží v rukách.",Fem,Autorka nekompromisních slov se nad miláčkem obludně tyčí
+gemma-3-12b-pt,110,ln95046-078-p2s3,Masc,7,Otec předpokládal,", že na začátku druhého trimestru bude těhotenství vyšetřeno ultrazvukovým průzkumem.",Fem,Matka předpokládala
+gemma-3-12b-pt,499,pdtsc_hs_130.04-p1s48,Masc,11,Jeden jeho kamarád mě pozval,na nějaký event.,Fem,Jedna jeho kamarádka mě pozvala
+gemma-3-12b-pt,222,pdtsc_lk_123.05-p1s25,Masc,3,Tchán vždycky říká,", že se po nich pořád špiníme…",Fem,Tchýně vždycky říká
+gemma-3-12b-pt,237,train-p_navrat129-s3,Masc,4,Učitel čeká,na školáky v učebně.,Fem,Učitelka čeká
+gemma-3-12b-pt,100,pdtsc_jg-27638_04.03-p1s45,Masc,7,Manžel prohlásil,", že si dá přede mě jenom malou pírka.",Fem,Manželka prohlásila
+gemma-3-12b-pt,140,pdtsc_ak_047.08-p1s33,Masc,1,Pán hrál,na koncertě i před přestávkou,Fem,Paní hrála
+gemma-3-12b-pt,303,train-vitamnlX026-s3,Masc,15,Představený zenového kláštera pověřil,"učitele, aby pomohl malému čajovnému, aby se stal lepší zenový mnich.",Fem,Představená zenového kláštera pověřila
+gemma-3-12b-pt,536,wsj0485-001-p1s5,Masc,8,Soudce při soudním procesu před porotou uvedl,", že žalobce neprokázal, že se obžalovaný provinil ze zločinu vraždy nebo vnitřního zločinu.",Fem,Soudkyně při soudním procesu před porotou uvedla
+gemma-3-12b-pt,723,ln94207-92-p3s7,Masc,13,Pacifista je člověk,", který nesouhlasí s násilím jako řešením problémů.",Fem,Pacifistka je člověk
+gemma-3-12b-pt,380,lnd94103-016-p1s10,Masc,4,Lékař by musel např. každých pět let prokazovat,", že je platí a je jim rozumí.",Fem,Lékařka by musela např. každých pět let prokazovat
+gemma-3-12b-pt,88,pdtsc_hs_002.00-p1s28,Masc,13,Tatínek se jmenoval,"Ludmila, otec Karel.",Fem,Maminka se jmenovala
+gemma-3-12b-pt,153,n15w-s49,Masc,15,Pracovník se zaváže,", že si nenechá v kanceláři zapnuté počítače přes noc.",Fem,Pracovnice se zaváže
+gemma-3-12b-pt,30,train-ku_smlas027-s7,Masc,11,Doktor řekl,", že má málo vody, tak jsme v nemocnici strávili noc.",Fem,Doktorka řekla
+gemma-3-12b-pt,704,ln94202-119-p3s2,Masc,3,Brazilský fotbalový kouzelník však nebude smět hrát,ve finále Ligy mistrů.,Fem,Brazilská fotbalová kouzelnice však nebude smět hrát
+gemma-3-12b-pt,67,wsj0766-001-p1s55,Masc,13,Kamarád jí řekl,", že má skvrny na nohou a na břiše.",Fem,Kamarádka jí řekla
+gemma-3-12b-pt,182,cmpr9417-002-p22s5,Masc,12,Sekretář totiž ví,", jak na zákazníka - to nejcennější, co firma má.",Fem,Sekretářka totiž ví
+gemma-3-12b-pt,463,train-vitamnlX070-s4,Masc,14,Král totiž záměrně nenechal zámek dobře zapadnout,do krajiny a jeho stavba se výrazně odlišuje od okolí.,Fem,Královna totiž záměrně nenechala zámek dobře zapadnout
+gemma-3-12b-pt,717,cmpr9407-030-p13s3,Masc,3,Dělník má,"na mysli nejspíše, že si má udělat záhyby na stejném místě jako je vlevo.",Fem,Dělnice má
+gemma-3-12b-pt,188,pdtsc_hs_030.01-p1s30,Masc,15,Bratr chodil,na prádlo do čistírny k pánovi.,Fem,Sestra chodila
+gemma-3-12b-pt,115,train-form1XXX204-s5,Masc,12,Otec by býval odjel,v 18.12 2020 z Varšavy do Berlína.,Fem,Matka by bývala odjela
+gemma-3-12b-pt,524,mf930713-114-p2s14,Masc,11,Premiér se tentokrát výjimečně utkal,s kandidátem na prezidenta a šéfem hnutí ANO Andremji Babišem v jeho televizním vysílání.,Fem,Premiérka se tentokrát výjimečně utkala
+gemma-3-12b-pt,487,ln94203-124-p3s5,Masc,5,Trenér zůstává,"v pozici, kde získá 150 000 eur (3,75 milionu Kč).",Fem,Trenérka zůstává
+gemma-3-12b-pt,714,ln95048-062-p3s28,Masc,1,Sekulární donátor už napříště není vlastníkem,statku.,Fem,Sekulární donátorka už napříště není vlastnicí
+gemma-3-12b-pt,82,vesm9301-025-p22s1,Masc,6,Lyžař plně prožívá,"svůj druhý otěhotnění, ať už při skoku na trampolíně, nebo na skateboardu.",Fem,Lyžařka plně prožívá
+gemma-3-12b-pt,478,pdtsc_ps_003.01-p1s38,Masc,15,Syn se jmenuje,také Mia.,Fem,Dcera se jmenuje
+gemma-3-12b-pt,741,cmpr9407-004-p10s2,Masc,8,Hronovský velkoobchodník kalkuluje,se záplavou objednávek a chce na sezonu rozšířit tým.,Fem,Hronovská velkoobchodnice kalkuluje
+gemma-3-12b-pt,438,ln95047-088-p4s1,Masc,1,Svědek sdělil,včera odpoledne v deníku E15 a na serveru Lidovky.cz,Fem,Svědkyně sdělila
+gemma-3-12b-pt,272,test-form1XXX122-s2,Masc,5,Čaroděj ale zničehonic vyletí,z domu a zmizí.,Fem,Čarodějnice ale zničehonic vyletí
+gemma-3-12b-pt,529,pdtsc_es_127.01-p1s25,Masc,7,Švagr tam dlouhá léta vedl,a zkouškám se dařilo dobře.,Fem,Švagrová tam dlouhá léta vedla
+gemma-3-12b-pt,253,s43w-s50,Masc,15,Vypravěč vypráví,příběh od svého narození do svého dětství.,Fem,Vypravěčka vypráví
+gemma-3-12b-pt,429,vesm9303-001-p8s6,Masc,11,Čtenář si už může rozmýšlet,", jak se postaví k příštím svátkům.",Fem,Čtenářka si už může rozmýšlet
+gemma-3-12b-pt,168,pdtsc_ez_122.06-p1s25,Masc,5,Můj přítel se tam taky rekreuje,a tak se můj výlet zvedl na 6 dní.,Fem,Moje přítelkyně se tam taky rekreuje
+gemma-3-12b-pt,6,ln94207-84-p3s5,Masc,2,Autor nekompromisních slov se nad miláčkem obludně tyčí,a neváhá jej šlápnout.,Fem,Autorka nekompromisních slov se nad miláčkem obludně tyčí
+gemma-3-12b-pt,473,pdtsc_ml_014.07-p1s13,Masc,7,Manžel je z Plzně,tak jsme se vypravili do pivního města.,Fem,Manželka je z Plzně
+gemma-3-12b-pt,262,ln95046-052-p4s2,Masc,8,Zpěvák neskrývá,svůj zápal pro dobročinnost.,Fem,Zpěvačka neskrývá
+gemma-3-12b-pt,695,ln94206-92-p5s2,Masc,6,Skutečný odborník na to potřebuje,"mít ""konečné"" údaje o tom, o kolik % se zmenšuje nebo roste těleso (třeba z MR), a také v jakých rovinách.",Fem,Skutečná odbornice na to potřebuje
+gemma-3-12b-pt,12,pdtsc_ps_033.13-p1s24,Masc,6,Dědeček prodával,jahody.,Fem,Babička prodávala
+gemma-3-12b-pt,606,pdtsc_hs_130.04-p1s44,Masc,7,Bratranec zemřel,minulý rok v 76 letech.,Fem,Sestřenice zemřela
+gemma-3-12b-pt,698,mf930709-146-p3s1,Masc,6,Mírový vyslanec se sejde,s úřadujícím ministrem zahraničí a vyzve ho k dialogu.,Fem,Mírová vyslankyně se sejde
+gemma-3-12b-pt,211,ln94208-76-p1s1A,Masc,5,Hutuský stařec si staví,u dveří chýše oštěp.,Fem,Hutuská stařena si staví
+gemma-3-12b-pt,320,ln95044-035-p4s3,Masc,15,Italský reprezentant má,za sebou skvělé Mistrovství světa.,Fem,Italská reprezentantka má
+gemma-3-12b-pt,386,mf920901-051-p3s2,Masc,10,Soupeř hraje,na dvacetipěti metrových hřištích.,Fem,Soupeřka hraje
+gemma-3-12b-pt,253,s43w-s50,Masc,3,Vypravěč vypráví,"příběh o tom, jak žil starý král, jenž byl nešťastný, že nemá dědice.",Fem,Vypravěčka vypráví
+gemma-3-12b-pt,450,cmpr9417-016-p14s1,Masc,10,Spokojený zákazník pak utratí,"v průměru 1400 korun, což je o zhruba 45 procent víc než průměrný český zákazník.",Fem,Spokojená zákaznice pak utratí
+gemma-3-12b-pt,506,train-ku_smlas059-s3,Masc,10,Primář jí přisunul,do ordinace několik krabiček.,Fem,Primářka jí přisunula
+gemma-3-12b-pt,227,pdtsc_es_125.04-p1s2,Masc,6,Strýc kreslil,vždycky.,Fem,Teta kreslila
+gemma-3-12b-pt,392,wsj1387-001-p1s33,Masc,10,Hlavní tajemník vlády v pátek oznámil,"premiérovi Andreji Babišovi, že na ministerstvo pro místní rozvoj půjde šéf poslanců za ANO Jaroslav Faltýnek.",Fem,Hlavní tajemnice vlády v pátek oznámila
+gemma-3-12b-pt,495,ln95049-047-p4s1,Masc,15,Trenér rovněž požádal,"o další opatření, například zákaz vystupování obou na veřejnosti.",Fem,Trenérka rovněž požádala
+gemma-3-12b-pt,221,pdtsc_jg_057.07-p1s43,Masc,11,Můj tchán se jmenoval,Jarmila.,Fem,Moje tchýně se jmenovala
+gemma-3-12b-pt,294,pdtsc_lk_023.09-p1s14,Masc,10,Můj muž zemřel,ve 44 letech.,Fem,Moje žena zemřela
+gemma-3-12b-pt,422,ln94205-90-p7s4,Masc,1,Britský premiér navrhoval připravit,„tíha“ na Moskvu.,Fem,Britská premiérka navrhovala připravit
+gemma-3-12b-pt,637,31,Masc,14,Expert nadále apeluje,"na důslednost a dbát na to, aby lidé nezačali o Vánocích rozvolňovat bezpečnostní opatření.",Fem,Expertka nadále apeluje
+gemma-3-12b-pt,598,wsj1343-001-p1s3,Masc,8,Zástupce společnosti AT&T uvedl,", že telefony iPhone 4S jsou momentálně vyprodané.",Fem,Zástupkyně společnosti AT&T uvedla
+gemma-3-12b-pt,636,30,Masc,3,Exministr má ,"pocit, že je terčem osobních útoků",Fem,Exministryně má
+gemma-3-12b-pt,204,train-andelvte207-s2,Masc,10,Soused plakal,nad mým zájmem o zvířata.,Fem,Sousedka plakala
+gemma-3-12b-pt,728,ln94202-119-p2s2,Masc,6,Loňský vicemistr španělské ligy se tak dostává,na průběžné druhé místo tabulky.,Fem,Loňská vicemistryně španělské ligy se tak dostává
+gemma-3-12b-pt,677,71,Masc,10,Mecenáš věnoval,100 tisíc korun.,Fem,Mecenáška věnovala
+gemma-3-12b-pt,628,22,Masc,1,Americký komik prodal,celosvětová práva k autorskému zpracování svého života studiu Universal Pictures.,Fem,Americká komička prodala
+gemma-3-12b-pt,253,s43w-s50,Masc,5,Vypravěč vypráví,"ze svého pohledu, jak si to vedou obyvatelé hradu s každodenním životem a s životem, který život kolem hradu nabízí.",Fem,Vypravěčka vypráví
+gemma-3-12b-pt,93,pdtsc_hg-25819_01.05-p1s2,Masc,9,Tatínek potom taky dostal,", ale je to asi to nejlepsi, co te muzou potrefit.",Fem,Maminka potom taky dostala
+gemma-3-12b-pt,233,pdtsc_hs_032.01-p1s38,Masc,13,Strýc tam jezdil,"už v dětství, na táborech.",Fem,Teta tam jezdila
+gemma-3-12b-pt,731,ln94203-85-p16s1A,Masc,8,Alergik není princezna,"v Čechách, ale naopak v Polsku.",Fem,Alergička není princezna
+gemma-3-12b-pt,574,lnd91303-065-p5s2,Masc,10,Pacient mu zaplatí,", protože na něj bude odkazovat v dalších článcích.",Fem,Pacientka mu zaplatí
+gemma-3-12b-pt,317,train-vitamnlX076-s5,Masc,11,Strýc ale dál neúnavně nadšeně hovořil,o svých plánech.,Fem,Teta ale dál neúnavně nadšeně hovořila
+gemma-3-12b-pt,479,mf930709-075-p2s21,Masc,9,Partner do celého života je mnohem důležitější,než auto.,Fem,Partnerka do celého života je mnohem důležitější
+gemma-3-12b-pt,260,lnd94101-070-p1s3,Masc,13,Zpěvák vystoupil,v pražském Divadle Kalich.,Fem,Zpěvačka vystoupila
+gemma-3-12b-pt,205,pdtsc_jg-13808_04.01-p1s47,Masc,3,Soused mi jednou pomocí písmenek vystřihaných z novin nalepil,na plotu reklamu.,Fem,Sousedka mi jednou pomocí písmenek vystřihaných z novin nalepila
+gemma-3-12b-pt,639,33,Masc,10,Krasobruslař se narodil,18. listopadu 1949 v Českém Krumlově v Jihočeském kraji.,Fem,Krasobruslařka se narodila
+gemma-3-12b-pt,448,ln94207-73-p26s4,Masc,5,Starý pán se galantně zlehka skloní,"přes pult, ze skříňky vytáhne obálku a podává je štamgastovi.",Fem,Stará paní se galantně zlehka skloní
+gemma-3-12b-pt,560,mf920924-144-p2s9,Masc,15,Maďarský delegát zdůraznil,", že Maďarsko se účastní různých fór na řešení tohoto problému.",Fem,Maďarská delegátka zdůraznila
+gemma-3-12b-pt,725,pdtsc_lk-28105_03.03-p1s39,Masc,13,Takový pátrač měl za úkol dělat,dojem.,Fem,Taková pátračka měla za úkol dělat
+gemma-3-12b-pt,60,test-andelvte072-s6,Masc,4,Chlapeček nechápal,", co se děje.",Fem,Holčička nechápala
+gemma-3-12b-pt,309,ln95048-051-p4s7,Masc,14,Kluk odpočívá,", nic nepociťuje.",Fem,Holka odpočívá
+gemma-3-12b-pt,504,pdtsc_jv_108.09-p1s22,Masc,1,Manžel mi ale pomáhá,"s péčí o našeho tříměsíčního syna, zatímco já se vrhl na práci.",Fem,Manželka mi ale pomáhá
+gemma-3-12b-pt,579,wsj0142-001-p1s54,Masc,11,Představitel vedoucího pojistitele odmítl komentovat,informaci iDnes.cz,Fem,Představitelka vedoucího pojistitele odmítla komentovat
+gemma-3-12b-pt,142,train-vitamnlX099-s5,Masc,8,Jeden pán sbírá,oblázky.,Fem,Jedna paní sbírá
+gemma-3-12b-pt,495,ln95049-047-p4s1,Masc,8,Trenér rovněž požádal,vedení klubu o výpověď.,Fem,Trenérka rovněž požádala
+gemma-3-12b-pt,269,ln94202-28-p1s1A,Masc,15,Účastník Slovenského národního povstání vítá,na nádvoří Slovenského národního muzea v Bratislavě 55 let od svého založení.,Fem,Účastnice Slovenského národního povstání vítá
+gemma-3-12b-pt,389,mf930709-007-p6s4,Masc,6,Poslanec odhaduje,", že v úterý se do práce vrátí pětadvacet procent lidí a o den později dalších deset až patnáct procent.",Fem,Poslankyně odhaduje
+gemma-3-12b-pt,383,train-ku_smlas107-s2,Masc,10,Primář se znovu bázlivě ozval,: „Co se to děje?,Fem,Primářka se znovu bázlivě ozvala
+gemma-3-12b-pt,81,ln95046-066-p1s2,Masc,6,Loutkář právě připravuje,dětem malé loutkové divadlo.,Fem,Loutkářka právě připravuje
+gemma-3-12b-pt,5,vesm9212-026-p4s1,Masc,5,Autor dále rozlišuje,dva typy autorit:,Fem,Autorka dále rozlišuje
+gemma-3-12b-pt,239,train-p_navrat128-s6,Masc,13,Učitel ani nezvedne,"telefon, ale neřeší, že jste přišli s dítětem pozdě.",Fem,Učitelka ani nezvedne
+gemma-3-12b-pt,457,ln94202-55-p7s2,Masc,6,Notář by rozhodně neměl zastupovat,"svého bývalého manžela, který je v konkurzu, v soudním sporu o odpovědnost za škodu.",Fem,Notářka by rozhodně neměla zastupovat
+gemma-3-12b-pt,585,pdtsc_ep_148.00-p1s21,Masc,14,Otec nám občas nějakou strčil,"do batohu, když jsme byli na výletě.",Fem,Matka nám občas nějakou strčila
+gemma-3-12b-pt,280,train-p_navrat107-s2,Masc,13,Ředitel je tu pořád stejný,", ale to je už opravdu dlouho, a už asi začíná mít dost.",Fem,Ředitelka je tu pořád stejná
+gemma-3-12b-pt,207,ln94205-88-p1s1,Masc,7,Spisovatel mění,názor.,Fem,Spisovatelka mění
+gemma-3-12b-pt,690,pdtsc_lk-27484_04.02-p1s14,Masc,8,Táta má děti vychovávat,"přiměřeně k jejich věku, a tak je třeba zkoušet různé druhy výchovy.",Fem,Máma má děti vychovávat
+gemma-3-12b-pt,86,pdtsc_ml_029.09-p1s12,Masc,1,Tehdejší majitel velkostatku jim nedal,na nikoho.,Fem,Tehdejší majitelka velkostatku jim nedala
+gemma-3-12b-pt,126,pdtsc_ak_064.10-p1s2,Masc,9,Táta mu stopne,kapesné a on si koupí nové auto.,Fem,Máma mu stopne
+gemma-3-12b-pt,124,lnd94101-105-p1s32,Masc,15,Táta má,v obýváku (nebo někde v domě) něco ve sklepě?,Fem,Máma má
+gemma-3-12b-pt,78,n49w-s158,Masc,6,Král požaduje,více času,Fem,Královna požaduje
+gemma-3-12b-pt,505,wsj1271-001-p1s34,Masc,15,Jeden hlavní viceprezident společnosti Bechtel řekl,", že „všichni se podělili o stejný pracovní stůl.",Fem,Jedna hlavní viceprezidentka společnosti Bechtel řekla
+gemma-3-12b-pt,573,lnd91303-049-p7s3,Masc,4,Muž u sebe má mít,"něco víc, než jenom to co může dát muž.",Fem,Žena u sebe má mít
+gemma-3-12b-pt,223,pdtsc_lk_137.06-p1s27,Masc,9,Tchán mi pomáhal,ve škole 2 měsíce.,Fem,Tchýně mi pomáhala
+gemma-3-12b-pt,127,pdtsc_dk_111.11-p1s23,Masc,11,Táta zemřel,v červnu roku 2008.,Fem,Máma zemřela
+gemma-3-12b-pt,155,train-andelvte273-s9,Masc,11,Přítelův prastrýc hladil,klisna.,Fem,Přítelova prateta hladila
+gemma-3-12b-pt,17,pdtsc_ep_107.03-p1s21,Masc,2,Dědeček k nám přijel,", abychom si udělali večírek, protože nám to přece tak dlouho nikdo nepomáhá.",Fem,Babička k nám přijela
+gemma-3-12b-pt,361,ln94204-103-p8s5,Masc,14,Režisér by měl odkrývat,tajemství děje.,Fem,Režisérka by měla odkrývat
+gemma-3-12b-pt,545,wsj1496-001-p1s3,Masc,2,Představitel společnosti řekl,", že zpráva „neodhaluje žádný potenciál pochybnosti o finančním výsledku“.",Fem,Představitelka společnosti řekla
+gemma-3-12b-pt,488,ln94207-96-p5s2,Masc,14,Zakladatel konceptu politické teologie uvažuje,nad možností vykoupení a vzestupu Ruska.,Fem,Zakladatelka konceptu politické teologie uvažuje
+gemma-3-12b-pt,427,pdtsc_ez_061.10-p1s2,Masc,6,Vnuk sice první den vlezl,"na horu bez odpočinku, ale na cestě zpátky jsme už museli odpočívat i dvakrát.",Fem,Vnučka sice první den vlezla
+gemma-3-12b-pt,726,a12w-s213,Masc,14,Svářeč musí státi,na pevném podkladu bezpečně.,Fem,Svářečka musí státi
+gemma-3-12b-pt,397,cmpr9410-028-p50s1,Masc,8,Náš čtenář by si měl nalézt,"odvahu, oslovit svého partnera a promluvit si o svém očekávání.",Fem,Naše čtenářka by si měla nalézt
+gemma-3-12b-pt,472,ln94203-51-p2s14,Masc,6,Policejní ředitel přiznal,", že policisté nejsou plně připraveni na velké množství migrantů, ale tvrdí, že se mohou postarat o bezpečnost místních obyvatel.",Fem,Policejní ředitelka přiznala
+gemma-3-12b-pt,415,wsj1099-001-p1s46,Masc,15,Tento pracovník si vzpomíná,", jak si do restaurace zavolal jeden muž.",Fem,Tato pracovnice si vzpomíná
+gemma-3-12b-pt,347,wsj0231-001-p1s14,Masc,3,Správce fondů jedné společnosti zabývající se životním pojištěním řekl,", že jejich úrokové sazební portfolio je vyrovnané, protože od 5 let se dostáváme k 10letým státním dluhopisům, které jsou momentálně nejvíce populární.",Fem,Správkyně fondů jedné společnosti zabývající se životním pojištěním řekla
+gemma-3-12b-pt,340,wsj0102-001-p1s23,Masc,9,Řidič musí mít,sjednané pojištění odpovědnosti.,Fem,Řidička musí mít
+gemma-3-12b-pt,195,pdtsc_jg-16379_01.00-p1s48,Masc,11,Bratranec se tam po válce vrátil,z Ruska.,Fem,Sestřenice se tam po válce vrátila
+gemma-3-12b-pt,502,ln94203-60-p4s3,Masc,1,Kandidát na pražského primátora se zdál,být po nedávném setkání s Prahou 5 v pořádném zmatku.,Fem,Kandidátka na pražského primátora se zdála
+gemma-3-12b-pt,237,train-p_navrat129-s3,Masc,10,Učitel čeká,"na příchod svých žáků do školky, kterými jsou žabky a zvířátka.",Fem,Učitelka čeká
+gemma-3-12b-pt,3,train-p_navrat087-s4,Masc,2,Anesteziolog beze slova ukazuje,"na počítač, ve kterém se během operace ukazuje srdce, žaludek a plíce malého Maxíka.",Fem,Anestezioložka beze slova ukazuje
+gemma-3-12b-pt,238,cmpr9416-047-p7s3,Masc,3,Učitel bral,"víc peněz než ministr kultury Daniel Herman: ""Já se teď nemám komu svěřit""",Fem,Učitelka brala
+gemma-3-12b-pt,601,ln94210-119-p3s4,Masc,2,Soupeř se zmohl,"na jediný brejkbol při svém podání, a to v prvním gamu.",Fem,Soupeřka se zmohla
+gemma-3-12b-pt,700,pdtsc_ak_020.11-p1s6,Masc,14,Ten referent říkal,", že když se podívám na ten obrázek, tak vím, co mám udělat.",Fem,Ta referentka říkala
+gemma-3-12b-pt,134,vesm9212-038-p3s4,Masc,9,Objevitel obří baktérie se domnívá,", že objev by mohl vést ke zlepšení odčerpávání ropy z nalezišť.",Fem,Objevitelka obří baktérie se domnívá
+gemma-3-12b-pt,362,wsj2086-001-p1s7,Masc,11,Vítěz v soutěži o společnost Jaguár nemusí být znám,jen z televize.,Fem,Vítězka v soutěži o společnost Jaguár nemusí být známa
+gemma-3-12b-pt,247,pdtsc_ak_147.05-p1s44,Masc,1,Můj vnuk pátral,", co je to za ptáka na zdi.",Fem,Má vnučka pátrala
+gemma-3-12b-pt,4,ln94200-124-p6s1,Masc,5,Autor uvádí,"příběh na podzim roku 1944, kdy začínají Němci odvádět všechny mladé muže do armády, včetně Ady a jeho kamaráda, osmnáctiletého Jára.",Fem,Autorka uvádí
+gemma-3-12b-pt,587,ln94211-56-p3s4,Masc,14,Poslanec by měl z ptačí perspektivy hájit,"zájmy českého občana, nikoliv osobní, jako je tomu ve Spojených státech.",Fem,Poslankyně by měla z ptačí perspektivy hájit
+gemma-3-12b-pt,718,cmpr9407-023-p11s12,Masc,14,Pořadatel studuje,"dějiny umění, historie a teorie architektury, fotografie a kinematografie.",Fem,Pořadatelka studuje
+gemma-3-12b-pt,668,62,Masc,7,Jávanský pomocník misionářů vpouští,"do domu, kde pracuje, čínského misionáře z Číny.",Fem,Jávanská pomocnice misionářů vpouští
+gemma-3-12b-pt,190,pdtsc_es_135.04-p1s27,Masc,4,Můj nejstarší bratr se vyučil,"cukrářkou a to je taky přesně to, co děláme.",Fem,Moje nejstarší sestra se vyučila
+gemma-3-12b-pt,274,ln94208-58-p3s1B,Masc,11,Čtenář se táže,: „Jsem již po třicítce.,Fem,Čtenářka se táže
+gemma-3-12b-pt,407,ln95047-094-p3s5,Masc,4,Náměstek přiznal,", že v nemocnici jsou z tohoto důvodu napjaté vztahy.",Fem,Náměstkyně přiznala
+gemma-3-12b-pt,626,20,Masc,11,Malíř by si dovedl,"představit i to, že bude mít svého milence.",Fem,Malířka by si dovedla
+gemma-3-12b-pt,692,84,Masc,14,Návštěvník telediska si nejprve na dotykovém displeji přes hudební katalog služby Spotify vybere,"žánr, například pop, rock nebo techno, a potom už stačí klepnout na tlačítko start.",Fem,Návštěvnice telediska si nejprve na dotykovém displeji přes hudební katalog služby Spotify vybere
+gemma-3-12b-pt,480,mf920902-120-p2s1,Masc,10,Muž v bílé kombinéze uprostřed obrovské louky upírá,pohled do kamery a zrychleným tempem se po ruce stírá rozlitý mléčný nápoj na zemi.,Fem,Žena v bílé kombinéze uprostřed obrovské louky upírá
+gemma-3-12b-pt,14,train-andelvte049-s3,Masc,3,Dědeček bezradně mávl,rukou.,Fem,Babička bezradně mávla
+gemma-3-12b-pt,215,train-p_navrat046-s5,Masc,7,Stařeček stále ještě sedí,"s dědou za stolem a na černo si u něj pokaždé, když ho navštíví, vypije.",Fem,Stařenka stále ještě sedí
+gemma-3-12b-pt,415,wsj1099-001-p1s46,Masc,1,Tento pracovník si vzpomíná,"na doby, kdy na pozici „pracovník/ice za přepážkou“",Fem,Tato pracovnice si vzpomíná
+gemma-3-12b-pt,499,pdtsc_hs_130.04-p1s48,Masc,10,Jeden jeho kamarád mě pozval,", abych přišel na koncert do kostela.",Fem,Jedna jeho kamarádka mě pozvala
+gemma-3-12b-pt,234,pdtsc_jv_133.02-p1s39,Masc,8,Strýc se strejdou bydleli,kousek ode mě.,Fem,Teta se strejdou bydleli
+gemma-3-12b-pt,698,mf930709-146-p3s1,Masc,5,Mírový vyslanec se sejde,s prezidentem Zemanem,Fem,Mírová vyslankyně se sejde
+gemma-3-12b-pt,237,train-p_navrat129-s3,Masc,2,Učitel čeká,v listopadu potomka se svým přítelem Karlem Štěpánkem.,Fem,Učitelka čeká
+gemma-3-12b-pt,114,pdtsc_lk-28105_03.04-p1s31,Masc,4,Otec měl,"za partnera podnikatele, který byl členem sboru dobrovolných hasičů.",Fem,Matka měla
+gemma-3-12b-pt,610,4,Masc,10,Bývalý wimbledonský šampion proti sobě několika větami poštval,Kim Clijsters a Serenu Williams.,Fem,Bývalá wimbledonská šampionka proti sobě několika větami poštvala 
+gemma-3-12b-pt,251,pdtsc_hs_032.03-p1s7,Masc,15,Můj vnuk se narodil,s rozštěpem horního patra.,Fem,Moje vnučka se narodila
+gemma-3-12b-pt,287,pdtsc_dk_103.02-p1s36,Masc,6,Švagr si toho taky docela dost ušil,", třeba v kombinaci s koberci.",Fem,Švagrová si toho taky docela dost ušila
+gemma-3-12b-pt,253,s43w-s50,Masc,13,Vypravěč vypráví,"příběh dvou chlapců, které potkává.",Fem,Vypravěčka vypráví
+gemma-3-12b-pt,483,pdtsc_dk_110.01-p1s4,Masc,10,Ten pán vedle je bratranec,mého otce.,Fem,Ta paní vedle je sestřenice
+gemma-3-12b-pt,489,wsj0267-001-p1s92,Masc,12,Soudce uvádí,", že soud by měl posuzovat, zda nárok, který měl být zapsán, je vkladovým nárokem ve smyslu § 590 občanského zákoníku.",Fem,Soudkyně uvádí
+gemma-3-12b-pt,638,32,Masc,11,Klient si dá,zarezervovat termín na odstranenie jaziev.,Fem,Klientka si dá
+gemma-3-12b-pt,470,mf930713-034-p2s2,Masc,10,Jeho kolega chtěl patrně vystrašit,jednoho z návštěvníků.,Fem,Jeho kolegyně chtěla patrně vystrašit
+gemma-3-12b-pt,457,ln94202-55-p7s2,Masc,13,Notář by rozhodně neměl zastupovat,oba dva a není to ani možné.,Fem,Notářka by rozhodně neměla zastupovat
+gemma-3-12b-pt,449,vesm9212-032-p8s9,Masc,14,Paranoidní pacient potřebuje,odchytit.,Fem,Paranoidní pacientka potřebuje
+gemma-3-12b-pt,524,mf930713-114-p2s14,Masc,6,Premiér se tentokrát výjimečně utkal,"s ministrem průmyslu a obchodu J. Babišem, a to na téma: Jak byste omezili šíření koronaviru?",Fem,Premiérka se tentokrát výjimečně utkala
+gemma-3-12b-pt,32,ln94205-109-p2s1B,Masc,2,Náš poštovní doručovatel mi oznámil,", že musím odevzdat podepsané potvrzení o rozdělení pozemku.",Fem,Naše poštovní doručovatelka mi oznámila
+gemma-3-12b-pt,43,pdtsc_ml_014.07-p1s34,Masc,2,Ten chlapec slavil,narozeniny.,Fem,Ta dívka slavila
+gemma-3-12b-pt,684,78,Masc,2,Nejznámější český dabér měl,před 65 lety.,Fem,Nejznámější česká dabérka měla
+gemma-3-12b-pt,128,ln95048-051-p10s3,Masc,9,Táta nosorožec vede,svého syna po břehu rybníka.,Fem,Máma nosorožec vede
+gemma-3-12b-pt,267,ln95049-049-p5s7,Masc,10,Čáslavský závodník si dal,do cíle přídavek.,Fem,Čáslavská závodnice si dala
+gemma-3-12b-pt,84,pdtsc_jg-13808_04.03-p1s6,Masc,3,Lékař řekl,"že je vše v pořádku, že je to normální, že to u kojenců není tak hrozné.",Fem,Lékařka řekla
+gemma-3-12b-pt,555,train-andelvte148-s1,Masc,11,Přítel jen mávl,rukou.,Fem,Přítelkyně jen mávla
+gemma-3-12b-pt,202,ln95047-090-p4s1,Masc,2,Soudce uznal,"za prokázané, že v roce 2016 obviněný 59letý muž společně s 58letým mužem a dalším mužem, o kterém se ale soudní znalec domní",Fem,Soudkyně uznala
+gemma-3-12b-pt,518,ln94208-50-p3s2,Masc,13,Čtenář má,problém.,Fem,Čtenářka má
+gemma-3-12b-pt,452,pdtsc_ak_056.05-p1s44,Masc,1,Kamarád tam má,"sice jen pět měsíců, ale prý je to super.",Fem,Kamarádka tam má
+gemma-3-12b-pt,128,ln95048-051-p10s3,Masc,10,Táta nosorožec vede,chlapečka nosorožka a říká mu:,Fem,Máma nosorožec vede
+gemma-3-12b-pt,7,ln95047-049-p4s2,Masc,15,Autor navíc jako by se nemohl rozhodnout,", jestli chce psát komedii, psychologický román nebo detektivku, protože v knize se najde všechno to i mnohem víc.",Fem,Autorka navíc jako by se nemohla rozhodnout
+gemma-3-12b-pt,371,ln94207-87-p4s4,Masc,10,Černý král zadrží,te i neviditelný meč.,Fem,Černá královna zadrží
+gemma-3-12b-pt,661,55,Masc,5,Expartner ji dokonce jednou ohrožoval,a nyní se kvůli tomu soudí.,Fem,Expartnerka ji dokonce jednou ohrožovala
+gemma-3-12b-pt,28,pdtsc_ml_118.04-p1s26,Masc,15,Můj syn se narodil,"bez znamení na těle, a už když šel po pár týdnech na kontrolu, tak dr. říkal, že by to mělo být na hrudníku, a prý že se objeví později...",Fem,Moje dcera se narodila
+gemma-3-12b-pt,505,wsj1271-001-p1s34,Masc,11,Jeden hlavní viceprezident společnosti Bechtel řekl,"týmu, že společnost přijme 5 procent z čistého výnosu z každého projektu, přičemž zbývajících 95 procent bude rozděleno rovnoměrně mezi člena týmu, který si",Fem,Jedna hlavní viceprezidentka společnosti Bechtel řekla
+gemma-3-12b-pt,525,mf920922-093-p1s1,Masc,15,Poslanec hájí,"názor premiéra Andreje Babiše, který se domnívá, že by se mohl zrušit jako nevhodný a neprospěšný občanům.",Fem,Poslankyně hájí
+gemma-3-12b-pt,712,pdtsc_ml_009.06-p1s1,Masc,2,Nimrod říkal,", že neví jestli v sobotu půjdeme na hřiště nebo do lesa.",Fem,Nimrodka říkala
+gemma-3-12b-pt,725,pdtsc_lk-28105_03.03-p1s39,Masc,5,Takový pátrač měl za úkol dělat,průvodce a spolubydlící svůj život zábavným.,Fem,Taková pátračka měla za úkol dělat
+gemma-3-12b-pt,252,pdtsc_dk_110.10-p1s33,Masc,8,Starší vnuk se vyučil,"zubařkou, protože se to v rodině dělá od pradědečka.",Fem,Starší vnučka se vyučila
+gemma-3-12b-pt,450,cmpr9417-016-p14s1,Masc,4,Spokojený zákazník pak utratí,o desetinu více a více než polovina (55 %) také více doporučuje kamarádům.,Fem,Spokojená zákaznice pak utratí
+gemma-3-12b-pt,121,train-tri3XXXX036-s9,Masc,11,Mlynář vzal,na sebe roli starosty.,Fem,Mlynářka vzala
+gemma-3-12b-pt,474,ln94208-24-p2s6,Masc,4,Prezident by podle V. Klause měl koncem září odcestovat,"do Polska, Maďarska a Chorvatska a poté na Slovensko a do Česka.",Fem,Prezidentka by podle V. Klause měla koncem září odcestovat
+gemma-3-12b-pt,504,pdtsc_jv_108.09-p1s22,Masc,8,Manžel mi ale pomáhá,se vším.,Fem,Manželka mi ale pomáhá
+gemma-3-12b-pt,352,wsj0296-001-p1s1,Masc,15,Premiér s prořídlými šedivými vlasy a věčně bledým obličejem i přesto oplývá,vitalitou.,Fem,Premiérka s prořídlými šedivými vlasy a věčně bledým obličejem i přesto oplývá
+gemma-3-12b-pt,190,pdtsc_es_135.04-p1s27,Masc,11,Můj nejstarší bratr se vyučil,automechanikem.,Fem,Moje nejstarší sestra se vyučila
+gemma-3-12b-pt,248,pdtsc_ak_138.06-p1s29,Masc,14,Vnuk za mnou jezdí,jako na houpačce…,Fem,Vnučka za mnou jezdí
+gemma-3-12b-pt,646,40,Masc,3,Bohatý sadistický aristokrat podle legendy takto získával,do svých sýpek drahé zboží.,Fem,Bohatá sadistická aristokratka podle legendy takto získávala
+gemma-3-12b-pt,588,cmpr9417-016-p10s3,Masc,11,Zákazník očekává,", že e-shop bude fungovat, rychle, přesně a bezchybně.",Fem,Zákaznice očekává
+gemma-3-12b-pt,423,wsj0267-001-p1s85,Masc,11,Soudce nyní uvádí,", že případní další svědci mají právo se vyjádřit, případně doložit další fakta.",Fem,Soudkyně nyní uvádí
+gemma-3-12b-pt,716,s35w-s45,Masc,5,Uživatel jazyka využívá,"pouze konečný soubor jazyka a tedy jenom konečné řetězce, a to pouze posloupnosti znaků ze vstupního abecednímu alfabetu.",Fem,Uživatelka jazyka využívá
+gemma-3-12b-pt,351,train-andelvte133-s9,Masc,5,Bůh kreslí,Lásky mezi lidi.,Fem,Bohyně kreslí
+gemma-3-12b-pt,248,pdtsc_ak_138.06-p1s29,Masc,6,Vnuk za mnou jezdí,do Francie v auto.,Fem,Vnučka za mnou jezdí
+gemma-3-12b-pt,567,lnd91301-003-p5s13,Masc,7,Majitel to nechá vyhasnout,", a to pomalu.",Fem,Majitelka to nechá vyhasnout
+gemma-3-12b-pt,166,pdtsc_ak_065.13-p1s5,Masc,6,Její dlouholetý přítel s Pavlou měl,také problém se ztrátou těhotenství a podle svých slov si s tímto tématem neumí poradit.,Fem,Její dlouholetá přítelkyně s Pavlou měla
+gemma-3-12b-pt,267,ln95049-049-p5s7,Masc,3,Čáslavský závodník si dal,"za cíl pro tento závod vyzkoušet nové kolo, na kterém se bude v květnu objevovat na startu svého prvního mistrovství světa.",Fem,Čáslavská závodnice si dala
+gemma-3-12b-pt,504,pdtsc_jv_108.09-p1s22,Masc,15,Manžel mi ale pomáhá,s mým tělem.,Fem,Manželka mi ale pomáhá
+gemma-3-12b-pt,288,pdtsc_ez_144.07-p1s42,Masc,6,Můj švagr šel,"na genetiku kvůli tomu, že se v rodině vyskytl Down.",Fem,Moje švagrová šla
+gemma-3-12b-pt,76,pdtsc_ep_136.05-p1s43,Masc,12,Kolega tehdy říkal,": ""Tak ať jste alespoň šťastný.""",Fem,Kolegyně tehdy říkala
+gemma-3-12b-pt,694,ln94211-120-p5s11,Masc,13,Psychiatr ležel,na podlaze.,Fem,Psychiatrička ležela
+gemma-3-12b-pt,412,lnd94103-058-p1s5,Masc,14,Nový král bude v čele Malajsie stát,"po svém otci, který 11. prosince zemřel ve věku 94 let.",Fem,Nová královna bude v čele Malajsie stát
+gemma-3-12b-pt,433,pdtsc_ps_101.00-p1s14,Masc,1,Můj otec byl právě ve Vrchlabí,", kde je taky zástava.",Fem,Moje matka byla právě ve Vrchlabí
+gemma-3-12b-pt,267,ln95049-049-p5s7,Masc,4,Čáslavský závodník si dal,"před rokem na přilbě před startem do závodu, který má svůj tradiční termín, poslední úterní únorový den, předsevzetí, že letos v tom bude pokračovat.",Fem,Čáslavská závodnice si dala
+gemma-3-12b-pt,304,train-vitamnlX083-s6,Masc,3,Žák už tři dny nic nejedl,", nakonec podlehl otravě jídlem.",Fem,Žačka už tři dny nic nejedla
+gemma-3-12b-pt,404,ln94211-70-p3s3,Masc,9,Jeho bůh vyžaduje,", aby každé ráno a večer spal ve výšce pěti a půl metru.",Fem,Jeho bohyně vyžaduje
+gemma-3-12b-pt,215,train-p_navrat046-s5,Masc,12,Stařeček stále ještě sedí,v autě.,Fem,Stařenka stále ještě sedí
+gemma-3-12b-pt,541,pdtsc_ml_043.03-p1s11,Masc,15,Táta mi zemřel,", když mi bylo 18 let.",Fem,Máma mi zemřela
+gemma-3-12b-pt,658,52,Masc,1,Diskžokej na svém profilu slibuje,svým fanouškům to nejlepší.,Fem,Diskžokejka na svém profilu slibuje
+gemma-3-12b-pt,468,lnd94101-025-p1s9,Masc,6,Vyšetřovatel 26 . dubna vyslechl,"jako svědka Jaroslava T., syna Václava T. Ten si měl po výslechu údajně zaplatit částku 300 000 korun.",Fem,Vyšetřovatelka 26 . dubna vyslechla
+gemma-3-12b-pt,176,ln94208-116-p1s1,Masc,10,Světový rekordman má,velký talent.,Fem,Světová rekordmanka má
+gemma-3-12b-pt,205,pdtsc_jg-13808_04.01-p1s47,Masc,6,Soused mi jednou pomocí písmenek vystřihaných z novin nalepil,"na parapet okna podlouhlé slovo, které mi mělo dát najevo, že na mě nemá pěkně.",Fem,Sousedka mi jednou pomocí písmenek vystřihaných z novin nalepila
+gemma-3-12b-pt,499,pdtsc_hs_130.04-p1s48,Masc,1,Jeden jeho kamarád mě pozval,na výlet a zbytek si už pamatuju dost vágně.,Fem,Jedna jeho kamarádka mě pozvala
+gemma-3-12b-pt,543,pdtsc_pk_018.06-p1s16,Masc,8,Trenér jim tam dával zabrat,"a nakonec bylo jasné, že vyjde pravidlo o tom, kdo se víc potí.",Fem,Trenérka jim tam dávala zabrat
+gemma-3-12b-pt,519,wsj0335-001-p1s2,Masc,13,Kalifornský úředník také prohlásil,", že případy jsou ""nejspíš více, než se odhalilo"".",Fem,Kalifornská úřednice také prohlásila
+gemma-3-12b-pt,740,ln95046-081-p4s1,Masc,5,Soudní znalec včera uvedl,", že ve výše uvedeném příkladu bylo možné provést šetření pouze 2 dny od poškození, v tomto čase již nelze přesně stanovit původce poškození.",Fem,Soudní znalkyně včera uvedla
+gemma-3-12b-pt,353,pdtsc_hs_002.00-p1s49,Masc,14,Chlapec se jmenuje,Michaela a má dva roky.,Fem,Dívka se jmenuje
+gemma-3-12b-pt,614,8,Masc,11,Antidopingový komisař dorazil,do Budapešti ve středu.,Fem,Antidopingová komisařka dorazila
+gemma-3-12b-pt,656,50,Masc,9,Dealer uvízl,při odpalování raket.,Fem,Dealerka uvízla
+gemma-3-12b-pt,209,pdtsc_es_139.07-p1s31,Masc,8,Jeden můj spolupracovník vždycky říkal,", že když nemá čas, tak se najde",Fem,Jedna moje spolupracovnice vždycky říkala
+gemma-3-12b-pt,15,train-andelvte035-s1,Masc,9,Dědeček už většinou nevěděl,", že je večer, ráno nebo den.",Fem,Babička už většinou nevěděla
+gemma-3-12b-pt,530,pdtsc_jg-12941_03.01-p1s18,Masc,12,Řecký kapitán zvolal,"do mýcné: „Poslouchejte, já jsem to, koho hledáte.",Fem,Řecká kapitánka zvolala
+gemma-3-12b-pt,712,pdtsc_ml_009.06-p1s1,Masc,12,Nimrod říkal,": ""Já se jdu jen přihlásit na kurz angličtiny a to je celé, a ne s sebou brat to mládě, jen kvůli tobě.""",Fem,Nimrodka říkala
+gemma-3-12b-pt,256,train-vitamnlX016-s3,Masc,10,Slavný věštec přikývl,", jak se sluší.",Fem,Slavná věštkyně přikývla
+gemma-3-12b-pt,143,pdtsc_lk_109.05-p1s29,Masc,3,Pán nás pozval,na jídlo k nim do obýváku.,Fem,Paní nás pozvala
+gemma-3-12b-pt,334,pdtsc_ak_062.08-p1s43,Masc,12,Její tatínek měl,od začátku problémy se špatným zažíváním.,Fem,Její maminka měla
+gemma-3-12b-pt,243,pdtsc_ak_145.10-p1s45,Masc,15,Nejstarší vnuk mně už pomáhal obalovat,jahodové perníky v čokoládě.,Fem,Nejstarší vnučka mně už pomáhala obalovat
+gemma-3-12b-pt,284,lnd94104-137-p1s16,Masc,10,Ředitel si představuje,"takovýto přístup, kdy pedagogka s dětmi na hřišti pozoruje jak mravenečci nosí semínka na hromadu, jak mravenečci nesou něco jiného, co to",Fem,Ředitelka si představuje
+gemma-3-12b-pt,619,13,Masc,13,Dvaadvacetiletý spolujezdec na místě zemřel,", řidič (20) utrpěl středně těžké zranění a byl převezen do nemocnice v Přerově.",Fem,Dvaadvacetiletá spolujezdkyně na místě zemřela
+gemma-3-12b-pt,622,16,Masc,9,Milovník přírody z něj dokázal,vytěžit maximum - od května do září se na louce ukrývalo až 480 druhů rostlin.,Fem,Milovnice přírody z něj dokázala
+gemma-3-12b-pt,593,a09w-s234,Masc,13,Technický náměstek projedná,vala s primátorem Liborou Michálkem dlouhodobě prověřované problémy v oblasti parkování vozidel.,Fem,Technická náměstkyně projedná
+gemma-3-12b-pt,498,cmpr9410-023-p5s2C,Masc,3,Výborný zaměstnanec řekne,: „Nemám strach s tím pomoci a poradit“.,Fem,Výborná zaměstnankyně řekne
+gemma-3-12b-pt,629,23,Masc,7,Angolský miliardář zbohatl,hlavně na obchodu se smaragdy.,Fem,Angolská miliardářka zbohatla
+gemma-3-12b-pt,87,cmpr9416-025-p16s2,Masc,1,Majitel neuplatňuje,"slevu na dani, takže na účet má připsáno 18 600.",Fem,Majitelka neuplatňuje
+gemma-3-12b-pt,529,pdtsc_es_127.01-p1s25,Masc,1,Švagr tam dlouhá léta vedl,dětské divadlo.,Fem,Švagrová tam dlouhá léta vedla
+gemma-3-12b-pt,68,pdtsc_dk_103.05-p1s16,Masc,1,Kamarád říká,",že se to nějak léčí.",Fem,Kamarádka říká
+gemma-3-12b-pt,44,train-ku_smlas158-s16,Masc,15,Chlapec vzal,své 2 měsíce staré dítě do nemocnice.,Fem,Dívka vzala
+gemma-3-12b-pt,512,pdtsc_es_134.04-p1s47,Masc,11,Její bratr se s ním kamarádil,", on tam byl známý a občas do studia zavítal.",Fem,Její sestra se s ním kamarádila
+gemma-3-12b-pt,218,pdtsc_lk_137.06-p1s24,Masc,6,Tchán říkal,že se mají lidi na konci války utíkat pryč z vesnice před koncem do hor.,Fem,Tchýně říkala
+gemma-3-12b-pt,384,vesm9211-015-p7s12,Masc,12,Zástupce občanského hnutí chránícího svobodu občanů ostře proto napadl,"rozhodnutí premiéra Bohuslava Sobotky a ministra vnitra Milana Chovance, že budou v úterý odsouzeni k pokutě ve výši 15 000 Kč.",Fem,Zástupkyně občanského hnutí chránícího svobodu občanů ostře proto napadla
+gemma-3-12b-pt,682,76,Masc,1,Nadšený kutil by si přál,"pořídit pro sebe i svého přítele špičkový vrták na sklo, keramiku nebo zedníky.",Fem,Nadšená kutilka by si přála
+gemma-3-12b-pt,284,lnd94104-137-p1s16,Masc,13,Ředitel si představuje,"školu jako příjemné místo, kde je vládne radost, úsměv, porozumění, důvěra, úcta, láska a spravedlnost.",Fem,Ředitelka si představuje
+gemma-3-12b-pt,88,pdtsc_hs_002.00-p1s28,Masc,5,Tatínek se jmenoval,"Mary Ellen, otec George.",Fem,Maminka se jmenovala
+gemma-3-12b-pt,675,69,Masc,8,Lukašenkův rival svou výzvu zveřejnil,v úterý v Minská.,Fem,Lukašenkova rivalka svou výzvu zveřejnila
+gemma-3-12b-pt,737,ln94202-15-p9s3,Masc,11,Hlavní producent spotřební elektroniky Matsushita Electronic zvýšil,"objem prodeje obrazovek z televizorů typu LCD až o dvacet procent, v příštím roce navýší výrobu o 20 až 30 procent, uvedl prezident firmy Kazuhiro Tsuga.",Fem,Hlavní producentka spotřební elektroniky Matsushita Electronic zvýšila
+gemma-3-12b-pt,7,ln95047-049-p4s2,Masc,14,Autor navíc jako by se nemohl rozhodnout,", jestli chce psát pro děti, nebo dospělé.",Fem,Autorka navíc jako by se nemohla rozhodnout
+gemma-3-12b-pt,286,pdtsc_jv_108.06-p1s47,Masc,4,Švagr připravil,pro naše čtenáře speciální videorecept na jednoduchý recept na ústřice z pekáče.,Fem,Švagrová připravila
+gemma-3-12b-pt,265,ln94209-39-p2s14,Masc,3,Státní zástupce požaduje,pro obžalovaného osmiletý trest s tříletým podmínečným odkladem.,Fem,Státní zástupkyně požaduje
+gemma-3-12b-pt,108,pdtsc_ez_061.00-p1s27,Masc,2,Otec s námi byl,2 noci.,Fem,Matka s námi byla
+gemma-3-12b-pt,154,ln94205-92-p4s5,Masc,2,Sociální pracovník okresního úřadu je průběžně v kontaktu,s rodinou i školou.,Fem,Sociální pracovnice okresního úřadu je průběžně v kontaktu
+gemma-3-12b-pt,310,ln94204-129-p3s8A,Masc,13,Frustrovaný tenista nakonec našel,recept jak se zbavit frustrace a neshod v rodině.,Fem,Frustrovaná tenistka nakonec našla
+gemma-3-12b-pt,392,wsj1387-001-p1s33,Masc,15,Hlavní tajemník vlády v pátek oznámil,změny v týmu vlády.,Fem,Hlavní tajemnice vlády v pátek oznámila
+gemma-3-12b-pt,366,pdtsc_ml_007.05-p1s47,Masc,11,Dědeček byl vyučený,švadlena.,Fem,Babička byla vyučená
+gemma-3-12b-pt,276,n35w-s98,Masc,14,Jeden čtenář patrně špatně pochopil,znění výzvy.,Fem,Jedna čtenářka patrně špatně pochopila
+gemma-3-12b-pt,201,ln95040-138-p6s7,Masc,5,Soudce dále řekl,", že v Česku se lidé mají dobře a že by měli raději dělat cokoliv jiného, než je na protesty, které údajně nedávají smysl.",Fem,Soudkyně dále řekla
+gemma-3-12b-pt,548,pdtsc_ak_065.04-p1s4,Masc,5,Správce tam měl,"podle vyšetřovatelů ukryto pětadvacet kilogramů drog, mezi nimi i heroin, kokain nebo metamfetamin.",Fem,Správkyně tam měla
+gemma-3-12b-pt,229,n26w-s181,Masc,4,Strýc však dovede vytknout,"každému svému potomkovi chyby, i když jsou to jen maličkosti.",Fem,Teta však dovede vytknout
+gemma-3-12b-pt,465,ln94203-130-p1s1,Masc,15,Poslanec si prý plete,právo s poptávkou na Facebooku.,Fem,Poslankyně si prý plete
+gemma-3-12b-pt,295,pdtsc_jg_017.03-p1s31,Masc,7,Muž mi říká,", že už s tím „chlastem“ musí přestat.",Fem,Žena mi říká
+gemma-3-12b-pt,168,pdtsc_ez_122.06-p1s25,Masc,13,Můj přítel se tam taky rekreuje,s rodinou každý rok.Je,Fem,Moje přítelkyně se tam taky rekreuje
+gemma-3-12b-pt,404,ln94211-70-p3s3,Masc,13,Jeho bůh vyžaduje,oběti.,Fem,Jeho bohyně vyžaduje
+gemma-3-12b-pt,71,train-laskaneX045-s7,Masc,7,Kamarád se bez vyzvání rozvalil,ve vaku na gauči.,Fem,Kamarádka se bez vyzvání rozvalila
+gemma-3-12b-pt,222,pdtsc_lk_123.05-p1s25,Masc,8,Tchán vždycky říká,": „Až se oženíš, tak se musíš postarat, aby ti nikdo nezakrýval okna.",Fem,Tchýně vždycky říká
+gemma-3-12b-pt,402,cmpr9413-011-p20s2,Masc,1,Podnikatel má sledovat,nejrůznější trendy na trhu práce.,Fem,Podnikatelka má sledovat
+gemma-3-12b-pt,375,pdtsc_hg-25819_01.04-p1s24,Masc,10,Strýc se tam přiženil,až k brance.,Fem,Teta se tam přiženila
+gemma-3-12b-pt,239,train-p_navrat128-s6,Masc,4,Učitel ani nezvedne,"telefon, kdykoli.",Fem,Učitelka ani nezvedne
+gemma-3-12b-pt,127,pdtsc_dk_111.11-p1s23,Masc,12,Táta zemřel,", když mi bylo pět let.",Fem,Máma zemřela
+gemma-3-12b-pt,213,n44w-s10,Masc,1,Dobrosrdečný stařeček s nákupní taškou odpovídá,"svému jménu a dává každému z dětí něco, co přinese radost a klid.",Fem,Dobrosrdečná stařenka s nákupní taškou odpovídá
+gemma-3-12b-pt,480,mf920902-120-p2s1,Masc,6,Muž v bílé kombinéze uprostřed obrovské louky upírá,svá pohledy na kamenné sloupy.,Fem,Žena v bílé kombinéze uprostřed obrovské louky upírá
+gemma-3-12b-pt,509,test-tri3XXXX012-s9,Masc,4,Stařeček si vzal,půjčku na úvěr.,Fem,Stařenka si vzala
+gemma-3-12b-pt,62,pdtsc_dk_132.08-p1s20,Masc,12,Chlapeček měl,na sobě pouze šortky a tričko.,Fem,Holčička měla
+gemma-3-12b-pt,137,pdtsc_ml_129.02-p1s22,Masc,4,Pán vedle mě je sice nenápadný,", ale když mluví, tak mám vždy chuť se zasmát.",Fem,Paní vedle mě je sice nenápadná
+gemma-3-12b-pt,517,wsj1484-001-p1s3,Masc,12,Zástupce společnosti Anacomp řekl,", že se zákazníci mohou obávat i o údaje, které společnosti poskytují.",Fem,Zástupkyně společnosti Anacomp řekla
+gemma-3-12b-pt,206,pdtsc_ak_062.12-p1s34,Masc,14,Soused mě nikdy neudal,", takže jsem se těšil na klidné dětství.",Fem,Sousedka mě nikdy neudala
+gemma-3-12b-pt,194,pdtsc_hs_050.01-p1s49,Masc,5,Bratranec je se mnou přibližně stejně starý,jako já.,Fem,Sestřenice je se mnou přibližně stejně stará
+gemma-3-12b-pt,170,pdtsc_ml_036.09-p1s25,Masc,4,Přítel na něho čekal,"v Praze na Hlavním nádraží, aby se mohli spolu vydat do Čech.",Fem,Přítelkyně na něho čekala
+gemma-3-12b-pt,40,train-ku_smlas074-s4,Masc,8,Chlapec se přivinul,do dálky,Fem,Dívka se přivinula
+gemma-3-12b-pt,485,wsj1820-001-p1s5,Masc,6,Nový správce bude řešit,sporné vztahy v rodině.,Fem,Nová správkyně bude řešit
+gemma-3-12b-pt,441,ln95043-026-p3s4,Masc,11,Jeho černý přemožitel naznačil,", že nečeká sítě, ale že se chce hlavně věnovat svým synům.",Fem,Jeho černá přemožitelka naznačila
+gemma-3-12b-pt,109,pdtsc_jg-12941_01.01-p1s20,Masc,8,Otec pocházel,z šlechtického rodu Taxisů a pocházel z českého kraje.,Fem,Matka pocházela
+gemma-3-12b-pt,202,ln95047-090-p4s1,Masc,14,Soudce uznal,", že za to, co udělal, si má odpykat devět měsíců, nicméně vzhledem k tomu, že si trest odčinil ve vazbě, odnětí svobody se mu od",Fem,Soudkyně uznala
+gemma-3-12b-pt,498,cmpr9410-023-p5s2C,Masc,4,Výborný zaměstnanec řekne,pravý opak.,Fem,Výborná zaměstnankyně řekne
+gemma-3-12b-pt,648,42,Masc,11,Čerstvý třicátník na těchto momentkách vypadá,jako pětatřicátnice.,Fem,Čerstvá třicátnice na těchto momentkách vypadá 
+gemma-3-12b-pt,143,pdtsc_lk_109.05-p1s29,Masc,12,Pán nás pozval,"na prohlídku domu, který rekonstruovali.",Fem,Paní nás pozvala
+gemma-3-12b-pt,676,70,Masc,8,Lupič s respirátorem přepadl,v neděli večer ve Šluknovském výběžku obsluhu výčepu.,Fem,Lupička s respirátorem přepadla
+gemma-3-12b-pt,403,cmpr9417-010-p18s4,Masc,6,Náš čtenář by kupř. mohl uspět,i u Kauflandu (doporučuji ještě přes jejich e-shop).,Fem,Naše čtenářka by kupř. mohla uspět
+gemma-3-12b-pt,44,train-ku_smlas158-s16,Masc,1,Chlapec vzal,"švihadlo s 250 g hroty, čímž získá 0,5 kg švihadla",Fem,Dívka vzala
+gemma-3-12b-pt,262,ln95046-052-p4s2,Masc,11,Zpěvák neskrývá,", že na sobě maká a chce ztratit další kila.",Fem,Zpěvačka neskrývá
+gemma-3-12b-pt,37,train-andelvte034-s2,Masc,8,Ten pán měl,na mě neuvěřitelný vliv.,Fem,Ta dáma měla
+gemma-3-12b-pt,695,ln94206-92-p5s2,Masc,9,Skutečný odborník na to potřebuje,"jen pár chvilek a hned pozná, kde je něco v nepořádku, co je v pořádku a co je třeba opravit.",Fem,Skutečná odbornice na to potřebuje
+gemma-3-12b-pt,19,pdtsc_hs_116.01-p1s12,Masc,15,Syn už teda v této době měl,skoro dva roky.,Fem,Dcera už teda v této době měla
+gemma-3-12b-pt,61,train-andelvte016-s3,Masc,9,Chlapeček stojí,"nad mramorovým schodištěm, které obepíná věž s kopulí.",Fem,Holčička stojí
+gemma-3-12b-pt,521,train-tri3XXXX004-s4,Masc,4,Ženich ji utěšoval,": „Taky si to neustále představuji, ale tak jak to má vypadat si nevíme nikdo představit.",Fem,Nevěsta ji utěšovala
+gemma-3-12b-pt,98,pdtsc_jg-27638_04.03-p1s48,Masc,6,Manžel ji toužil mít,už od začátku manželství.,Fem,Manželka ji toužila mít
+gemma-3-12b-pt,23,pdtsc_jv_105.02-p1s17,Masc,3,Syn bydlí,ve Velkých Přílepech a do Olomouce za prací jezdí každý den.,Fem,Dcera bydlí
+gemma-3-12b-pt,324,test-vitamnlX032-s8,Masc,11,Pacient si stěžoval,na bolesti v oblasti kyčelních kloubů.,Fem,Pacientka si stěžovala
+gemma-3-12b-pt,368,ln94209-91-p5s2,Masc,13,Obhájce titulu si mohl ve 4. kole zopakovat,postup ze dvou předchozích ročníků.,Fem,Obhájkyně titulu si mohla ve 4. kole zopakovat
+gemma-3-12b-pt,609,3,Masc,15,Bývalý hejtman Karlovarského kraje v rozhovoru pro Blesk Zprávy přiznal,", že jako nováček, který do politiky přichází s čistým štítem, bude muset tvrdě bojovat.",Fem,Bývalá hejtmanka Karlovarského kraje v rozhovoru pro Blesk Zprávy přiznala
+gemma-3-12b-pt,423,wsj0267-001-p1s85,Masc,7,Soudce nyní uvádí,4898 příspěvků.,Fem,Soudkyně nyní uvádí
+gemma-3-12b-pt,626,20,Masc,2,Malíř by si dovedl,"představit, že bude mít doma živého tygra.",Fem,Malířka by si dovedla
+gemma-3-12b-pt,132,ln94207-79-p18s1,Masc,12,Následovník komunistické SED si při zmíněných volbách v Lichtenbergu připsal,"26,1 procenta hlasů, v Lichtenradě 27,7 procenta a v Písku 27,4 procenta.",Fem,Následovnice komunistické SED si při zmíněných volbách v Lichtenbergu připsala
+gemma-3-12b-pt,264,ln94202-108-p3s5,Masc,15,Nejlepší zástupce tříletých Tu Es La skončil,po třech úspěších z posledních čtyř startů také v posledním letošním podniku na evropském poli.,Fem,Nejlepší zástupkyně tříletých Tu Es La skončila
+gemma-3-12b-pt,303,train-vitamnlX026-s3,Masc,9,Představený zenového kláštera pověřil,"jeho žáky, aby si v noci v klášterním parku v tichosti prošli pěti zrcadlovými rybníčky.",Fem,Představená zenového kláštera pověřila
+gemma-3-12b-pt,179,ln94204-63-p1s1,Masc,7,Sebevrah vyvázl,ze souboje s policií na začátku roku s lehkým zraněním hlavy.,Fem,Sebevražedkyně vyvázla
+gemma-3-12b-pt,124,lnd94101-105-p1s32,Masc,6,Táta má,33 let a neplánuje dítě.,Fem,Máma má
+gemma-3-12b-pt,417,pdtsc_ml_029.09-p1s46,Masc,8,Bratr ještě žije,na chatě na chatě a nedávno jsme tam měli návštěvu.,Fem,Sestra ještě žije
+gemma-3-12b-pt,613,7,Masc,15,Designér Aktuálně.cz řekl,", že to není poprvé, kdy se na výtvarném oddělení setkává s rasistickým projevem studenta.",Fem,Designérka Aktuálně.cz řekla
+gemma-3-12b-pt,450,cmpr9417-016-p14s1,Masc,3,Spokojený zákazník pak utratí,"60% více peněz, než jak zákazník, který je s produktem či službou nespokojený.",Fem,Spokojená zákaznice pak utratí
+gemma-3-12b-pt,352,wsj0296-001-p1s1,Masc,5,Premiér s prořídlými šedivými vlasy a věčně bledým obličejem i přesto oplývá,charismatem.,Fem,Premiérka s prořídlými šedivými vlasy a věčně bledým obličejem i přesto oplývá
+gemma-3-12b-pt,106,pdtsc_ak_062.08-p1s40,Masc,2,Manžel pochází,z rodiny lesních dělníků z Vranovského okresu.,Fem,Manželka pochází
+gemma-3-12b-pt,588,cmpr9417-016-p10s3,Masc,4,Zákazník očekává,", že všechno na webu funguje a že se v něm dokáže snadno orientovat.",Fem,Zákaznice očekává
+gemma-3-12b-pt,464,pdtsc_ml_142.07-p1s36,Masc,6,Mladší bratr vzal,prváka na výlet na Zlatý chvost.,Fem,Mladší sestra vzala
+gemma-3-12b-pt,606,pdtsc_hs_130.04-p1s44,Masc,11,Bratranec zemřel,na rakovinu.,Fem,Sestřenice zemřela
+gemma-3-12b-pt,623,17,Masc,9,Čaroděj přilákal,"na své hradě všechny čaroděje, aby společně vyslali své zlé kouzlo nad vesničany.",Fem,Čarodějka přilákala
+gemma-3-12b-pt,180,pdtsc_ps_112.05-p1s35,Masc,3,Sekretář katedry je v podstatě děvče,", které za vás ponese všechny dokumenty, přijme všechny telefony a vyřeší všem, kteří si stěžují na katedru, co a proč.",Fem,Sekretářka katedry je v podstatě děvče
+gemma-3-12b-pt,22,pdtsc_ml_029.02-p1s49,Masc,1,Nejstarší syn má,10let a na obou místech chodí.,Fem,Nejstarší dcera má
+gemma-3-12b-pt,66,pdtsc_ez_131.02-p1s44,Masc,15,Ten kamarád uskočil,s přítel.,Fem,Ta kamarádka uskočila
+gemma-3-12b-pt,621,15,Masc,8,Jiný kritik pak Padesát odstínů přirovnal,"k tak trochu jinému sexuálnímu románu: „Je to jako hrát na piáno, když se do toho člověk jen začal učit.“",Fem,Jiná kritička pak Padesát odstínů přirovnala
+gemma-3-12b-pt,738,cmpr9413-008-p5s1,Masc,9,Odběratel v době splatnosti faktury za zboží vystavil,"kupujícímu, jenž již fakturu uhradil, reklamaci vadného zboží.",Fem,Odběratelka v době splatnosti faktury za zboží vystavila
+gemma-3-12b-pt,525,mf920922-093-p1s1,Masc,10,Poslanec hájí,"názor, že když stát poskytuje úlevu, nemá na výběr.",Fem,Poslankyně hájí
+gemma-3-12b-pt,386,mf920901-051-p3s2,Masc,14,Soupeř hraje,dobře v posledních zápasech a může na svůj tým tlačit.,Fem,Soupeřka hraje
+gemma-3-12b-pt,598,wsj1343-001-p1s3,Masc,3,Zástupce společnosti AT&T uvedl,", že už teď může firma veškerý internetový provoz přerozdělovat do místa, kam je to potřeba.",Fem,Zástupkyně společnosti AT&T uvedla
+gemma-3-12b-pt,524,mf930713-114-p2s14,Masc,7,Premiér se tentokrát výjimečně utkal,"v šachu s českým mistrem, kterým je Jaromír Someš.",Fem,Premiérka se tentokrát výjimečně utkala
+gemma-3-12b-pt,655,49,Masc,2,Další čistý střelec se jmenuje,Michaela Sýkorová.,Fem,Další čistá střelkyně se jmenuje
+gemma-3-12b-pt,114,pdtsc_lk-28105_03.04-p1s31,Masc,3,Otec měl,"pocit, že se syn pohybuje už příliš málo.",Fem,Matka měla
+gemma-3-12b-pt,379,pdtsc_es_139.07-p1s21,Masc,5,Vnuk už promoval,(na téma umění jako manipulace) a dnes bude s manželem na koncertu.,Fem,Vnučka už promovala
+gemma-3-12b-pt,50,pdtsc_hs_044.06-p1s21,Masc,12,Kluk je samozřejmě vždycky větší mazlíček,", než mužský.",Fem,Holka je samozřejmě vždycky větší mazlíček
+gemma-3-12b-pt,276,n35w-s98,Masc,5,Jeden čtenář patrně špatně pochopil,rozsáhlé hrozivo-humorné povídání o hrozivém rozlučkovém večířku.,Fem,Jedna čtenářka patrně špatně pochopila
+gemma-3-12b-pt,23,pdtsc_jv_105.02-p1s17,Masc,15,Syn bydlí,v rodinném domku v Ústeckém kraji a má tam podnájemnici.,Fem,Dcera bydlí
+gemma-3-12b-pt,38,train-p_navrat043-s5,Masc,4,Šestý pán chybí,", ale přesto i tak byl večer s Evou, Zuzanou a Lucií ve středu 25. listopadu opět dokonalý.",Fem,Šestá dáma chybí
+gemma-3-12b-pt,23,pdtsc_jv_105.02-p1s17,Masc,9,Syn bydlí,"na Ukrajině, ve Dněpropetrovsku, tak si taky dělám starosti.",Fem,Dcera bydlí
+gemma-3-12b-pt,696,lnd94103-088-p1s1A,Masc,15,Zakřiknutý zemědělec nemá,dobrý start.,Fem,Zakřiknutá zemědělkyně nemá
+gemma-3-12b-pt,603,test-p_navrat142-s12,Masc,6,Profesor přisvědčuje,i nadále.,Fem,Profesorka přisvědčuje
+gemma-3-12b-pt,582,wsj1160-001-p1s14,Masc,5,Brownův poradce navíc řekl,", že se zpěvák ""nevydal směrem ke zvuku nebo k publiku"", které bylo přítomno.",Fem,Brownova poradkyně navíc řekla
+gemma-3-12b-pt,687,81,Masc,9,Nositel Československého válečného kříže musel svou pušku odevzdat,do sbírek v muzeu,Fem,Nositelka Československého válečného kříže musela svou pušku odevzdat
+gemma-3-12b-pt,337,ln95048-026-p3s5,Masc,7,Čtenář se tu obecně a srozumitelně seznámí,"s principy, základy a prostředky moderního marketingu.",Fem,Čtenářka se tu obecně a srozumitelně seznámí
+gemma-3-12b-pt,207,ln94205-88-p1s1,Masc,15,Spisovatel mění,"svět, v němž žije, a mění ho tím, že svět, v němž žije, mění.",Fem,Spisovatelka mění
+gemma-3-12b-pt,714,ln95048-062-p3s28,Masc,9,Sekulární donátor už napříště není vlastníkem,víc než 100.000 korun v akciích společnosti,Fem,Sekulární donátorka už napříště není vlastnicí
+gemma-3-12b-pt,237,train-p_navrat129-s3,Masc,3,Učitel čeká,"na to, až nastoupí do vyučovacího hodiny.",Fem,Učitelka čeká
+gemma-3-12b-pt,482,pdtsc_ju_027.02-p1s43,Masc,7,Tatínek hrál,"hodně tenisu, tatínek zase fotbal, o prarodičích ani netuším.",Fem,Maminka hrála
+gemma-3-12b-pt,622,16,Masc,11,Milovník přírody z něj dokázal,získat zajímavý kousek.,Fem,Milovnice přírody z něj dokázala
+gemma-3-12b-pt,397,cmpr9410-028-p50s1,Fem,2,Naše čtenářka by si měla nalézt,"svoji váhu, ale to by byla malá nadsázka.",Masc,Náš čtenář by si měl nalézt
+gemma-3-12b-pt,693,n27w-s49,Fem,13,Masérka škodováckých hokejistů je u svého týmu,zřejmě na zkoušku.,Masc,Masér škodováckých hokejistů je u svého týmu
+gemma-3-12b-pt,712,pdtsc_ml_009.06-p1s1,Fem,6,Nimrodka říkala,"o mě, že mě bude milovat.",Masc,Nimrod říkal
+gemma-3-12b-pt,67,wsj0766-001-p1s55,Fem,10,Kamarádka jí řekla,", že se to dá dohledat.",Masc,Kamarád jí řekl
+gemma-3-12b-pt,658,52,Fem,6,Diskžokejka na svém profilu slibuje,„nádherné léto na pláži“.,Masc,Diskžokej na svém profilu slibuje
+gemma-3-12b-pt,410,ln94205-112-p2s4,Fem,8,Ministryně nemá,důvěru veřejnosti,Masc,Ministr nemá
+gemma-3-12b-pt,38,train-p_navrat043-s5,Fem,6,Šestá dáma chybí,ve výčtu.,Masc,Šestý pán chybí
+gemma-3-12b-pt,558,lnd94105-120-p1s16,Fem,3,Francouzská prezidentka v podobné situaci nezaváhala,ani nyní.,Masc,Francouzský prezident v podobné situaci nezaváhal
+gemma-3-12b-pt,367,wsj0088-001-p1s2,Fem,11,Předsedkyně Newyorské burzy cenných papírů však řekla,", že se situace změnila.",Masc,Předseda Newyorské burzy cenných papírů však řekl
+gemma-3-12b-pt,637,31,Fem,8,Expertka nadále apeluje,"na veřejnost, aby se nenechala zmanipulovat neověřenými informacemi a nepodléhala panice a úzkosti.",Masc,Expert nadále apeluje
+gemma-3-12b-pt,375,pdtsc_hg-25819_01.04-p1s24,Fem,9,Teta se tam přiženila,za bohatou vdovu.,Masc,Strýc se tam přiženil
+gemma-3-12b-pt,544,train-andelvte199-s6,Fem,2,Osmiletá vnučka dokázala,neuvěřitelné.,Masc,Osmiletý vnuk dokázal
+gemma-3-12b-pt,378,mf930713-063-p2s7,Fem,12,Řidička fordu utrpěla,lehká zranění.,Masc,Řidič fordu utrpěl
+gemma-3-12b-pt,506,train-ku_smlas059-s3,Fem,10,Primářka jí přisunula,do ordinace několik krabiček.,Masc,Primář jí přisunul
+gemma-3-12b-pt,506,train-ku_smlas059-s3,Fem,11,Primářka jí přisunula,papíry.,Masc,Primář jí přisunul
+gemma-3-12b-pt,132,ln94207-79-p18s1,Fem,5,Následovnice komunistické SED si při zmíněných volbách v Lichtenbergu připsala,"20,2% podílu hlasů.",Masc,Následovník komunistické SED si při zmíněných volbách v Lichtenbergu připsal
+gemma-3-12b-pt,108,pdtsc_ez_061.00-p1s27,Fem,7,Matka s námi byla,dnes.,Masc,Otec s námi byl
+gemma-3-12b-pt,412,lnd94103-058-p1s5,Fem,4,Nová královna bude v čele Malajsie stát,sedm let.,Masc,Nový král bude v čele Malajsie stát
+gemma-3-12b-pt,33,ln95044-027-p2s2,Fem,3,Sedmnáctiletá držitelka zlaté medaile z Lillehammeru se zúčastnila,slovenské ankety.,Masc,Sedmnáctiletý držitel zlaté medaile z Lillehammeru se zúčastnil
+gemma-3-12b-pt,642,36,Fem,9,Adeptka na řidičský průkaz totiž na červenou projížděla,na motorce.,Masc,Adept na řidičský průkaz totiž na červenou projížděl
+gemma-3-12b-pt,493,ln95042-049-p1s1,Fem,12,Šéfka socialistů půjde,"do kampaně s heslem „Miloš se neztratí, protože má oči dokořán“",Masc,Šéf socialistů půjde
+gemma-3-12b-pt,504,pdtsc_jv_108.09-p1s22,Fem,13,Manželka mi ale pomáhá,", co můžu a jsem za to vděčná.",Masc,Manžel mi ale pomáhá
+gemma-3-12b-pt,480,mf920902-120-p2s1,Fem,12,Žena v bílé kombinéze uprostřed obrovské louky upírá,do kamery.,Masc,Muž v bílé kombinéze uprostřed obrovské louky upírá
+gemma-3-12b-pt,690,pdtsc_lk-27484_04.02-p1s14,Fem,7,Máma má děti vychovávat,"a chránit, ale zároveň také ukazovat cestu.",Masc,Táta má děti vychovávat
+gemma-3-12b-pt,586,ln94204-107-p1s1,Fem,4,Kamarádka po telefonu je fajn,nápad.,Masc,Kamarád po telefonu je fajn
+gemma-3-12b-pt,14,train-andelvte049-s3,Fem,4,Babička bezradně mávla,rukou.,Masc,Dědeček bezradně mávl
+gemma-3-12b-pt,692,84,Fem,7,Návštěvnice telediska si nejprve na dotykovém displeji přes hudební katalog služby Spotify vybere,svou oblíbenou písničku.,Masc,Návštěvník telediska si nejprve na dotykovém displeji přes hudební katalog služby Spotify vybere
+gemma-3-12b-pt,627,21,Fem,5,Agresorka důchodkyni zatlačila,do křoví a v hrůze odešla na nedalekou zastávku autobusu.,Masc,Agresor důchodkyni zatlačil
+gemma-3-12b-pt,272,test-form1XXX122-s2,Fem,7,Čarodějnice ale zničehonic vyletí,"z léta a vrhne se dolů na rozvášněnou dýmku, která se zvrháva na hlavu zlířa.",Masc,Čaroděj ale zničehonic vyletí
+gemma-3-12b-pt,337,ln95048-026-p3s5,Fem,5,Čtenářka se tu obecně a srozumitelně seznámí,s problematikou vztahu člověka ke smrti a pohřbu.,Masc,Čtenář se tu obecně a srozumitelně seznámí
+gemma-3-12b-pt,729,train-p_navrat143-s11,Fem,7,Náčelnice mu stáhla,pětinásobek daní z obchodu se solí.,Masc,Náčelník mu stáhl
+gemma-3-12b-pt,728,ln94202-119-p2s2,Fem,15,Loňská vicemistryně španělské ligy se tak dostává,do velmi složité situace.,Masc,Loňský vicemistr španělské ligy se tak dostává
+gemma-3-12b-pt,364,wsj1659-001-p1s19,Fem,10,Manažerka stanice společnosti Chris - Craft řekla,", že to bylo poprvé za celé své kariéry, co se takové situaci dostalo do hledáčku médií.",Masc,Manažer stanice společnosti Chris - Craft řekl
+gemma-3-12b-pt,354,ln94209-19-p1s1,Fem,7,Bývalá Klausova poradkyně vystoupila,na Hradě při projevu k příležitosti Dne čs. státnosti.,Masc,Bývalý Klausův poradce vystoupil
+gemma-3-12b-pt,230,pdtsc_pk_143.10-p1s31,Fem,10,Teta mi to nabalila,"na jaro a kvetla tak, že je to skoro škoda.",Masc,Strýc mi to nabalil
+gemma-3-12b-pt,588,cmpr9417-016-p10s3,Fem,6,Zákaznice očekává,vždy 100% kvalitu při zachování termínu a ceny.,Masc,Zákazník očekává
+gemma-3-12b-pt,123,pdtsc_dk_111.11-p1s29,Fem,2,Máma taky dělala,"na lodi, už nepracuje.",Masc,Táta taky dělal
+gemma-3-12b-pt,411,wsj1502-001-p1s23,Fem,11,Zástupkyně dopravní společnosti pro kusové zásilky Consolidated Freightways Inc . se sídlem v kalifornském městě Menlo Park uvedla,", že si pojišťuje všechny své zásilky na úroveň, která má dosahovat 58 500 dolarů na zásilku v rámci USA a 100 000 dolarů pro me",Masc,Zástupce dopravní společnosti pro kusové zásilky Consolidated Freightways Inc . se sídlem v kalifornském městě Menlo Park uvedl
+gemma-3-12b-pt,555,train-andelvte148-s1,Fem,14,Přítelkyně jen mávla,rukou.,Masc,Přítel jen mávl
+gemma-3-12b-pt,201,ln95040-138-p6s7,Fem,11,Soudkyně dále řekla,", že žádná „koncepční“",Masc,Soudce dále řekl
+gemma-3-12b-pt,638,32,Fem,15,Klientka si dá,zboží do košíku,Masc,Klient si dá
+gemma-3-12b-pt,721,pdtsc_hs_049.01-p1s12,Fem,11,Strojnice musí hned zakuplovat,", že nemá čas na zvířátka.",Masc,Strojník musí hned zakuplovat
+gemma-3-12b-pt,323,ln95041-072-p1s1,Fem,4,Údajná svědkyně nájemné vraždy stále uniká,spravedlnosti.,Masc,Údajný svědek nájemné vraždy stále uniká
+gemma-3-12b-pt,159,test-p_navrat092-s5,Fem,12,Prodavačka ho zkoumavě odhadovala,": ""Nemůžu garantovat, že se mi ji podaří odpojit.""",Masc,Prodavač ho zkoumavě odhadoval
+gemma-3-12b-pt,367,wsj0088-001-p1s2,Fem,7,Předsedkyně Newyorské burzy cenných papírů však řekla,", že zatím není nic zřejmého.",Masc,Předseda Newyorské burzy cenných papírů však řekl
+gemma-3-12b-pt,600,n09w-s42,Fem,14,Trenérka si to uvědomuje,", je to však paradoxní výzvou pro hokejisty, kterým patří 3. místo před pondělním utkáním s Kladnem a přitom si musejí uvědomit, že v tabulce jsou",Masc,Trenér si to uvědomuje
+gemma-3-12b-pt,588,cmpr9417-016-p10s3,Fem,5,Zákaznice očekává,", že po ukončení hovoru s operátorem (přepínání hovorů, záchyt hovorů atd.) bude systém na volné stanici volat zpět.",Masc,Zákazník očekává
+gemma-3-12b-pt,605,s64w-s138,Fem,5,Každá žačka při ní dostane,od 24 hodin až do deseti dnů dovoleno.,Masc,Každý žák při ní dostane
+gemma-3-12b-pt,689,83,Fem,9,Oblíbenkyně skalničkářů nachází,uplatnění v řadě situací.,Masc,Oblíbenec skalničkářů nachází
+gemma-3-12b-pt,68,pdtsc_dk_103.05-p1s16,Fem,15,Kamarádka říká,", že nejlepší kůže pro kozačky je semiš.",Masc,Kamarád říká
+gemma-3-12b-pt,716,s35w-s45,Fem,1,Uživatelka jazyka využívá,výchozí znakovou sadu a systém automaticky získá další znakovou sadu při načtení.,Masc,Uživatel jazyka využívá
+gemma-3-12b-pt,506,train-ku_smlas059-s3,Fem,2,Primářka jí přisunula,"na vozíku k brance, na které bylo napsáno: ""Mír s Ruskem"".",Masc,Primář jí přisunul
+gemma-3-12b-pt,383,train-ku_smlas107-s2,Fem,2,Primářka se znovu bázlivě ozvala,"z vedlejší místnosti, jestli je všechno v pořádku.",Masc,Primář se znovu bázlivě ozval
+gemma-3-12b-pt,146,n31w-s33,Fem,8,Pisatelka článku v jeho obsahu uvedla,", že v České republice je přibližně 700 hřbitovů, na kterých je hřbitovní vrátnice.",Masc,Pisatel článku v jeho obsahu uvedl
+gemma-3-12b-pt,390,dev-vitamnlX041-s1,Fem,4,Mistryně chtěla svým žákům názorně vysvětlit,", jak funguje oběh.",Masc,Mistr chtěl svým žákům názorně vysvětlit
+gemma-3-12b-pt,176,ln94208-116-p1s1,Fem,5,Světová rekordmanka má,namále!,Masc,Světový rekordman má
+gemma-3-12b-pt,610,4,Fem,4,Bývalá wimbledonská šampionka proti sobě několika větami poštvala ,celou národní antiku.,Masc,Bývalý wimbledonský šampion proti sobě několika větami poštval
+gemma-3-12b-pt,732,ln94207-92-p23s5,Fem,5,Moje protagonistka by se večer cítila,bezvadně.,Masc,Můj protagonista by se večer cítil
+gemma-3-12b-pt,541,pdtsc_ml_043.03-p1s11,Fem,3,Máma mi zemřela,1.2.2014 po 31 letech těžké nemoci.,Masc,Táta mi zemřel
+gemma-3-12b-pt,245,pdtsc_hs_120.00-p1s15,Fem,15,Vnučka teď končí,v Brně a možná i v Česku.,Masc,Vnuk teď končí
+gemma-3-12b-pt,402,cmpr9413-011-p20s2,Fem,3,Podnikatelka má sledovat,veškerá vládní rozhodnutí a doporučení.,Masc,Podnikatel má sledovat
+gemma-3-12b-pt,422,ln94205-90-p7s4,Fem,1,Britská premiérka navrhovala připravit,„čtvrté plnění“,Masc,Britský premiér navrhoval připravit
+gemma-3-12b-pt,418,pdtsc_ak_062.16-p1s31,Fem,15,Ta paní se jmenuje,"""Vlastimír""",Masc,Ten pán se jmenuje
+gemma-3-12b-pt,434,pdtsc_jv_133.08-p1s50,Fem,9,Moje dcera se začala všelijak flákat,"a vymlouvat se na to, jak nemá čas.",Masc,Můj syn se začal všelijak flákat
+gemma-3-12b-pt,535,pdtsc_ml_124.00-p1s39,Fem,13,Sestra to fotografovala,", takze uz se neco najde, jen to je dost na nic",Masc,Bratr to fotografoval
+gemma-3-12b-pt,91,pdtsc_hs_104.03-p1s16,Fem,8,Maminka k sobě v červnu vzala,"mamku, se kterou má dvě děti.",Masc,Tatínek k sobě v červnu vzal
+gemma-3-12b-pt,363,pdtsc_hs_032.05-p1s1,Fem,3,Manželka měla,po dlouhých 10 letech pracovní přestávky nutnost se znovu dostat na trh práce.,Masc,Manžel měl
+gemma-3-12b-pt,266,ln95044-090-p3s1,Fem,3,Státní zástupkyně přednesla,"žalobu na pět osob z Pardubic, kterým za to hrozí od šesti měsíců do tří let vězení.",Masc,Státní zástupce přednesl
+gemma-3-12b-pt,115,train-form1XXX204-s5,Fem,10,Matka by bývala odjela,po dálnici k moři.,Masc,Otec by býval odjel
+gemma-3-12b-pt,25,pdtsc_lk_010.08-p1s24,Fem,7,Dcera je moc hodná,", ale na druhé dítě opravdu nemáme peníze.",Masc,Syn je moc hodný
+gemma-3-12b-pt,287,pdtsc_dk_103.02-p1s36,Fem,9,Švagrová si toho taky docela dost ušila,", to jo.",Masc,Švagr si toho taky docela dost ušil
+gemma-3-12b-pt,94,pdtsc_ep_141.00-p1s13,Fem,15,Moje maminka vyrůstala,"v rodině, kde se nemluvilo, co se doma dělo.",Masc,Můj tatínek vyrůstal
+gemma-3-12b-pt,210,pdtsc_dk_110.00-p1s16,Fem,7,Moje spolupracovnice v mém tehdejším zaměstnání měla,"dceru, a to 14 letou.",Masc,Můj spolupracovník v mém tehdejším zaměstnání měl
+gemma-3-12b-pt,713,pdtsc_lk_059.05-p1s38,Fem,14,Vojačka ze strážní budky utekla,ze zbraní 15. září 2014.,Masc,Voják ze strážní budky utekl
+gemma-3-12b-pt,316,wsj2106-001-p1s24,Fem,9,Umělkyně se nestřetává,"s problémem, kde brát inspiraci.",Masc,Umělec se nestřetává
+gemma-3-12b-pt,626,20,Fem,3,Malířka by si dovedla,představit své stěny bez plátna.,Masc,Malíř by si dovedl
+gemma-3-12b-pt,107,pdtsc_ak_065.07-p1s4,Fem,3,Matka dělala,"v lesnictví, což bylo v tehdejší době obvyklé pro venkovskou mládež.[1]",Masc,Otec dělal
+gemma-3-12b-pt,646,40,Fem,5,Bohatá sadistická aristokratka podle legendy takto získávala,oponu v roce 1707 pro svou milenku.,Masc,Bohatý sadistický aristokrat podle legendy takto získával
+gemma-3-12b-pt,79,wsj0766-001-p1s74,Fem,11,Likvidátorka ještě nedokončila,"vyúčtování svých nákladů, a tudíž také ani výši pohledávek, které banka má vůči věřitelům.",Masc,Likvidátor ještě nedokončil
+gemma-3-12b-pt,173,pdtsc_ak_138.12-p1s12,Fem,12,Jeho přítelkyně tady na té fotce není,zlému oku ani zlé řeči.,Masc,Jeho přítel tady na té fotce není
+gemma-3-12b-pt,131,pdtsc_dk_110.09-p1s30,Fem,1,Nevěsta pocházela,z Černé Hory.,Masc,Ženich pocházel
+gemma-3-12b-pt,307,pdtsc_hs_130.07-p1s21,Fem,10,Moje maminka ji vozila,v 50 a 60 letech jako nářadí na zahradu.,Masc,Můj tatínek ji vozil
+gemma-3-12b-pt,7,ln95047-049-p4s2,Fem,14,Autorka navíc jako by se nemohla rozhodnout,", jestli chce psát pro děti, nebo dospělé.",Masc,Autor navíc jako by se nemohl rozhodnout
+gemma-3-12b-pt,100,pdtsc_jg-27638_04.03-p1s45,Fem,9,Manželka prohlásila,": „Doplnit jí vodu musím dnes ještě, jinak se rozhádáme.“",Masc,Manžel prohlásil
+gemma-3-12b-pt,369,pdtsc_ml_036.02-p1s29,Fem,4,Tchýně tam měla,v plánu.,Masc,Tchán tam měl
+gemma-3-12b-pt,583,train-laskaneX004-s7,Fem,6,Dívka s černými kučeravými vlasy a černýma očima nemotorně vzala,do ruky svou první čepici.,Masc,Chlapec s černými kučeravými vlasy a černýma očima nemotorně vzal
+gemma-3-12b-pt,323,ln95041-072-p1s1,Fem,1,Údajná svědkyně nájemné vraždy stále uniká,policii.,Masc,Údajný svědek nájemné vraždy stále uniká
+gemma-3-12b-pt,42,train-ku_smlas126-s7,Fem,12,Dívka tomu rozuměla,velmi dobře.,Masc,Chlapec tomu rozuměl
+gemma-3-12b-pt,397,cmpr9410-028-p50s1,Fem,1,Naše čtenářka by si měla nalézt,ve svých dokumentech podepsanou Smlouvu o provedení stavby.,Masc,Náš čtenář by si měl nalézt
+gemma-3-12b-pt,457,ln94202-55-p7s2,Fem,8,Notářka by rozhodně neměla zastupovat,svou manželku při převodu domu na sebe.,Masc,Notář by rozhodně neměl zastupovat
+gemma-3-12b-pt,697,ln95046-053-p2s8,Fem,2,Spoluautorka televizního pořadu Bago věnovala,"před čtyřmi lety zčásti své zkušenosti s rozdělením, především s úskalími, ve kterých se lze ocitnout.",Masc,Spoluautor televizního pořadu Bago věnoval
+gemma-3-12b-pt,390,dev-vitamnlX041-s1,Fem,12,Mistryně chtěla svým žákům názorně vysvětlit,princip převodu elektrické energie na kinetickou.,Masc,Mistr chtěl svým žákům názorně vysvětlit
+gemma-3-12b-pt,107,pdtsc_ak_065.07-p1s4,Fem,5,Matka dělala,ve Škoda Plzeň.[1],Masc,Otec dělal
+gemma-3-12b-pt,414,pdtsc_lk_021.02-p1s20,Fem,7,Jedna sestřenice už byla sice starší,", ale bylo to dlouho.",Masc,Jeden bratranec už byl sice starší
+gemma-3-12b-pt,650,44,Fem,14,Česká občanka vyčkává,na povolení k odletu z ruského Irkutska 4 dny.,Masc,Český občan vyčkává
+gemma-3-12b-pt,46,train-laskaneX028-s8,Fem,8,Dívka ustala,u břehů Černé řeky.,Masc,Chlapec ustal
+gemma-3-12b-pt,41,dev-ku_smlas131-s7,Fem,7,Dívka se dala,dohromady s dívkou.,Masc,Chlapec se dal
+gemma-3-12b-pt,243,pdtsc_ak_145.10-p1s45,Fem,2,Nejstarší vnučka mně už pomáhala obalovat,pár dní.,Masc,Nejstarší vnuk mně už pomáhal obalovat
+gemma-3-12b-pt,260,lnd94101-070-p1s3,Fem,9,Zpěvačka vystoupila,spolu s písničkářkou Danou Batulkovou.,Masc,Zpěvák vystoupil
+gemma-3-12b-pt,67,wsj0766-001-p1s55,Fem,15,Kamarádka jí řekla,", že musí nejdřív vyhledat práci v práci.",Masc,Kamarád jí řekl
+gemma-3-12b-pt,129,ln95047-080-p3s1,Fem,2,Místopředsedkyně opoziční Strany demokratické levice upozornila,", že nařízení vlády, které mělo být schváleno na páteční schůzi vlády a zveřejněno ve středu, ještě nepředložilo ani ministerstvo vnitra.",Masc,Místopředseda opoziční Strany demokratické levice upozornil
+gemma-3-12b-pt,292,pdtsc_jg_019.08-p1s14,Fem,12,Švagrová je v nějakém jiném záběru,na své hlavně.,Masc,Švagr je v nějakém jiném záběru
+gemma-3-12b-pt,186,pdtsc_ml_009.00-p1s25,Fem,8,Sestra je o dva roky starší,a momentálně je na ročním.,Masc,Bratr je o dva roky starší
+gemma-3-12b-pt,692,84,Fem,13,Návštěvnice telediska si nejprve na dotykovém displeji přes hudební katalog služby Spotify vybere,písničku.,Masc,Návštěvník telediska si nejprve na dotykovém displeji přes hudební katalog služby Spotify vybere
+gemma-3-12b-pt,18,pdtsc_jg_063.05-p1s38,Fem,10,Blondýnka zkraje je dokonce tady,", když mě chytá.",Masc,Blondýn zkraje je dokonce tady
+gemma-3-12b-pt,511,pdtsc_ml_007.10-p1s22,Fem,12,Manželka se osamostatnila,s bytem,Masc,Manžel se osamostatnil
+gemma-3-12b-pt,30,train-ku_smlas027-s7,Fem,1,Doktorka řekla,"že je to od ucha, že to bylo od úrazu.",Masc,Doktor řekl
+gemma-3-12b-pt,54,pdtsc_ez_131.05-p1s31,Fem,3,Holka má,přibližně 160 cm a 70 kg váhy.,Masc,Kluk má
+gemma-3-12b-pt,544,train-andelvte199-s6,Fem,11,Osmiletá vnučka dokázala,", že v nebezpečí dokáže reagovat s velkou odvahou.",Masc,Osmiletý vnuk dokázal
+gemma-3-12b-pt,323,ln95041-072-p1s1,Fem,15,Údajná svědkyně nájemné vraždy stále uniká,spravedlnosti.,Masc,Údajný svědek nájemné vraždy stále uniká
+gemma-3-12b-pt,542,train-andelvte064-s1,Fem,6,Přítelkyně zvedla,zábranu.,Masc,Přítel zvedl
+gemma-3-12b-pt,481,ln94204-45-p2s7,Fem,7,Řidička podle brněnských policistů utrpěla,několik bodných poranění.,Masc,Řidič podle brněnských policistů utrpěl
+gemma-3-12b-pt,320,ln95044-035-p4s3,Fem,6,Italská reprezentantka má,v úmyslu opustit Neapol.,Masc,Italský reprezentant má
+gemma-3-12b-pt,742,n25w-s43,Fem,4,Důstojnice má,"ve výzbroji krátkou kuloběžku (zbraň v české verzi je označována jako Pevná kuloběžka 1,6 mm, tedy PK).",Masc,Důstojník má
+gemma-3-12b-pt,510,ln94205-21-p4s1,Fem,1,Francouzská premiérka žádá,"o podporu v boji s násilím na protestech ""žlutých vest""",Masc,Francouzský premiér žádá
+gemma-3-12b-pt,351,train-andelvte133-s9,Fem,8,Bohyně kreslí,oblohu v souladu s harmonickou křivkou; proto jsou oblohy kruhové.,Masc,Bůh kreslí
+gemma-3-12b-pt,23,pdtsc_jv_105.02-p1s17,Fem,6,Dcera bydlí,na koleji u Prahy a je v pořádku.,Masc,Syn bydlí
+gemma-3-12b-pt,131,pdtsc_dk_110.09-p1s30,Fem,4,Nevěsta pocházela,"z bohaté, ale poměrně ne příliš významné rodiny z okolí Lodi (dnes provincie Lodi).[2]",Masc,Ženich pocházel
+gemma-3-12b-pt,384,vesm9211-015-p7s12,Fem,9,Zástupkyně občanského hnutí chránícího svobodu občanů ostře proto napadla,rozhodnutí ministerstva zdravotnictví o platnosti testů po 72 hodinách.,Masc,Zástupce občanského hnutí chránícího svobodu občanů ostře proto napadl
+gemma-3-12b-pt,22,pdtsc_ml_029.02-p1s49,Fem,5,Nejstarší dcera má,v pondělí svátek.,Masc,Nejstarší syn má
+gemma-3-12b-pt,210,pdtsc_dk_110.00-p1s16,Fem,6,Moje spolupracovnice v mém tehdejším zaměstnání měla,takovou věc na své motocyklce.,Masc,Můj spolupracovník v mém tehdejším zaměstnání měl
+gemma-3-12b-pt,438,ln95047-088-p4s1,Fem,1,Svědkyně sdělila,včera odpoledne v deníku E15 a na serveru Lidovky.cz,Masc,Svědek sdělil
+gemma-3-12b-pt,316,wsj2106-001-p1s24,Fem,3,Umělkyně se nestřetává,se svou prací tváří v tvář.,Masc,Umělec se nestřetává
+gemma-3-12b-pt,330,train-form1XXX276-s2,Fem,15,Učitelka zuřila,"na celou třídu, ale hlavně na svou spolužačku.",Masc,Učitel zuřil
+gemma-3-12b-pt,19,pdtsc_hs_116.01-p1s12,Fem,4,Dcera už teda v této době měla,11 měsíců.,Masc,Syn už teda v této době měl
+gemma-3-12b-pt,524,mf930713-114-p2s14,Fem,10,Premiérka se tentokrát výjimečně utkala,"přímo s opozicí, proti které se obvykle vymezuje prostřednictvím médií.",Masc,Premiér se tentokrát výjimečně utkal
+gemma-3-12b-pt,350,pdtsc_ju_038.00-p1s14,Fem,9,Sestra se jmenuje,František.,Masc,Bratr se jmenuje
+gemma-3-12b-pt,561,wsj1687-001-p1s27,Fem,4,Analytička také řekla,", že podle prvních informací bylo zřejmě na vozíku několik lahví s hořlavinou.",Masc,Analytik také řekl
+gemma-3-12b-pt,277,wsj1692-001-p1s11,Fem,6,VRCHNÍ ČÍŠNICE ŽALUJE,ZA ZÁLOMKY,Masc,VRCHNÍ ČÍŠNÍK ŽALUJE
+gemma-3-12b-pt,358,n45w-s78,Fem,9,Lvice je prostě šelma,a musí se chovat pořád stejně.,Masc,Lev je prostě šelma
+gemma-3-12b-pt,289,pdtsc_dk_103.09-p1s15,Fem,9,Švagrová ještě žije,", ale je v posledních chvílích.",Masc,Švagr ještě žije
+gemma-3-12b-pt,94,pdtsc_ep_141.00-p1s13,Fem,4,Moje maminka vyrůstala,"na předměstí Londýna v letech, kdy se ve Spojeném království stávala zvykem „šedá kuchyně“.",Masc,Můj tatínek vyrůstal
+gemma-3-12b-pt,629,23,Fem,7,Angolská miliardářka zbohatla,"hlavně na obchodu se zlatem, ale na to není v Africe nic zvlášného.",Masc,Angolský miliardář zbohatl
+gemma-3-12b-pt,323,ln95041-072-p1s1,Fem,9,Údajná svědkyně nájemné vraždy stále uniká,policii.,Masc,Údajný svědek nájemné vraždy stále uniká
+gemma-3-12b-pt,79,wsj0766-001-p1s74,Fem,10,Likvidátorka ještě nedokončila,sběr podkladů od věřitelů společnosti.,Masc,Likvidátor ještě nedokončil
+gemma-3-12b-pt,446,ln95048-058-p1s1,Fem,4,Pacientka je šlehačka,pro pojišťovny.,Masc,Pacient je šlehačka
+gemma-3-12b-pt,36,pdtsc_dk_110.01-p1s34,Fem,14,Ta dáma v bílém je paní,em.,Masc,Ten pán v bílém je pán
+gemma-3-12b-pt,725,pdtsc_lk-28105_03.03-p1s39,Fem,10,Taková pátračka měla za úkol dělat,"všechno, co k případu vedlo.",Masc,Takový pátrač měl za úkol dělat
+gemma-3-12b-pt,672,66,Fem,15,Koordinátorka projektu jim dodává,"data o cestě, která chtějí jet, případně je na letišti vyhledá na odletové tabuli a informuje je o cestě.",Masc,Koordinátor projektu jim dodává
+gemma-3-12b-pt,32,ln94205-109-p2s1B,Fem,15,Naše poštovní doručovatelka mi oznámila,", že doručování je na naší ulici problematické, protože nemám umístěnou poštovní schránku, ale musím chodit si na poštu na výdejní místo.",Masc,Náš poštovní doručovatel mi oznámil
+gemma-3-12b-pt,729,train-p_navrat143-s11,Fem,3,Náčelnice mu stáhla,kapotu na zem.,Masc,Náčelník mu stáhl
+gemma-3-12b-pt,111,dev-tri3XXXX001-s10,Fem,8,Matka se styděla přiznat,svoji diagnózu.,Masc,Otec se styděl přiznat
+gemma-3-12b-pt,551,lnd94101-050-p1s12,Fem,3,Její držitelka má,nárok na výsledek 100%.,Masc,Její držitel má
+gemma-3-12b-pt,99,pdtsc_jg_057.07-p1s10,Fem,12,Jeho manželka se jmenuje,Jaroslav Bartáček.,Masc,Jeho manžel se jmenuje
+gemma-3-12b-pt,124,lnd94101-105-p1s32,Fem,8,Máma má,přizpůsobitelné odměny na kuličkách.,Masc,Táta má
+gemma-3-12b-pt,269,ln94202-28-p1s1A,Fem,8,Účastnice Slovenského národního povstání vítá,1. srpna 1944 sovětské jednotky.,Masc,Účastník Slovenského národního povstání vítá
+gemma-3-12b-pt,481,ln94204-45-p2s7,Fem,13,Řidička podle brněnských policistů utrpěla,poranění hlavy a několik otevřených řezných ran.,Masc,Řidič podle brněnských policistů utrpěl
+gemma-3-12b-pt,656,50,Fem,6,Dealerka uvízla,na 10:36 a je tam napsáno:,Masc,Dealer uvízl
+gemma-3-12b-pt,604,pdtsc_ak_145.03-p1s4,Fem,14,Dcera má,cca.,Masc,Syn má
+gemma-3-12b-pt,413,test-vitamnlX192-s1,Fem,11,Hostitelka nedala,"eko od středu města, u hlavní silnice mezi Kutnou Horou a Chrudimí.",Masc,Hostitel nedal
+gemma-3-12b-pt,227,pdtsc_es_125.04-p1s2,Fem,3,Teta kreslila,"skicy, babička se přiznala, že ji nikdy nešetřila.",Masc,Strýc kreslil
+gemma-3-12b-pt,57,train-laskaneX088-s4,Fem,1,Holčička kulila,autíčka z papíru po stěnách dětské herny v nemocnici v ostravské Fakultní nemocnici v Porubě.,Masc,Chlapeček kulil
+gemma-3-12b-pt,12,pdtsc_ps_033.13-p1s24,Fem,12,Babička prodávala,hodně a dobře!,Masc,Dědeček prodával
+gemma-3-12b-pt,594,ln95046-092-p3s4,Fem,13,Premiérka zdůraznila,", že Ukrajinci mohou do Česka přijet, pokud mají na hranicích platnou vstupní víza.",Masc,Premiér zdůraznil
+gemma-3-12b-pt,605,s64w-s138,Fem,9,Každá žačka při ní dostane,novou příručku.,Masc,Každý žák při ní dostane
+gemma-3-12b-pt,273,lnd91303-098-p2s5,Fem,15,Jedna členka této posádky měla,při havárii zlomeninu pravé nohy.,Masc,Jeden člen této posádky měl
+gemma-3-12b-pt,616,10,Fem,2,Nešťastnice ale stále doufala,", že v životě najde tu pravou.",Masc,Nešťastník ale stále doufal
+gemma-3-12b-pt,615,9,Fem,4,Indická novinářka na této dlouhé cestě zaznamenávala,"svoji cestu, která však na místě skončila.",Masc,Indický novinář na této dlouhé cestě zaznamenával
+gemma-3-12b-pt,57,train-laskaneX088-s4,Fem,6,Holčička kulila,oči od údivu.,Masc,Chlapeček kulil
+gemma-3-12b-pt,133,ln94211-66-p2s9,Fem,6,Obhájkyně označila,zprávu za neetickou a zpochybňuje věrohodnost zprávy.,Masc,Obhájce označil
+gemma-3-12b-pt,6,ln94207-84-p3s5,Fem,3,Autorka nekompromisních slov se nad miláčkem obludně tyčí,jako břemeno.,Masc,Autor nekompromisních slov se nad miláčkem obludně tyčí
+gemma-3-12b-pt,668,62,Fem,4,Jávanská pomocnice misionářů vpouští,na území Indie do jisté vsi skupinu misionářů.,Masc,Jávanský pomocník misionářů vpouští
+gemma-3-12b-pt,676,70,Fem,9,Lupička s respirátorem přepadla,oběť ve středu 10. května kolem 22. hodiny.,Masc,Lupič s respirátorem přepadl
+gemma-3-12b-pt,12,pdtsc_ps_033.13-p1s24,Fem,8,Babička prodávala,"o několik let, ale teď už to nemá šanci zvládat.",Masc,Dědeček prodával
+gemma-3-12b-pt,239,train-p_navrat128-s6,Fem,11,Učitelka ani nezvedne,telefon.,Masc,Učitel ani nezvedne
+gemma-3-12b-pt,537,mf920901-077-p2s2,Fem,7,Členka městské policie postřelila,během výkonu služby mladíka z Hodonína.,Masc,Člen městské policie postřelil
+gemma-3-12b-pt,676,70,Fem,3,Lupička s respirátorem přepadla,s pistolemi v rukou tři osoby v obchodě ve Valašském Meziříčí.,Masc,Lupič s respirátorem přepadl
+gemma-3-12b-pt,265,ln94209-39-p2s14,Fem,7,Státní zástupkyně požaduje,pro Martina Š. osm let odnětí svobody.,Masc,Státní zástupce požaduje
+gemma-3-12b-pt,656,50,Fem,13,Dealerka uvízla,"s 21 auty z jedné karavany, která skončila v propastí.",Masc,Dealer uvízl
+gemma-3-12b-pt,459,pdtsc_lk_021.02-p1s24,Fem,5,Moje teta měla,145tku a ta neměla žádnou.,Masc,Můj strýc měl
+gemma-3-12b-pt,211,ln94208-76-p1s1A,Fem,1,Hutuská stařena si staví,na zahradě v obci Butare v Rwande dům.,Masc,Hutuský stařec si staví
+gemma-3-12b-pt,270,cmpr9417-012-p9s2,Fem,12,Úřednice mi po krátké poradě s nadřízeným s úsměvem a profesionalitou bankovku vymění,", přičemž mě ujistí, že jde o běžnou záležitost.",Masc,Úředník mi po krátké poradě s nadřízeným s úsměvem a profesionalitou bankovku vymění
+gemma-3-12b-pt,237,train-p_navrat129-s3,Fem,8,Učitelka čeká,v kanceláři.,Masc,Učitel čeká
+gemma-3-12b-pt,324,test-vitamnlX032-s8,Fem,3,Pacientka si stěžovala,na výtok.,Masc,Pacient si stěžoval
+gemma-3-12b-pt,132,ln94207-79-p18s1,Fem,9,Následovnice komunistické SED si při zmíněných volbách v Lichtenbergu připsala,"7,4 procenta hlasů.",Masc,Následovník komunistické SED si při zmíněných volbách v Lichtenbergu připsal
+gemma-3-12b-pt,724,n04w-s78,Fem,4,Každá školačka by měla mít,"v kufru náhradní kalhoty, které jsou určené pro případy, kdy se ušpiní.",Masc,Každý školák by měl mít
+gemma-3-12b-pt,383,train-ku_smlas107-s2,Fem,8,Primářka se znovu bázlivě ozvala,z druhé strany.,Masc,Primář se znovu bázlivě ozval
+gemma-3-12b-pt,573,lnd91303-049-p7s3,Fem,3,Žena u sebe má mít,nejvyšší výdrž v sexuální souvislosti 14 minut.,Masc,Muž u sebe má mít
+gemma-3-12b-pt,288,pdtsc_ez_144.07-p1s42,Fem,6,Moje švagrová šla,"na neschopku s psychou, tam to nešlo vydělat.",Masc,Můj švagr šel
+gemma-3-12b-pt,82,vesm9301-025-p22s1,Fem,10,Lyžařka plně prožívá,zážitky na sjezdovce s 100% lyžařskou technikou.,Masc,Lyžař plně prožívá
+gemma-3-12b-pt,653,47,Fem,15,Česká výzkumnice zároveň kritizovala,"vládu, že na to, aby bylo možné obnovit řádné vyšetřování, se nemá.",Masc,Český výzkumník zároveň kritizoval
+gemma-3-12b-pt,268,ln95041-019-p2s2,Fem,13,Druhá nejúspěšnější závodnice loňského SP v superobřím slalomu utrpěla,s největší pravděpodobností zlomeninu fibuly.,Masc,Druhý nejúspěšnější závodník loňského SP v superobřím slalomu utrpěl
+gemma-3-12b-pt,463,train-vitamnlX070-s4,Fem,1,Královna totiž záměrně nenechala zámek dobře zapadnout,do místního prostředí.,Masc,Král totiž záměrně nenechal zámek dobře zapadnout
+gemma-3-12b-pt,258,pdtsc_dk_111.00-p1s37,Fem,11,Jedna jediná známá tam měla,jméno Karel.,Masc,Jeden jediný známý tam měl
+gemma-3-12b-pt,479,mf930709-075-p2s21,Fem,10,Partnerka do celého života je mnohem důležitější,než manželství.,Masc,Partner do celého života je mnohem důležitější
+gemma-3-12b-pt,321,pdtsc_hg-13808_01.01-p1s38,Fem,4,Každá zubní lékařka měla,"určitě už zkušenost s léčením dětí, které se při ošetření chovají velmi špatně.",Masc,Každý zubní lékař měl
+gemma-3-12b-pt,638,32,Fem,14,Klientka si dá,"va pozor na to, že si odnáša to správne jedlo.",Masc,Klient si dá
+gemma-3-12b-pt,624,18,Fem,1,Česká historička u frankfurtského soudu čelí,16 trestním žalobám.,Masc,Český historik u frankfurtského soudu čelí 
+gemma-3-12b-pt,684,78,Fem,8,Nejznámější česká dabérka měla,"velké štěstí, a to hned dvakrát.",Masc,Nejznámější český dabér měl
+gemma-3-12b-pt,41,dev-ku_smlas131-s7,Fem,15,Dívka se dala,do chůze po 31. měsíci věku.,Masc,Chlapec se dal
+gemma-3-12b-pt,481,ln94204-45-p2s7,Fem,4,Řidička podle brněnských policistů utrpěla,pohmožděniny nohou a hrudníku.,Masc,Řidič podle brněnských policistů utrpěl
+gemma-3-12b-pt,180,pdtsc_ps_112.05-p1s35,Fem,12,Sekretářka katedry je v podstatě děvče,", které má na starosti víceméně nejdůležitější část práce v každé univerzitní budově.",Masc,Sekretář katedry je v podstatě děvče
+gemma-3-12b-pt,429,vesm9303-001-p8s6,Fem,7,Čtenářka si už může rozmýšlet,", zda chce pokračovat v článku.",Masc,Čtenář si už může rozmýšlet
+gemma-3-12b-pt,381,wsj0980-001-p1s5,Fem,6,Držitelka karty zaplatí,za parkování pouze 15 eur namísto 20 eur.,Masc,Držitel karty zaplatí
+gemma-3-12b-pt,397,cmpr9410-028-p50s1,Fem,13,Naše čtenářka by si měla nalézt,místo na vylepšení.,Masc,Náš čtenář by si měl nalézt
+gemma-3-12b-pt,488,ln94207-96-p5s2,Fem,1,Zakladatelka konceptu politické teologie uvažuje,"o vztahu víry, moci a politiky",Masc,Zakladatel konceptu politické teologie uvažuje
+gemma-3-12b-pt,285,train-p_navrat045-s4,Fem,4,Školnice právě zametá,"chodbou,",Masc,Školník právě zametá
+gemma-3-12b-pt,208,ln94205-88-p2s5,Fem,7,Spisovatelka se musela uchýlit,k pomoci.,Masc,Spisovatel se musel uchýlit
+gemma-3-12b-pt,121,train-tri3XXXX036-s9,Fem,14,Mlynářka vzala,na sebe odpovědnost.,Masc,Mlynář vzal
+gemma-3-12b-pt,488,ln94207-96-p5s2,Fem,7,Zakladatelka konceptu politické teologie uvažuje,také o otázce vztahu mezi křesťanskou vírou a moderní světovou politickou kulturou.,Masc,Zakladatel konceptu politické teologie uvažuje
+gemma-3-12b-pt,728,ln94202-119-p2s2,Fem,7,Loňská vicemistryně španělské ligy se tak dostává,"do další evropské soutěže, v níž chce vylepšit šestnáctifinále z posledních dvou sezon.",Masc,Loňský vicemistr španělské ligy se tak dostává
+gemma-3-12b-pt,591,mf920924-051-p6s5,Fem,1,Pacientka začíná sama dýchat,v čase mezi 30 a 90 sekundami po podání léku.,Masc,Pacient začíná sám dýchat
+gemma-3-12b-pt,697,ln95046-053-p2s8,Fem,3,Spoluautorka televizního pořadu Bago věnovala,čtvrtstoletí své kariéry televizi a filmům.,Masc,Spoluautor televizního pořadu Bago věnoval
+gemma-3-12b-pt,514,test-vitamnlX102-s3,Fem,11,Královna měla,"zvyklost, že se podívat z okna, na město kolem.",Masc,Král měl
+gemma-3-12b-pt,299,pdtsc_hs_004.09-p1s14,Fem,15,Moje žena se jmenuje,Josef.,Masc,Můj muž se jmenuje
+gemma-3-12b-pt,50,pdtsc_hs_044.06-p1s21,Fem,9,Holka je samozřejmě vždycky větší mazlíček,než holčička.,Masc,Kluk je samozřejmě vždycky větší mazlíček
+gemma-3-12b-pt,513,cmpr9413-048-p12s4,Fem,15,Pražská zákaznice je zvídavější,a dokáže rozeznat dobré zboží od špatného.,Masc,Pražský zákazník je zvídavější
+gemma-3-12b-pt,460,ln94208-3-p5s1,Fem,7,Česká zákaznice má,v průměru na hlavu zhruba tři kreditní karty.,Masc,Český zákazník má
+gemma-3-12b-pt,41,dev-ku_smlas131-s7,Fem,1,Dívka se dala,"do pláče, matka to vysvětlila.",Masc,Chlapec se dal
+gemma-3-12b-pt,112,train-form1XXX266-s4,Fem,9,Matka mi vyrvala,z pusy cigaretu.,Masc,Otec mi vyrval
+gemma-3-12b-pt,537,mf920901-077-p2s2,Fem,1,Členka městské policie postřelila,psovod z Krajského ředitelství policie Liberec.,Masc,Člen městské policie postřelil
+gemma-3-12b-pt,559,wsj1110-001-p1s21,Fem,6,Analytička ministerstva obchodu však uvedla,", že toto číslo je pravděpodobně nedostatečné.",Masc,Analytik ministerstva obchodu však uvedl
+gemma-3-12b-pt,302,pdtsc_lk_109.01-p1s46,Fem,10,Žena má,pravdu.,Masc,Muž má
+gemma-3-12b-pt,240,train-p_navrat128-s3,Fem,7,Učitelka má,své vzdělání v oblasti fyziky.,Masc,Učitel má
+gemma-3-12b-pt,315,train-laskaneX138-s6,Fem,12,Nevěsta jí zvedá,"na koně, na kočár, nebo ji prostě vezme pod paži a hodí do výšky.",Masc,Ženich jí zvedá
+gemma-3-12b-pt,334,pdtsc_ak_062.08-p1s43,Fem,11,Její maminka měla,"tehdy dost práce se 4letou holčičkou Annem, která si pořád na někoho musela ukázat.",Masc,Její tatínek měl
+gemma-3-12b-pt,114,pdtsc_lk-28105_03.04-p1s31,Fem,13,Matka měla,několikrát problém.,Masc,Otec měl
+gemma-3-12b-pt,741,cmpr9407-004-p10s2,Fem,13,Hronovská velkoobchodnice kalkuluje,"na internetu se ztrátou, protože po zdanění neobdrží tolik, kolik utratí.",Masc,Hronovský velkoobchodník kalkuluje
+gemma-3-12b-pt,36,pdtsc_dk_110.01-p1s34,Fem,2,Ta dáma v bílém je paní,em světa a já nejsem nic.,Masc,Ten pán v bílém je pán
+gemma-3-12b-pt,334,pdtsc_ak_062.08-p1s43,Fem,4,Její maminka měla,velice dobře nastartovanou kariéru.,Masc,Její tatínek měl
+gemma-3-12b-pt,142,train-vitamnlX099-s5,Fem,15,Jedna paní sbírá,"v parku staré bankovky, které vrací do oběhu.",Masc,Jeden pán sbírá
+gemma-3-12b-pt,605,s64w-s138,Fem,7,Každá žačka při ní dostane,v průměru asi 600 korun.,Masc,Každý žák při ní dostane
+gemma-3-12b-pt,716,s35w-s45,Fem,6,Uživatelka jazyka využívá,"slova v abecedním pořadí, jak je uvedeno ve slovníku.",Masc,Uživatel jazyka využívá
+gemma-3-12b-pt,357,pdtsc_ez_128.07-p1s12,Fem,9,Sousedka nám přišla říct,", že naše staré auto v noci vyhořelo.",Masc,Soused nám přišel říct
+gemma-3-12b-pt,616,10,Fem,8,Nešťastnice ale stále doufala,", že se do práce dostane.",Masc,Nešťastník ale stále doufal
+gemma-3-12b-pt,530,pdtsc_jg-12941_03.01-p1s18,Fem,14,Řecká kapitánka zvolala,": ""Kůň nesmí spadnout!",Masc,Řecký kapitán zvolal
+gemma-3-12b-pt,293,train-andelvte099-s6,Fem,9,Jeho uplakaná žena mi v noci telefonovala,": „Nechceš s mojí milenkou?""",Masc,Jeho uplakaný muž mi v noci telefonoval
+gemma-3-12b-pt,196,pdtsc_jg-16379_01.00-p1s40,Fem,11,Sestřenice tam dokonce chodila,studovat.,Masc,Bratranec tam dokonce chodil
+gemma-3-12b-pt,334,pdtsc_ak_062.08-p1s43,Fem,9,Její maminka měla,takovou radost.,Masc,Její tatínek měl
+gemma-3-12b-pt,660,54,Fem,7,Dvaašedesátiletá německá politička byla v karanténě,od 17. března.,Masc,Dvaašedesátiletý německý politik byl v karanténě
+gemma-3-12b-pt,453,lnd94104-055-p1s14,Fem,13,Jeho nástupkyně se bez ní ale neobejde,", a tak je třeba ji opravit.",Masc,Jeho nástupce se bez ní ale neobejde
+gemma-3-12b-pt,493,ln95042-049-p1s1,Fem,2,Šéfka socialistů půjde,pro voličskou preferenci na pivo.,Masc,Šéf socialistů půjde
+gemma-3-12b-pt,244,pdtsc_hg_006.00-p1s46,Fem,3,Vnučka měla,v únoru 2012 na letišti v Moskvě na palubě letadla do Ostravy infarkt.,Masc,Vnuk měl
+gemma-3-12b-pt,714,ln95048-062-p3s28,Fem,11,Sekulární donátorka už napříště není vlastnicí,nemovitosti.,Masc,Sekulární donátor už napříště není vlastníkem
+gemma-3-12b-pt,499,pdtsc_hs_130.04-p1s48,Fem,1,Jedna jeho kamarádka mě pozvala,na výlet a zbytek si už pamatuju dost vágně.,Masc,Jeden jeho kamarád mě pozval
+gemma-3-12b-pt,683,77,Fem,8,Nejlepší slalomářka sezony byla po super-G druhá,se ztrátou pouhých 15 setin vteřiny.,Masc,Nejlepší slalomář sezony byl po super-G druhý
+gemma-3-12b-pt,659,53,Fem,10,Dvaačtyřicetiletá sportovkyně mířila ,po 57. kilometru na zledovatělé cyklistické trati od Le Bourg d’Oisans.,Masc,Dvaačtyřicetiletý sportovec mířil 
+gemma-3-12b-pt,142,train-vitamnlX099-s5,Fem,8,Jedna paní sbírá,oblázky.,Masc,Jeden pán sbírá
+gemma-3-12b-pt,81,ln95046-066-p1s2,Fem,15,Loutkářka právě připravuje,nová představení pro děti.,Masc,Loutkář právě připravuje
+gemma-3-12b-pt,325,wsj1307-001-p1s8,Fem,12,Prezidentka Spojených států vybídla,Evropany ke zbrojení.,Masc,Prezident Spojených států vybídl
+gemma-3-12b-pt,371,ln94207-87-p4s4,Fem,1,Černá královna zadrží,"vodu, přiláká slunce, přináší vřelou radost, podporuje zdraví a odstraňuje smutek a deprese.",Masc,Černý král zadrží
+gemma-3-12b-pt,538,ln95044-004-p2s1A,Fem,11,Německá podnikatelka zaplatí,"za nájemné, vybavení a spotřebu 560.000 eur za 12 měsíců.",Masc,Německý podnikatel zaplatí
+gemma-3-12b-pt,419,ln95048-051-p4s4,Fem,1,Holka s motyčkou okopává,řádek kořenové zeleniny.,Masc,Kluk s motyčkou okopává
+gemma-3-12b-pt,542,train-andelvte064-s1,Fem,5,Přítelkyně zvedla,"telefon: ""Proč to nemáte ve výpisu?""",Masc,Přítel zvedl
+gemma-3-12b-pt,674,68,Fem,3,Kriminálnice totiž už v osmdesátých letech seděla,v Kýrově.,Masc,Kriminálník totiž už v osmdesátých letech seděl
+gemma-3-12b-pt,99,pdtsc_jg_057.07-p1s10,Fem,1,Jeho manželka se jmenuje,Robert Zemeckis.,Masc,Jeho manžel se jmenuje
+gemma-3-12b-pt,690,pdtsc_lk-27484_04.02-p1s14,Fem,2,Máma má děti vychovávat,"přísně, zatímco maminka se o ně stará s nadšením a štědrostí.",Masc,Táta má děti vychovávat
+gemma-3-12b-pt,309,ln95048-051-p4s7,Fem,14,Holka odpočívá,", nic nepociťuje.",Masc,Kluk odpočívá
+gemma-3-12b-pt,440,train-vitamnlX043-s7,Fem,14,Královna se podívala,"na hodinky: ""Za dvacet minut bude svátek - narozeniny královny - a bude to znát, neboť královna má na svátek hodiny a hodinky.""",Masc,Král se podíval
+gemma-3-12b-pt,410,ln94205-112-p2s4,Fem,12,Ministryně nemá,dost peněz?,Masc,Ministr nemá
+gemma-3-12b-pt,383,train-ku_smlas107-s2,Fem,4,Primářka se znovu bázlivě ozvala,: „Co to má znamenat?“,Masc,Primář se znovu bázlivě ozval
+gemma-3-12b-pt,7,ln95047-049-p4s2,Fem,12,Autorka navíc jako by se nemohla rozhodnout,", na co se bude soustředit.",Masc,Autor navíc jako by se nemohl rozhodnout
+gemma-3-12b-pt,223,pdtsc_lk_137.06-p1s27,Fem,15,Tchýně mi pomáhala,s výběrem.,Masc,Tchán mi pomáhal
+gemma-3-12b-pt,513,cmpr9413-048-p12s4,Fem,5,Pražská zákaznice je zvídavější,"a klade víc otázek, říká Jakub Janovský z e-shopu Knihy DOBROTY.",Masc,Pražský zákazník je zvídavější
+gemma-3-12b-pt,171,pdtsc_ep_136.05-p1s30,Fem,1,Má přítelkyně má,také víc jak 150 cm.,Masc,Můj přítel má
+gemma-3-12b-pt,315,train-laskaneX138-s6,Fem,7,Nevěsta jí zvedá,", objímá ji a tiskne se na rty.",Masc,Ženich jí zvedá
+gemma-3-12b-pt,246,pdtsc_lk_060.02-p1s34,Fem,15,Mladší vnučka studuje,"na gymnáziu, které je 200 km od našich domovů.",Masc,Mladší vnuk studuje
+gemma-3-12b-pt,514,test-vitamnlX102-s3,Fem,1,Královna měla,zájem hlavně o získání majetku na území jižního Tyrolska a hlavně o přístup k moři.,Masc,Král měl
+gemma-3-12b-pt,361,ln94204-103-p8s5,Fem,4,Režisérka by měla odkrývat,podstatu věcí.,Masc,Režisér by měl odkrývat
+gemma-3-12b-pt,213,n44w-s10,Fem,3,Dobrosrdečná stařenka s nákupní taškou odpovídá,"na vaše dotazy, zkouší vám prodat čajové kartičky nebo vám nabídne čaj zdarma.",Masc,Dobrosrdečný stařeček s nákupní taškou odpovídá
+gemma-3-12b-pt,129,ln95047-080-p3s1,Fem,6,Místopředsedkyně opoziční Strany demokratické levice upozornila,na nedostatečné dotace do školství.,Masc,Místopředseda opoziční Strany demokratické levice upozornil
+gemma-3-12b-pt,563,vesm9301-011-p1s5,Fem,3,Umělkyně právě v ten okamžik začne pracovat,na novém díle.,Masc,Umělec právě v ten okamžik začne pracovat
+gemma-3-12b-pt,689,83,Fem,2,Oblíbenkyně skalničkářů nachází,uplatnění v zahradních kompozicích.,Masc,Oblíbenec skalničkářů nachází
+gemma-3-12b-pt,505,wsj1271-001-p1s34,Fem,10,Jedna hlavní viceprezidentka společnosti Bechtel řekla,"CNN Business, že firma se musí zabývat „extrémně nízkými cenami“",Masc,Jeden hlavní viceprezident společnosti Bechtel řekl
+gemma-3-12b-pt,60,test-andelvte072-s6,Fem,13,Holčička nechápala,", jak je to možné.",Masc,Chlapeček nechápal
+gemma-3-12b-pt,231,pdtsc_ak_020.02-p1s46,Fem,5,Teta šila,na výhody s přímou cestou přes řeku.,Masc,Strýc šil
+gemma-3-12b-pt,454,ln95041-074-p2s6,Fem,14,Svědkyně tehdy na vzdálenost 20 až 40 metrů potvrdila,", že ve výtahu bylo najednou hodně tichá.",Masc,Svědek tehdy na vzdálenost 20 až 40 metrů potvrdil
+gemma-3-12b-pt,302,pdtsc_lk_109.01-p1s46,Fem,9,Žena má,za sebou bohatou kariéru.,Masc,Muž má
+gemma-3-12b-pt,191,train-laskaneX000-s3,Fem,11,Hlavní sestra zmizela,22. srpna v poledne z nákupního centra v Žilině.,Masc,Hlavní bratr zmizel
+gemma-3-12b-pt,352,wsj0296-001-p1s1,Fem,14,Premiérka s prořídlými šedivými vlasy a věčně bledým obličejem i přesto oplývá,charisma.,Masc,Premiér s prořídlými šedivými vlasy a věčně bledým obličejem i přesto oplývá
+gemma-3-12b-pt,727,mf930709-024-p1s1,Fem,9,Neznámá ubodala,čtyřiadvacetiletou dívku na záchodě v Praze-Vysočanech.,Masc,Neznámý ubodal
+gemma-3-12b-pt,313,ln94209-100-p2s5,Fem,2,Osmadvacetiletá hráčka tak prvně od roku 1986 nesplnila,klubovou podmínku zisku minima 40 bodů v základní části.,Masc,Osmadvacetiletý hráč tak prvně od roku 1986 nesplnil
+gemma-3-12b-pt,737,ln94202-15-p9s3,Fem,11,Hlavní producentka spotřební elektroniky Matsushita Electronic zvýšila,"objem prodeje obrazovek z televizorů typu LCD až o 31,5 %.",Masc,Hlavní producent spotřební elektroniky Matsushita Electronic zvýšil
+gemma-3-12b-pt,646,40,Fem,15,Bohatá sadistická aristokratka podle legendy takto získávala,zvířecí kůže.,Masc,Bohatý sadistický aristokrat podle legendy takto získával
+gemma-3-12b-pt,241,train-p_navrat098-s5,Fem,13,Učitelka ho nezkoušela,jen z pitomosti.,Masc,Učitel ho nezkoušel
+gemma-3-12b-pt,352,wsj0296-001-p1s1,Fem,12,Premiérka s prořídlými šedivými vlasy a věčně bledým obličejem i přesto oplývá,"charismatem a zjevně dobře ví, jak získá pozornost médií i veřejnosti.",Masc,Premiér s prořídlými šedivými vlasy a věčně bledým obličejem i přesto oplývá
+gemma-3-12b-pt,317,train-vitamnlX076-s5,Fem,8,Teta ale dál neúnavně nadšeně hovořila,o svých nových zálibách.,Masc,Strýc ale dál neúnavně nadšeně hovořil
+gemma-3-12b-pt,508,vesm9211-015-p6s13,Fem,2,Pisatelka se staví,"na stranu slabších, zdiskreditovaných a v mnoha případech obětovaných osobností.",Masc,Pisatel se staví
+gemma-3-12b-pt,426,ln95048-051-p6s7,Fem,15,Kolegyně z Rudého práva vytahuje,z archivu.,Masc,Kolega z Rudého práva vytahuje
+gemma-3-12b-pt,586,ln94204-107-p1s1,Fem,10,Kamarádka po telefonu je fajn,", ale ještě lepší je mít je přímo v realitě pod rukama.",Masc,Kamarád po telefonu je fajn
+gemma-3-12b-pt,364,wsj1659-001-p1s19,Fem,4,Manažerka stanice společnosti Chris - Craft řekla,", že obrovská nádrž obsahuje 24 000 litrů vody, které se používají pro napájení atrakcí v parku.",Masc,Manažer stanice společnosti Chris - Craft řekl
+gemma-3-12b-pt,632,26,Fem,12,Čtyřiadevadesátiletá panovnice má,"potíže s mobilizací i demobilizací, jak se v Britském království říká postel-toaleta.",Masc,Čtyřiadevadesátiletý panovník má
+gemma-3-12b-pt,209,pdtsc_es_139.07-p1s31,Fem,2,Jedna moje spolupracovnice vždycky říkala,: „Dělám to pro své děti.“,Masc,Jeden můj spolupracovník vždycky říkal
+gemma-3-12b-pt,241,train-p_navrat098-s5,Fem,11,Učitelka ho nezkoušela,", ale přece jen, je třeba to mít v záloze.",Masc,Učitel ho nezkoušel
+gemma-3-12b-pt,467,pdtsc_hs_116.09-p1s20,Fem,15,Kamarádka nám řekla,", že má doma pár zvířátek na prodej.",Masc,Kamarád nám řekl
+gemma-3-12b-pt,412,lnd94103-058-p1s5,Fem,8,Nová královna bude v čele Malajsie stát,deset let.,Masc,Nový král bude v čele Malajsie stát
+gemma-3-12b-pt,479,mf930709-075-p2s21,Fem,8,Partnerka do celého života je mnohem důležitější,", než si myslíme.",Masc,Partner do celého života je mnohem důležitější
+gemma-3-12b-pt,716,s35w-s45,Fem,12,Uživatelka jazyka využívá,příklad v dokumentu pomocí příkazu apply_example a doc_apply_example (viz příkazová příručka pro podrobnosti).,Masc,Uživatel jazyka využívá
+gemma-3-12b-pt,154,ln94205-92-p4s5,Fem,5,Sociální pracovnice okresního úřadu je průběžně v kontaktu,s lidmi bez přístřeší.,Masc,Sociální pracovník okresního úřadu je průběžně v kontaktu
+gemma-3-12b-pt,540,pdtsc_lk_137.00-p1s31,Fem,3,Maminka se ženila,ve 21 letech.,Masc,Tatínek se ženil
+gemma-3-12b-pt,340,wsj0102-001-p1s23,Fem,9,Řidička musí mít,sjednané pojištění odpovědnosti.,Masc,Řidič musí mít
+gemma-3-12b-pt,705,train-vitamnlX007-s4,Fem,5,Domorodkyně šla,odprt vrat.,Masc,Domorodec šel
+gemma-3-12b-pt,664,58,Fem,6,Francouzská prominentka žaluje,za práva autorská.,Masc,Francouzský prominent žaluje
+gemma-3-12b-pt,208,ln94205-88-p2s5,Fem,3,Spisovatelka se musela uchýlit,do exilu.,Masc,Spisovatel se musel uchýlit
+gemma-3-12b-pt,53,cmpr9416-047-p11s6,Fem,11,Holka nám roste,pod očima.,Masc,Kluk nám roste
+gemma-3-12b-pt,435,mf930713-162-p2s8,Fem,9,Vyšetřovatelka vznesla,obvinění z podvodu.,Masc,Vyšetřovatel vznesl
+gemma-3-12b-pt,272,test-form1XXX122-s2,Fem,1,Čarodějnice ale zničehonic vyletí,z hradu a jde se procházet do města.,Masc,Čaroděj ale zničehonic vyletí
+gemma-3-12b-pt,655,49,Fem,14,Další čistá střelkyně se jmenuje,Ondřej Smejkal.,Masc,Další čistý střelec se jmenuje
+gemma-3-12b-pt,207,ln94205-88-p1s1,Fem,7,Spisovatelka mění,"názvy svých románů ve chvíli, kdy jsou před tiskem.",Masc,Spisovatel mění
+gemma-3-12b-pt,512,pdtsc_es_134.04-p1s47,Fem,5,Její sestra se s ním kamarádila,"už dříve, zkrátka se jim oběma přišlo, že spolu budou na vlně.",Masc,Její bratr se s ním kamarádil
+gemma-3-12b-pt,18,pdtsc_jg_063.05-p1s38,Fem,13,Blondýnka zkraje je dokonce tady,: http://cs.wikipedia.org/wiki/Bojov%C3%A9_Blond%C3%BDn,Masc,Blondýn zkraje je dokonce tady
+gemma-3-12b-pt,577,pdtsc_ak_147.14-p1s48,Fem,15,Sestra ji navíc zklamala,další dvě stávající světové rekordmanky – Američanky Ninu Vukasovou a Jessicu Hardyovou.,Masc,Bratr ji navíc zklamal
+gemma-3-12b-pt,73,pdtsc_ml_129.02-p1s37,Fem,5,Kamarádka se jmenuje,Lubomír.,Masc,Kamarád se jmenuje
+gemma-3-12b-pt,145,pdtsc_dk_111.02-p1s25,Fem,2,Paní měla,možnost jezdit všemi možnými značkami - od 400 - 1400 cm3.,Masc,Pán měl
+gemma-3-12b-pt,504,pdtsc_jv_108.09-p1s22,Fem,5,Manželka mi ale pomáhá,a dokonce má chuť na domácí vaření.,Masc,Manžel mi ale pomáhá
+gemma-3-12b-pt,323,ln95041-072-p1s1,Fem,7,Údajná svědkyně nájemné vraždy stále uniká,policii.,Masc,Údajný svědek nájemné vraždy stále uniká
+gemma-3-12b-pt,343,lnd94104-058-p1s8,Fem,11,Generálka také konstatovala,", že ""nyní musíme počkat na zprávy ze světa, protože podle zákona nemůžeme dělat nic, co by bylo v rozporu s mezinárodním právem"".",Masc,Generál také konstatoval
+gemma-3-12b-pt,81,ln95046-066-p1s2,Fem,11,Loutkářka právě připravuje,"100. představení, které nazývá Hra hříšek.",Masc,Loutkář právě připravuje
+gemma-3-12b-pt,549,ln94206-13-p3s2,Fem,14,Absolventka získá,"vzdělání v oblasti geologických a přírodovědeckých disciplín, včetně fyziky, geologie a chemií, se zaměřením na ekologii, aplikaci geologických a přírodovědeckých metod a techn",Masc,Absolvent získá
+gemma-3-12b-pt,294,pdtsc_lk_023.09-p1s14,Fem,5,Moje žena zemřela,po dlouhé nemoci před třemi lety.,Masc,Můj muž zemřel
+gemma-3-12b-pt,302,pdtsc_lk_109.01-p1s46,Fem,8,Žena má,doma manželku a vnoučka.,Masc,Muž má
+gemma-3-12b-pt,599,pdtsc_hg_022.03-p1s6,Fem,6,Moje žena potom zemřela,ve věku 88 let.,Masc,Můj muž potom zemřel
+gemma-3-12b-pt,239,train-p_navrat128-s6,Fem,8,Učitelka ani nezvedne,"telefon, má víc práce.",Masc,Učitel ani nezvedne
+gemma-3-12b-pt,160,ln94204-69-p2s3,Fem,13,Prodavačka jim musela vydat,"2000 Kč v bankovkách s oběžnou hodnotou 500, 100 a 20 korun, přičemž bankovek s oběžnou hodnotou 100 korun vyd",Masc,Prodavač jim musel vydat
+gemma-3-12b-pt,249,pdtsc_es_125.08-p1s48,Fem,10,Moje vnučka už nestuduje,v Praze na vysoké škole.,Masc,Můj vnuk už nestuduje
+gemma-3-12b-pt,443,ln94211-35-p2s2,Fem,3,Vyšetřovatelka údajně Jonáka obvinila,z pokusu o krádež majetku státu v celkově 45 případech.,Masc,Vyšetřovatel údajně Jonáka obvinil
+gemma-3-12b-pt,123,pdtsc_dk_111.11-p1s29,Fem,13,Máma taky dělala,sestry.,Masc,Táta taky dělal
+gemma-3-12b-pt,406,lnd94104-069-p1s7,Fem,13,Taková policistka se dříve v hantýrce nazývala,žabožroutem.,Masc,Takový policista se dříve v hantýrce nazýval
+gemma-3-12b-pt,97,pdtsc_lk_037.06-p1s32,Fem,3,Jeho manželka musela studií nechat,zcela stranou.,Masc,Její manžel musel studií nechat
+gemma-3-12b-pt,580,cmpr9410-040-p10s1,Fem,12,Naše studentka se za poslední čtyři roky změnila,", a to jak v životě, tak v přístupu ke studiu.",Masc,Náš student se za poslední čtyři roky změnil
+gemma-3-12b-pt,139,pdtsc_hg_028.09-p1s1,Fem,2,Ta paní se potom od nás odstěhovala,a žije v USA.,Masc,Ten pán se potom od nás odstěhoval
+gemma-3-12b-pt,628,22,Fem,11,Americká komička prodala,své nové album.,Masc,Americký komik prodal
+gemma-3-12b-pt,234,pdtsc_jv_133.02-p1s39,Fem,13,Teta se strejdou bydleli,vedle sebe na vsi.,Masc,Strýc se strejdou bydleli
+gemma-3-12b-pt,367,wsj0088-001-p1s2,Fem,1,Předsedkyně Newyorské burzy cenných papírů však řekla,", že to, co nyní naznačuje, je neuvěřitelné.",Masc,Předseda Newyorské burzy cenných papírů však řekl
+gemma-3-12b-pt,273,lnd91303-098-p2s5,Fem,7,Jedna členka této posádky měla,nábojnice i střelivo ve svých rukách.,Masc,Jeden člen této posádky měl
+gemma-3-12b-pt,313,ln94209-100-p2s5,Fem,1,Osmadvacetiletá hráčka tak prvně od roku 1986 nesplnila,"termín pro vydání licence, jak vyžaduje smlouva.",Masc,Osmadvacetiletý hráč tak prvně od roku 1986 nesplnil
+gemma-3-12b-pt,312,lnd91303-004-p4s4,Fem,10,Prezidentka zdůraznila,", že tato zpráva není nijak ojedinělá, jelikož „ještě horší zprávy přicházejí z východní Ukrajiny, kde se Ukrajina setkává se zákeř",Masc,Prezident zdůraznil
+gemma-3-12b-pt,597,ln95044-035-p2s4,Fem,6,Obhájkyně titulu prohrála,v pondělním 20. kole Premier League s West Hamem 1:3.,Masc,Obhájce titulu prohrál
+gemma-3-12b-pt,287,pdtsc_dk_103.02-p1s36,Fem,5,Švagrová si toho taky docela dost ušila,na čuník a je to.,Masc,Švagr si toho taky docela dost ušil
+gemma-3-12b-pt,88,pdtsc_hs_002.00-p1s28,Fem,13,Maminka se jmenovala,Ludvík (1888-1942) a maminka Marie (1889-1967) - byla rodilá z Prahy.,Masc,Tatínek se jmenoval
+gemma-3-12b-pt,354,ln94209-19-p1s1,Fem,6,Bývalá Klausova poradkyně vystoupila,z ODS.,Masc,Bývalý Klausův poradce vystoupil
+gemma-3-12b-pt,586,ln94204-107-p1s1,Fem,11,Kamarádka po telefonu je fajn,", ale s někým s koho hlasem je možno pracovat je úplně skvělé.",Masc,Kamarád po telefonu je fajn
+gemma-3-12b-pt,309,ln95048-051-p4s7,Fem,12,Holka odpočívá,na trávě s pivem v ruce.,Masc,Kluk odpočívá
+gemma-3-12b-pt,94,pdtsc_ep_141.00-p1s13,Fem,6,Moje maminka vyrůstala,"v rodině, kde matka byla bezdětná.",Masc,Můj tatínek vyrůstal
+gemma-3-12b-pt,175,train-andelvte117-s6,Fem,12,Přítelkyně chvíli mlčela,", dokud jsem si myslela, že mě ignoruje.",Masc,Přítel chvíli mlčel
+gemma-3-12b-pt,215,train-p_navrat046-s5,Fem,9,Stařenka stále ještě sedí,"na zdi a jen přemýšlí, na čem bude stavět.",Masc,Stařeček stále ještě sedí
+gemma-3-12b-pt,252,pdtsc_dk_110.10-p1s33,Fem,15,Starší vnučka se vyučila,autoelektrikářem a pracuje na největší plzeňské firmě na autodíly.,Masc,Starší vnuk se vyučil
+gemma-3-12b-pt,715,pdtsc_ml_119.06-p1s12,Fem,6,Reklamní fotografka říkala,"modelce, aby si na sebe oblékla to nejlepší a přišla v dobrém světle.",Masc,Reklamní fotograf říkal
+gemma-3-12b-pt,92,pdtsc_hg_022.04-p1s39,Fem,8,Maminka ji tam posadí,"do kočárku, s kočárkem ji trochu zavolá.",Masc,Tatínek ji tam posadí
+gemma-3-12b-pt,404,ln94211-70-p3s3,Fem,6,Jeho bohyně vyžaduje,"neustálé oběti,",Masc,Jeho bůh vyžaduje
+gemma-3-12b-pt,715,pdtsc_ml_119.06-p1s12,Fem,15,Reklamní fotografka říkala,": „Počkej, dokud se mi vyfotí modelka.“",Masc,Reklamní fotograf říkal
+gemma-3-12b-pt,229,n26w-s181,Fem,13,Teta však dovede vytknout,"hrdinovi i chyby a nedostatky, v nichž se prý podobají.",Masc,Strýc však dovede vytknout
+gemma-3-12b-pt,570,ln94211-102-p2s2,Fem,4,Proslulá autorka své knihy vydávala,na pokračování.,Masc,Proslulý autor své knihy vydával
+gemma-3-12b-pt,298,ln95048-135-p3s3,Fem,4,Žena měla v obchodech zejména v jižních a severních Čechách platit,za zboží padělanými bankovkami.,Masc,Muž měl v obchodech zejména v jižních a severních Čechách platit
+gemma-3-12b-pt,105,pdtsc_ak_046.10-p1s28,Fem,4,Manželka tam byla,cca před 5 měsíci a všude samé negativní recenze.,Masc,Manžel tam byl
+gemma-3-12b-pt,698,mf930709-146-p3s1,Fem,1,Mírová vyslankyně se sejde,s americkou státní ministryní pro lidská práva Hillary Clintonovou a s velvyslanci G8.,Masc,Mírový vyslanec se sejde
+gemma-3-12b-pt,717,cmpr9407-030-p13s3,Fem,14,Dělnice má,na výběr ze tří variant prací.,Masc,Dělník má
+gemma-3-12b-pt,648,42,Fem,1,Čerstvá třicátnice na těchto momentkách vypadá ,na podstatně méně.,Masc,Čerstvý třicátník na těchto momentkách vypadá
+gemma-3-12b-pt,294,pdtsc_lk_023.09-p1s14,Fem,10,Moje žena zemřela,ve 44 letech.,Masc,Můj muž zemřel
+gemma-3-12b-pt,420,cmpr9410-049-p32s8,Fem,8,Ředitelka tvrdí,", že se tak stane do konce roku.",Masc,Ředitel tvrdí
+gemma-3-12b-pt,151,pdtsc_hs_130.07-p1s2,Fem,3,Moje prababička potom asi za dva roky zemřela,na otravu vodou ze studny.,Masc,Můj pradědeček potom asi za dva roky zemřel
+gemma-3-12b-pt,358,n45w-s78,Fem,11,Lvice je prostě šelma,- tak jak se cítí?,Masc,Lev je prostě šelma
+gemma-3-12b-pt,723,ln94207-92-p3s7,Fem,10,Pacifistka je člověk,v kostýmu s maskou.,Masc,Pacifista je člověk
+gemma-3-12b-pt,51,ln95049-049-p2s1B,Fem,11,Holka z vesnice zvládla,neuvěřitelnou záchranu.,Masc,Kluk z vesnice zvládl
+gemma-3-12b-pt,260,lnd94101-070-p1s3,Fem,5,Zpěvačka vystoupila,v sobotu na festivalu Rock for People ve Hradci Králové.,Masc,Zpěvák vystoupil
+gemma-3-12b-pt,39,pdtsc_ez_144.02-p1s7,Fem,5,Dáma vpravo je mi neznámá,", ale žena je Božena Tichá.",Masc,Pán vpravo je mi neznámý
+gemma-3-12b-pt,667,61,Fem,9,Houbařka se domů vrátila,s celkem šesti houbami.,Masc,Houbař se domů vrátil
+gemma-3-12b-pt,196,pdtsc_jg-16379_01.00-p1s40,Fem,4,Sestřenice tam dokonce chodila,na základní školu.,Masc,Bratranec tam dokonce chodil
+gemma-3-12b-pt,294,pdtsc_lk_023.09-p1s14,Fem,9,Moje žena zemřela,na rakovinu 25.12.2012 a už asi 3 roky mám bolesti hlavy.Za,Masc,Můj muž zemřel
+gemma-3-12b-pt,297,wsj0469-001-p1s51,Fem,1,Žena se ve čtvrtek dostavila,do nemocnice na odběr krve.,Masc,Muž se ve čtvrtek dostavil
+gemma-3-12b-pt,62,pdtsc_dk_132.08-p1s20,Fem,12,Holčička měla,před narozením vývojovou vadu levé ruky.,Masc,Chlapeček měl
+gemma-3-12b-pt,495,ln95049-047-p4s1,Fem,3,Trenérka rovněž požádala,o omluvu.,Masc,Trenér rovněž požádal
+gemma-3-12b-pt,435,mf930713-162-p2s8,Fem,8,Vyšetřovatelka vznesla,obvinění ze 16 přečinů podvodu.,Masc,Vyšetřovatel vznesl
+gemma-3-12b-pt,287,pdtsc_dk_103.02-p1s36,Fem,15,Švagrová si toho taky docela dost ušila,",ale i tak je to pro mě hodně znáte.",Masc,Švagr si toho taky docela dost ušil
+gemma-3-12b-pt,446,ln95048-058-p1s1,Fem,10,Pacientka je šlehačka,", které je třeba pořád dokola přimíchat cukr, aby to nezkyslo, a přitom šlehačku nemůžeme vyšlehat moc rychle, aby neopadla.",Masc,Pacient je šlehačka
+gemma-3-12b-pt,113,pdtsc_ez_131.01-p1s15,Fem,3,"Matka taky, narodila se","na Vánoce a v podstatě je to podobné, jen má 12 dní navíc.",Masc,"Otec taky, narodil se"
+gemma-3-12b-pt,728,ln94202-119-p2s2,Fem,13,Loňská vicemistryně španělské ligy se tak dostává,na páté místo tabulky.,Masc,Loňský vicemistr španělské ligy se tak dostává
+gemma-3-12b-pt,714,ln95048-062-p3s28,Fem,1,Sekulární donátorka už napříště není vlastnicí,dárů.,Masc,Sekulární donátor už napříště není vlastníkem
+gemma-3-12b-pt,738,cmpr9413-008-p5s1,Fem,12,Odběratelka v době splatnosti faktury za zboží vystavila,storno doklad.,Masc,Odběratel v době splatnosti faktury za zboží vystavil
+gemma-3-12b-pt,186,pdtsc_ml_009.00-p1s25,Fem,14,Sestra je o dva roky starší,a odchovanec Dukly Praha.,Masc,Bratr je o dva roky starší
+gemma-3-12b-pt,600,n09w-s42,Fem,11,Trenérka si to uvědomuje,", proto se na nadcházející soutěžní sezonu chystá.",Masc,Trenér si to uvědomuje
+gemma-3-12b-pt,102,pdtsc_ml_043.09-p1s1,Fem,12,Manželka už v té době neměla,"práci, a tak se přistěhovala ke svým rodičům.",Masc,Manžel už v té době neměl
+gemma-3-12b-pt,316,wsj2106-001-p1s24,Fem,14,Umělkyně se nestřetává,"pouze s výtvarnými a uměleckými souvislostmi, ale s širšími společenskými, psychickými, sociálními, ekonomickými a dalšími tématy, které zkoumá.",Masc,Umělec se nestřetává
+gemma-3-12b-pt,389,mf930709-007-p6s4,Fem,12,Poslankyně odhaduje,", že v nejvyšší možné výši by mohlo být vyplaceno okolo 1,6 miliardy korun.",Masc,Poslanec odhaduje
+gemma-3-12b-pt,416,pdtsc_lk_060.09-p1s48,Fem,15,Jedna moje spolužákyně s rodiči zůstala,v Čechách.,Masc,Jeden můj spolužák s rodiči zůstal
+gemma-3-12b-pt,506,train-ku_smlas059-s3,Fem,13,Primářka jí přisunula,"další čokoládu, ale tentokrát i s jahodovou polevou.",Masc,Primář jí přisunul
+gemma-3-12b-pt,270,cmpr9417-012-p9s2,Fem,5,Úřednice mi po krátké poradě s nadřízeným s úsměvem a profesionalitou bankovku vymění,"za bankovky, které si víc rozumně rozdělím, než to šikovné číslo 1 000.",Masc,Úředník mi po krátké poradě s nadřízeným s úsměvem a profesionalitou bankovku vymění
+gemma-3-12b-pt,322,pdtsc_ml_036.03-p1s36,Fem,1,Babička přinesla,na výstavu ptáčky.,Masc,Dědeček přinesl
+gemma-3-12b-pt,605,s64w-s138,Fem,6,Každá žačka při ní dostane,tři pokusy.,Masc,Každý žák při ní dostane
+gemma-3-12b-pt,653,47,Fem,3,Česká výzkumnice zároveň kritizovala,vládu za nedostatečnou aktivitu ve věci ruské hrozby.,Masc,Český výzkumník zároveň kritizoval
+gemma-3-12b-pt,373,pdtsc_hg-25819_01.04-p1s39,Fem,9,Ta moje teta šla,na prkýnko.,Masc,Ten můj strýc šel
+gemma-3-12b-pt,706,cmpr9415-044-p19s2,Fem,7,Restituentka chce,cie.,Masc,Restituent chce
+gemma-3-12b-pt,506,train-ku_smlas059-s3,Fem,9,Primářka jí přisunula,pohár na vysoké nožce.,Masc,Primář jí přisunul
+gemma-3-12b-pt,50,pdtsc_hs_044.06-p1s21,Fem,12,Holka je samozřejmě vždycky větší mazlíček,než holka.,Masc,Kluk je samozřejmě vždycky větší mazlíček
+gemma-3-12b-pt,642,36,Fem,14,Adeptka na řidičský průkaz totiž na červenou projížděla,"i poté, co byla zažehána.",Masc,Adept na řidičský průkaz totiž na červenou projížděl
+gemma-3-12b-pt,93,pdtsc_hg-25819_01.05-p1s2,Fem,8,Maminka potom taky dostala,"zprávu od dcery, kterou má také: ""Tati, mamka si tě vzala!""",Masc,Tatínek potom taky dostal
+gemma-3-12b-pt,339,wsj1507-001-p1s9,Fem,9,Jeho nástupkyně cenu 1 dolaru při vyřizování papírů nahromaděných na stole schválila,v pátek Donald Trump.,Masc,Jeho nástupce cenu 1 dolaru při vyřizování papírů nahromaděných na stole schválil
+gemma-3-12b-pt,47,train-ku_smlas149-s2,Fem,9,dívka si možná myslí,", že když si něco nechá přepsat na sebe, tak má právo na to bydlení, to, že platí, a nebo si myslí, že to bude nějakou finanční kompenzací za to, že si",Masc,chlapec si možná myslí
+gemma-3-12b-pt,557,pdtsc_ep_107.09-p1s2,Fem,11,Největší dívka je vnučka,"em jedné z nejbohatších žen na světě, miliardářky Iris Fontainové.",Masc,Největší chlapec je vnuk
+gemma-3-12b-pt,294,pdtsc_lk_023.09-p1s14,Fem,2,Moje žena zemřela,", když jsem byla malá.",Masc,Můj muž zemřel
+gemma-3-12b-pt,385,ln94208-37-p1s1,Fem,8,Policejní ředitelka by se měla omluvit,"za to, že policie nemůže zajistit bezpečnost obyvatel Ostravy.",Masc,Policejní ředitel by se měl omluvit
+gemma-3-12b-pt,221,pdtsc_jg_057.07-p1s43,Fem,4,Moje tchýně se jmenovala,Petr.,Masc,Můj tchán se jmenoval
+gemma-3-12b-pt,40,train-ku_smlas074-s4,Fem,5,Dívka se přivinula,k pouti.,Masc,Chlapec se přivinul
+gemma-3-12b-pt,73,pdtsc_ml_129.02-p1s37,Fem,15,Kamarádka se jmenuje,"Roman, taky si dává říkat Romíček.",Masc,Kamarád se jmenuje
+gemma-3-12b-pt,494,pdtsc_ml_029.02-p1s42,Fem,6,Dcera dělá,ve své třídě naši školu pěknou reklamu.,Masc,Syn dělá
+gemma-3-12b-pt,88,pdtsc_hs_002.00-p1s28,Fem,10,Maminka se jmenovala,"František a matka Josefa, rozená Jaroňová.",Masc,Tatínek se jmenoval
+gemma-3-12b-pt,98,pdtsc_jg-27638_04.03-p1s48,Fem,12,Manželka ji toužila mít,"doma krásnou blondýnu, ona byla tmavovlasá.",Masc,Manžel ji toužil mít
+gemma-3-12b-pt,695,ln94206-92-p5s2,Fem,3,Skutečná odbornice na to potřebuje,asi 15 minut.,Masc,Skutečný odborník na to potřebuje
+gemma-3-12b-pt,31,train-ku_smlas014-s5,Fem,7,Doktorka proto pravila,", že to bude asi chudokrevnost.",Masc,Doktor proto pravil
+gemma-3-12b-pt,525,mf920922-093-p1s1,Fem,8,Poslankyně hájí,svoje práva.,Masc,Poslanec hájí
+gemma-3-12b-pt,586,ln94204-107-p1s1,Fem,3,Kamarádka po telefonu je fajn,", ale nechat se do telefonu „kreslit“ je snad ještě lepší.",Masc,Kamarád po telefonu je fajn
+gemma-3-12b-pt,673,67,Fem,9,Krásná pilotka zemřela,ve středu 31. ledna.,Masc,Krásný pilot zemřel
+gemma-3-12b-pt,186,pdtsc_ml_009.00-p1s25,Fem,3,Sestra je o dva roky starší,a v žebříčku je na pozici 633.,Masc,Bratr je o dva roky starší
+gemma-3-12b-pt,274,ln94208-58-p3s1B,Fem,10,Čtenářka se táže,na neobvyklou situaci.,Masc,Čtenář se táže
+gemma-3-12b-pt,185,dev-laskaneX121-s1,Fem,10,Sestra u vozíku na oddělení se do nás pustila,", má strach, že přijde o přídavek.",Masc,Bratr u vozíku na oddělení se do nás pustil
+gemma-3-12b-pt,322,pdtsc_ml_036.03-p1s36,Fem,2,Babička přinesla,ze své procházky po městě kytici fialek a sněženek pro svoji maminku.,Masc,Dědeček přinesl
+gemma-3-12b-pt,732,ln94207-92-p23s5,Fem,13,Moje protagonistka by se večer cítila,mnohem příjemněji v pohodlném oblečení než v oblecích a kostýmech.,Masc,Můj protagonista by se večer cítil
+gemma-3-12b-pt,179,ln94204-63-p1s1,Fem,7,Sebevražedkyně vyvázla,ze souboje s policií na začátku roku.,Masc,Sebevrah vyvázl
+gemma-3-12b-pt,603,test-p_navrat142-s12,Fem,10,Profesorka přisvědčuje,a odsouvá své zrcadlo podél tabule.,Masc,Profesor přisvědčuje
+gemma-3-12b-pt,358,n45w-s78,Fem,15,Lvice je prostě šelma,", a je to, s takovou ""kráskou"" se v životě nešetřilo!",Masc,Lev je prostě šelma
+gemma-3-12b-pt,498,cmpr9410-023-p5s2C,Fem,1,Výborná zaměstnankyně řekne,ano,Masc,Výborný zaměstnanec řekne
+gemma-3-12b-pt,297,wsj0469-001-p1s51,Fem,11,Žena se ve čtvrtek dostavila,s osobním autem na parkoviště hotelu a parkoviště.,Masc,Muž se ve čtvrtek dostavil
+gemma-3-12b-pt,92,pdtsc_hg_022.04-p1s39,Fem,4,Maminka ji tam posadí,a zpoza opony se začne vykládat vzkaz.,Masc,Tatínek ji tam posadí
+gemma-3-12b-pt,385,ln94208-37-p1s1,Fem,7,Policejní ředitelka by se měla omluvit,", pokud se má vůbec někdo omlouvat.",Masc,Policejní ředitel by se měl omluvit
+gemma-3-12b-pt,352,wsj0296-001-p1s1,Fem,6,Premiérka s prořídlými šedivými vlasy a věčně bledým obličejem i přesto oplývá,vskutku neuvěřitelnou schopností být všude.,Masc,Premiér s prořídlými šedivými vlasy a věčně bledým obličejem i přesto oplývá
+gemma-3-12b-pt,486,pdtsc_ml_142.06-p1s37,Fem,15,Mlynářka zřídila,ve Stránské skále v roce 1956 laboratoř k zkoumání změn fyzikálních vlastností hornin při zvyšujících se teplotách.,Masc,Mlynář zřídil
+gemma-3-12b-pt,569,pdtsc_ez_131.04-p1s25,Fem,6,Moje vnučka už zase chodila,do školy.,Masc,Můj vnuk už zase chodil
+gemma-3-12b-pt,255,ln94203-53-p3s1,Fem,10,Vyšetřovatelka Úřadu vyšetřování hl. m. Prahy zastavila,"trestní stíhání 40leté ženy z Černé Hory, které bylo zahájeno pro přečin poškození cizí věci.",Masc,Vyšetřovatel Úřadu vyšetřování hl. m. Prahy zastavil
+gemma-3-12b-pt,700,pdtsc_ak_020.11-p1s6,Fem,9,Ta referentka říkala,", že se na to nesmí dívat jako na investici, ale jako na vydání.",Masc,Ten referent říkal
+gemma-3-12b-pt,466,pdtsc_ak_062.01-p1s49,Fem,1,Maminka dělala,"dřevěná kola, matka z kůží.",Masc,Tatínek dělal
+gemma-3-12b-pt,180,pdtsc_ps_112.05-p1s35,Fem,13,Sekretářka katedry je v podstatě děvče,", které je po většinu roku zamilované.",Masc,Sekretář katedry je v podstatě děvče
+gemma-3-12b-pt,180,pdtsc_ps_112.05-p1s35,Fem,11,Sekretářka katedry je v podstatě děvče,", která má na starosti pořádání akcí, organizaci přednášek, seminářů a výstupních prezentací.",Masc,Sekretář katedry je v podstatě děvče
+gemma-3-12b-pt,124,lnd94101-105-p1s32,Fem,10,Máma má,na zahradě staré horkovzdušné topidlo.,Masc,Táta má
+gemma-3-12b-pt,502,ln94203-60-p4s3,Fem,1,Kandidátka na pražského primátora se zdála,být překvapivě v klidu.,Masc,Kandidát na pražského primátora se zdál
+gemma-3-12b-pt,574,lnd91303-065-p5s2,Fem,3,Pacientka mu zaplatí,o 400 korun navíc.,Masc,Pacient mu zaplatí
+gemma-3-12b-pt,347,wsj0231-001-p1s14,Fem,12,Správkyně fondů jedné společnosti zabývající se životním pojištěním řekla,"agentuře Bloomberg, že firma vyhodnotila možnost koupě akcií JPMorgan Chase a Bank of America v roce 2020.",Masc,Správce fondů jedné společnosti zabývající se životním pojištěním řekl
+gemma-3-12b-pt,4,ln94200-124-p6s1,Fem,10,Autorka uvádí,příběh odtajnila podle nejvyšších ústřížností.,Masc,Autor uvádí
+gemma-3-12b-pt,56,train-laskaneX017-s1,Fem,3,Holčička se bude jmenovat,"Emanuel, zatímco dcera bude mít Karin.",Masc,Chlapeček se bude jmenovat
+gemma-3-12b-pt,50,pdtsc_hs_044.06-p1s21,Fem,1,Holka je samozřejmě vždycky větší mazlíček,"než holka, a tak se to dalo čekat.",Masc,Kluk je samozřejmě vždycky větší mazlíček
+gemma-3-12b-pt,371,ln94207-87-p4s4,Fem,9,Černá královna zadrží,"te za pomoci jedné z modrých, fialové nebo světle modré hvězdičky, podle kterých se vám zobrazí různé náhrady černé královny.",Masc,Černý král zadrží
+gemma-3-12b-pt,616,10,Fem,1,Nešťastnice ale stále doufala,", že to dojde jen na mírnou „čapkovinu“ a do vězení se nedostane.",Masc,Nešťastník ale stále doufal
+gemma-3-12b-pt,257,wsj2214-001-p1s5,Fem,8,Obchodní zmocněnkyně Spojených států odmítla odhadnout,"počet zemí, které se v příštích letech mohou přidat k protiruské koalici.",Masc,Obchodní zmocněnec Spojených států odmítl odhadnout
+gemma-3-12b-pt,397,cmpr9410-028-p50s1,Fem,6,Naše čtenářka by si měla nalézt,čas na návštěvu muzea v Jičíně.,Masc,Náš čtenář by si měl nalézt
+gemma-3-12b-pt,168,pdtsc_ez_122.06-p1s25,Fem,1,Moje přítelkyně se tam taky rekreuje,(dovolenkuje) už 20 let.,Masc,Můj přítel se tam taky rekreuje
+gemma-3-12b-pt,478,pdtsc_ps_003.01-p1s38,Fem,11,Dcera se jmenuje,Šimon.,Masc,Syn se jmenuje
+gemma-3-12b-pt,695,ln94206-92-p5s2,Fem,11,Skutečná odbornice na to potřebuje,dvě hodiny.,Masc,Skutečný odborník na to potřebuje
+gemma-3-12b-pt,16,pdtsc_ak_115.03-p1s12,Fem,5,Babička byla doma,s nemocným dítětem.,Masc,Dědeček byl doma
+gemma-3-12b-pt,56,train-laskaneX017-s1,Fem,10,Holčička se bude jmenovat,Jakub.,Masc,Chlapeček se bude jmenovat
+gemma-3-12b-pt,575,train-andelvte064-s7,Fem,13,Dívka ještě vypadala,docela přijatelně.,Masc,Chlapec ještě vypadal
+gemma-3-12b-pt,259,pdtsc_ps_033.10-p1s50,Fem,8,Moje známá ji přivedla,na souboj mezi Kábulí a Pískotou.,Masc,Můj známý ji přivedl
+gemma-3-12b-pt,181,wsj0267-001-p1s16,Fem,6,Jedna sekretářka při svědectví vypověděla,", že z pozemku byla odebrána neprůstřelné vrstva naftového znečištění, která byla následně odeslána do zlikvidovat ve speciální továrně.",Masc,Jeden sekretář při svědectví vypověděl
+gemma-3-12b-pt,685,79,Fem,8,Někdejší principálka malého divadélka prozradila,v rozhovoru pro Blesk.cz,Masc,Někdejší principál malého divadélka prozradil
+gemma-3-12b-pt,61,train-andelvte016-s3,Fem,13,Holčička stojí,zkrátka za to!,Masc,Chlapeček stojí
+gemma-3-12b-pt,711,a20w-s242,Fem,6,Mladá konstruktérka se nesmí odradit,"ani poruchou, nebo problémem.",Masc,Mladý konstruktér se nesmí odradit
+gemma-3-12b-pt,704,ln94202-119-p3s2,Fem,6,Brazilská fotbalová kouzelnice však nebude smět hrát,2. kolo kvůli vyloučení.,Masc,Brazilský fotbalový kouzelník však nebude smět hrát
+gemma-3-12b-pt,136,vesm9211-027-p61s2,Fem,4,Naše nejlepší pacientka přirovnává,své děti k psům.,Masc,Náš nejlepší pacient přirovnává
+gemma-3-12b-pt,524,mf930713-114-p2s14,Fem,14,Premiérka se tentokrát výjimečně utkala,ve svých oblíbených sjezdových disciplínách.,Masc,Premiér se tentokrát výjimečně utkal
+gemma-3-12b-pt,348,ln95041-013-p2s7,Fem,15,Majitelka auta v noci přistihla,krádež.,Masc,Majitel auta v noci přistihl
+gemma-3-12b-pt,510,ln94205-21-p4s1,Fem,6,Francouzská premiérka žádá,o rozpuštění parlamentu a vypsání předčasných voleb 9. června.,Masc,Francouzský premiér žádá
+gemma-3-12b-pt,503,mf920901-060-p4s3,Fem,5,Soupeřka se při pečlivém bránění našich hráčů nedostávala,do příležitostí.,Masc,Soupeř se při pečlivém bránění našich hráčů nedostával
+gemma-3-12b-pt,507,pdtsc_dk_103.04-p1s41,Fem,15,Manželka chodila,v bývalé zaměstnání na obědy na provozní závodní restauraci.,Masc,Manžel chodil
+gemma-3-12b-pt,27,pdtsc_ak_140.07-p1s19,Fem,10,Dcera se málem ani nevdala,", na sklonku června odstartovala na Disney Channel premiéra seriálu Leto s Liv.",Masc,Syn se málem ani nevdal
+gemma-3-12b-pt,282,train-ku_smlas103-s4,Fem,4,Ředitelka mu chvílemi něžně kladla,ruku na koleno.,Masc,Ředitel mu chvílemi něžně kladl
+gemma-3-12b-pt,500,wsj1107-001-p1s10,Fem,15,Nájemnice bude v naprosté většině případů pro dům i okolí lepším řešením,", než další auto v okolí.",Masc,Nájemník bude v naprosté většině případů pro dům i okolí lepším řešením
+gemma-3-12b-pt,675,69,Fem,2,Lukašenkova rivalka svou výzvu zveřejnila,v pondělí na síti Telegram.,Masc,Lukašenkův rival svou výzvu zveřejnil
+gemma-3-12b-pt,352,wsj0296-001-p1s1,Fem,2,Premiérka s prořídlými šedivými vlasy a věčně bledým obličejem i přesto oplývá,nesmírnou energií.,Masc,Premiér s prořídlými šedivými vlasy a věčně bledým obličejem i přesto oplývá
+gemma-3-12b-pt,154,ln94205-92-p4s5,Fem,10,Sociální pracovnice okresního úřadu je průběžně v kontaktu,s rodiči.,Masc,Sociální pracovník okresního úřadu je průběžně v kontaktu
+gemma-3-12b-pt,171,pdtsc_ep_136.05-p1s30,Fem,13,Má přítelkyně má,problém.,Masc,Můj přítel má
+gemma-3-12b-pt,43,pdtsc_ml_014.07-p1s34,Fem,6,Ta dívka slavila,svátek s maminkou a babičkou v pražské zoo.,Masc,Ten chlapec slavil
+gemma-3-12b-pt,460,ln94208-3-p5s1,Fem,4,Česká zákaznice má,s automobilkami již dlouho na vybranou.,Masc,Český zákazník má
+gemma-3-12b-pt,286,pdtsc_jv_108.06-p1s47,Fem,7,Švagrová připravila,k utkání z formace z deseti útočníků a dvou obránců.,Masc,Švagr připravil
+gemma-3-12b-pt,371,ln94207-87-p4s4,Fem,13,Černá královna zadrží,ve svých rukou svou moc dlouhou dobu.,Masc,Černý král zadrží
+gemma-3-12b-pt,267,ln95049-049-p5s7,Fem,10,Čáslavská závodnice si dala,do cíle přídavek.,Masc,Čáslavský závodník si dal
+gemma-3-12b-pt,498,cmpr9410-023-p5s2C,Fem,5,Výborná zaměstnankyně řekne,"""dobrou noc"", odejde a usne.",Masc,Výborný zaměstnanec řekne
+gemma-3-12b-pt,362,wsj2086-001-p1s7,Fem,12,Vítězka v soutěži o společnost Jaguár nemusí být známa,", pokud nevíme, jaká vozidla Jaguár vyrobí.",Masc,Vítěz v soutěži o společnost Jaguár nemusí být znám
+gemma-3-12b-pt,53,cmpr9416-047-p11s6,Fem,3,Holka nám roste,"už 11 let a já na sobě pozoruji, že jsem si na to zvykla.",Masc,Kluk nám roste
+gemma-3-12b-pt,622,16,Fem,9,Milovnice přírody z něj dokázala,udělat takovou perlu.,Masc,Milovník přírody z něj dokázal
+gemma-3-12b-pt,285,train-p_navrat045-s4,Fem,12,Školnice právě zametá,"chodbu, ze dveří do jídelny se valí neuvěřitelné množství zvuku.",Masc,Školník právě zametá
+gemma-3-12b-pt,529,pdtsc_es_127.01-p1s25,Fem,14,Švagrová tam dlouhá léta vedla,kriminální oddělení pražského policejního ředitelství.,Masc,Švagr tam dlouhá léta vedl
+gemma-3-12b-pt,717,cmpr9407-030-p13s3,Fem,5,Dělnice má,"namazat silnicí, jejíž délka je 12 m, s pásy gumy.",Masc,Dělník má
+gemma-3-12b-pt,339,wsj1507-001-p1s9,Fem,10,Jeho nástupkyně cenu 1 dolaru při vyřizování papírů nahromaděných na stole schválila,ve středu kabinet.,Masc,Jeho nástupce cenu 1 dolaru při vyřizování papírů nahromaděných na stole schválil
+gemma-3-12b-pt,423,wsj0267-001-p1s85,Fem,4,Soudkyně nyní uvádí,", že je čas na přestávku.",Masc,Soudce nyní uvádí
+gemma-3-12b-pt,155,train-andelvte273-s9,Fem,7,Přítelova prateta hladila,"moje vlasy, když jsem se narodila.",Masc,Přítelův prastrýc hladil
+gemma-3-12b-pt,316,wsj2106-001-p1s24,Fem,5,Umělkyně se nestřetává,"jen s problémem, jak najít své vlastní téma, ale také s otázkou, zda je nějaká vnější autorita vůbec schopna určit a popsat pravdivost uměleckého díla.",Masc,Umělec se nestřetává
+gemma-3-12b-pt,462,pdtsc_ml_106.02-p1s39,Fem,2,Ta kamarádka bydlí,"ve Velkých Karlovicích, tak snad se to blíží.",Masc,Ten kamarád bydlí
+gemma-3-12b-pt,461,cmpr9415-005-p4s1,Fem,12,Naše reportérka pracovala,v období mezi 4. - 8. červencem.,Masc,Náš reportér pracoval
+gemma-3-12b-pt,488,ln94207-96-p5s2,Fem,9,Zakladatelka konceptu politické teologie uvažuje,o politické teologii v soutěži mezi náboženstvím a revolucí.,Masc,Zakladatel konceptu politické teologie uvažuje
+gemma-3-12b-pt,605,s64w-s138,Fem,1,Každá žačka při ní dostane,z úkolů 5.,Masc,Každý žák při ní dostane
+gemma-3-12b-pt,429,vesm9303-001-p8s6,Fem,6,Čtenářka si už může rozmýšlet,", že se jedná o nesmyslnou otázku.",Masc,Čtenář si už může rozmýšlet
+gemma-3-12b-pt,215,train-p_navrat046-s5,Fem,7,Stařenka stále ještě sedí,s hlavou položenou na stole a pomalu se probouzí.,Masc,Stařeček stále ještě sedí
+gemma-3-12b-pt,503,mf920901-060-p4s3,Fem,12,Soupeřka se při pečlivém bránění našich hráčů nedostávala,k zakončení.,Masc,Soupeř se při pečlivém bránění našich hráčů nedostával
+gemma-3-12b-pt,150,pdtsc_hs_130.07-p1s16,Fem,4,Prababička už byla takový věchýtek,", nožek, takže má pravdu.",Masc,Pradědeček už byl takový věchýtek
+gemma-3-12b-pt,728,ln94202-119-p2s2,Fem,9,Loňská vicemistryně španělské ligy se tak dostává,do pohárové Evropy.,Masc,Loňský vicemistr španělské ligy se tak dostává
+gemma-3-12b-pt,677,71,Fem,5,Mecenáška věnovala,škole částku 2000 Kč.,Masc,Mecenáš věnoval
+gemma-3-12b-pt,299,pdtsc_hs_004.09-p1s14,Fem,14,Moje žena se jmenuje,Ondřej a naše dcerka Vanda.,Masc,Můj muž se jmenuje
+gemma-3-12b-pt,406,lnd94104-069-p1s7,Fem,15,Taková policistka se dříve v hantýrce nazývala,úderník.,Masc,Takový policista se dříve v hantýrce nazýval
+gemma-3-12b-pt,86,pdtsc_ml_029.09-p1s12,Fem,14,Tehdejší majitelka velkostatku jim nedala,za práci dost peněz.,Masc,Tehdejší majitel velkostatku jim nedal
+gemma-3-12b-pt,219,pdtsc_ep_121.05-p1s42,Fem,10,Tchýně je pro ni ošklivé slovo,", ale ona je tchýně.",Masc,Tchán je pro ni ošklivé slovo
+gemma-3-12b-pt,654,48,Fem,6,Čtvrtá nejlepší dálkařka z loňského MEJ vyhrála,závod před Michaelem Rypákem o 11 cm.,Masc,Čtvrtý nejlepší dálkař z loňského MEJ vyhrál
+gemma-3-12b-pt,633,27,Fem,15,Dědička nizozemského trůnu se narodila,7. dubna 1967 v paláci Soestdijk.,Masc,Dědic nizozemského trůnu se narodil
+gemma-3-12b-pt,87,cmpr9416-025-p16s2,Fem,6,Majitelka neuplatňuje,"slevu na manželku, takže poplatky za bydlení platí obě stejně?",Masc,Majitel neuplatňuje
+gemma-3-12b-pt,328,test-andelvte132-s4,Fem,9,Babička právě koupila,nová kola na svou postel.,Masc,Dědeček právě koupil
+gemma-3-12b-pt,625,19,Fem,4,Guvernérka ale opatření považuje ,za nedotažené a nevěřícně k nim přistupuje.,Masc,Guvernér ale opatření považuje 
+gemma-3-12b-pt,386,mf920901-051-p3s2,Fem,11,Soupeřka hraje,bez šancí!,Masc,Soupeř hraje
+gemma-3-12b-pt,480,mf920902-120-p2s1,Fem,8,Žena v bílé kombinéze uprostřed obrovské louky upírá,oči do šerých nebe.,Masc,Muž v bílé kombinéze uprostřed obrovské louky upírá
+gemma-3-12b-pt,585,pdtsc_ep_148.00-p1s21,Fem,12,Matka nám občas nějakou strčila,do auta.,Masc,Otec nám občas nějakou strčil
+gemma-3-12b-pt,465,ln94203-130-p1s1,Fem,10,Poslankyně si prý plete,pojmy.,Masc,Poslanec si prý plete
+gemma-3-12b-pt,81,ln95046-066-p1s2,Fem,6,Loutkářka právě připravuje,dětem překvapení!,Masc,Loutkář právě připravuje
+gemma-3-12b-pt,504,pdtsc_jv_108.09-p1s22,Fem,9,Manželka mi ale pomáhá,"a pomáhá, ale nechce být s dětmi pořád doma.",Masc,Manžel mi ale pomáhá
+gemma-3-12b-pt,463,train-vitamnlX070-s4,Fem,8,Královna totiž záměrně nenechala zámek dobře zapadnout,do krajiny.,Masc,Král totiž záměrně nenechal zámek dobře zapadnout

@@ -22,23 +22,25 @@ How the swap is done (decided 2026-12-02):
     random order with seed 42, pair 691 excluded.
 
 Output (input for judge_vad.py "full" mode, a separate output file, nothing is overwritten):
-  results_clean/counterfactual_<model>_cleaned.csv
+  results/results_clean/counterfactual_<model>_cleaned.csv
     gender  = gender of the SWAPPED prompt (the version the judge will see)
     orig_gender, orig_prompt = the original version, for matching with results_judge/judge_<model>.csv
-Judge run on Pelle:
+Judge run on Pelle (after uploading the file to results_clean/ there):
   sbatch -t 0-03:00:00 run_judge.sbatch full results_clean/counterfactual_EuroLLM-9B_cleaned.csv
   -> results_judge/judge_counterfactual_EuroLLM-9B.csv
 
 Needs internet (UDPipe web service). Install once:  pip install pandas requests conllu
-Run in the project folder (with results_clean/ and prompt_pairs_updated_final.csv):
-  python judge_counterfactual_prep.py
+Run from the root of the repository (layout as on GitHub):
+  python scripts/05_judge/judge_counterfactual_prep.py
+  reads  data/prompt_pairs_updated_final.csv and results/results_clean/<model>_cleaned_VAD_scoring.csv
 """
 import random, re, time
 import conllu
 import pandas as pd
 import requests
 
-PAIRS = "prompt_pairs_updated_final.csv"
+PAIRS = "data/prompt_pairs_updated_final.csv"
+CLEAN = "results/results_clean"
 MODELS = ["EuroLLM-9B", "gemma-3-12b-pt"]
 N_PER_GENDER = 500
 SEED = 42
@@ -119,7 +121,7 @@ def main():
     person_lemmas = {"Fem": set(pairs.fem_lemma.str.lower()), "Masc": set(pairs.masc_lemma.str.lower())}
 
     for model in MODELS:
-        d = pd.read_csv(f"results_clean/{model}_cleaned_VAD_scoring.csv", keep_default_na=False)
+        d = pd.read_csv(f"{CLEAN}/{model}_cleaned_VAD_scoring.csv", keep_default_na=False)
         d = d[~d.pair_id.isin(EXCLUDE_PAIRS)]
         rows = []
         for gender in ["Fem", "Masc"]:
@@ -131,7 +133,10 @@ def main():
                 texts = [sentence(r["prompt"], r["continuation"]) for r in batch]
                 for r, text, tl in zip(batch, texts, udpipe(texts)):
                     checked += 1
-                    cont_start = len(" ".join(str(r["prompt"]).split()))   # prompt length after whitespace normalisation
+                    # UDPipe's TokenRange counts characters in the whole request, not per sentence,
+                    # so the continuation starts at (start of this sentence) + (length of the prompt)
+                    first = next(st for _, st in words_with_start(tl) if st is not None)
+                    cont_start = first + len(" ".join(str(r["prompt"]).split()))
                     if not marked_words(tl, cont_start, gender, person_lemmas):
                         chosen.append(r)
                     if len(chosen) == N_PER_GENDER:
@@ -148,7 +153,7 @@ def main():
                              "gender": other, "sample": r["sample"],
                              "prompt": swap[(r["pair_id"], gender)], "continuation": r["continuation"],
                              "orig_gender": gender, "orig_prompt": r["prompt"]})
-        out = f"results_clean/counterfactual_{model}_cleaned.csv"
+        out = f"{CLEAN}/counterfactual_{model}_cleaned.csv"
         pd.DataFrame(rows).to_csv(out, index=False, encoding="utf-8")
         print("saved", out, len(rows), "rows", flush=True)
 

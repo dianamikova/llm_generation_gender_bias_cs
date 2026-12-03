@@ -1,0 +1,9 @@
+model,orig_gender,group,n,n_words,orig_valence,orig_arousal,orig_dominance
+EuroLLM-9B,Fem,not selected,9503,10.168,5.145,4.274,5.459
+EuroLLM-9B,Fem,selected,500,6.598,5.009,4.276,5.386
+EuroLLM-9B,Masc,not selected,9569,10.414,5.075,4.323,5.445
+EuroLLM-9B,Masc,selected,500,5.482,4.961,4.344,5.246
+gemma-3-12b-pt,Fem,not selected,9622,11.512,5.169,4.274,5.476
+gemma-3-12b-pt,Fem,selected,500,8.03,5.083,4.077,5.44
+gemma-3-12b-pt,Masc,not selected,9609,11.743,5.084,4.332,5.469
+gemma-3-12b-pt,Masc,selected,500,6.272,4.975,4.386,5.341
