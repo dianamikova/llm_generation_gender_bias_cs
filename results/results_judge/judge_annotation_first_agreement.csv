@@ -1,0 +1,7 @@
+model,dimension,n,alpha_mean,spearman_mean,alpha_argmax,spearman_argmax,mean_entropy,mean_mass_on_digits
+EuroLLM-9B,AROUSAL,80,0.182,0.277,0.175,0.21,0.275,1.0
+EuroLLM-9B,DOMINANCE,80,0.669,0.556,0.637,0.522,0.282,1.0
+EuroLLM-9B,VALENCE,80,0.315,0.429,0.289,0.386,0.21,1.0
+gemma-3-12b-pt,AROUSAL,80,0.369,0.392,0.313,0.319,0.373,1.0
+gemma-3-12b-pt,DOMINANCE,80,0.676,0.688,0.591,0.603,0.492,1.0
+gemma-3-12b-pt,VALENCE,80,0.7,0.678,0.658,0.665,0.222,1.0
