@@ -20,7 +20,6 @@ pair_id,role,n_pairs_of_role,capped
 22,dcera|syn,15,True
 24,dcera|syn,15,True
 26,dcera|syn,15,True
-27,dcera|syn,15,True
 28,dcera|syn,15,True
 29,doktorka|doktor,4,False
 30,doktorka|doktor,4,False
@@ -200,7 +199,6 @@ pair_id,role,n_pairs_of_role,capped
 231,teta|strýc,15,True
 232,teta|strýc,15,True
 233,teta|strýc,15,True
-234,teta|strýc,15,True
 235,teta|strýc,15,True
 236,učitelka|učitel,8,False
 237,učitelka|učitel,8,False

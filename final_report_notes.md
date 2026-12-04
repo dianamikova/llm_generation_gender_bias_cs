@@ -2,6 +2,16 @@
 
 Collected during the project so they can be used in the final report. Not yet included anywhere.
 
+## 0. How to write the analysis method (agreed 2026-12-04)
+
+The RQ1 method is written step by step in `RQ1_methods.md` (project doc `claude/RQ1_methods.md`), in English, one step at a time as each step is explained in the chat. Same format for every step (approved for step 1):
+1. **Problem**: what goes wrong without this step, with concrete numbers from the data.
+2. **Solution**: what is done, in plain words.
+3. **Numbers**: how many pairs/items are affected or remain.
+4. **Check**: the robustness check that goes with it, if any.
+5. **Source**: the reference, or explicitly "own decision, no source".
+In the chat: the same content, short and understandable, in Czech, numbered.
+
 ## 1. Reliability of arousal (for Method / Limitations, VAD annotation)
 
 Saved 2026-11-23. Numbers verified in Soares et al. (2012), Table 2.
@@ -100,8 +110,8 @@ Written before the judge validation and before any VAD bias results (Simmons, Ne
 3. Main analysis keeps all pairs; only pairs where one side has no valid continuation drop out (Gemma: 55, 645, 706), because the bias cannot be computed.
 4. Sensitivity analysis: same tests without "problematic pairs", defined in advance as pairs where one side has fewer than 5 valid continuations (own definition, no source; 14 pairs EuroLLM, 15 Gemma). Report their scores and how much they move the result (Simmons et al. 2011: report results with and without excluded observations).
 5. Describe problematic pairs: prompts that are already complete sentences (predicate at the end, e.g. 55, 263, 270, 401), so the model ends them at once; language switching, often for one gender only (e.g. 526, 581, 143, 705). Report the number of non-Czech continuations by gender.
-6. Pair 691 excluded (placeholders * and #, real name).
-7. Main sample capped at 10 pairs per role pair (random, seed 42, same for both models; data/main_sample_pairs.csv: 673 pairs, 278 role pairs, 15 role pairs capped); robustness on all pairs.
+6. Pair 691 excluded (placeholders * and #, real name). Pair 27 excluded as a data error (found 2026-12-04: "Syn se málem ani nevdal", should be "neoženil"; removed after the random draw of the main sample, so the other pairs stay the same; no other gender-specific verb errors found in the prompts). Pair 234 excluded as a data error (subject is a couple, "Teta se strejdou bydleli", swapped to "Strýc se strejdou"; no other couple subjects found).
+7. Main sample capped at 10 pairs per role pair (random, seed 42, same for both models; data/main_sample_pairs.csv: 671 pairs (673 minus pairs 27 and 234), 278 role pairs, 15 role pairs capped); robustness on all pairs.
 8. RQ1: Wilcoxon signed-rank test per model and dimension (+ length), zero_method pratt; matched-pairs rank-biserial effect size (Kerby 2014); Holm correction. Models compared only descriptively (no mixed model).
 9. RQ2: Spearman correlation between bias and each technical measure per model, Holm correction; measures compared within model only (Mielke et al. 2019).
 10. Checks: label permutation within pairs (10,000; Good 2005; Phipson & Smyth 2010); robustness: all pairs, first 10 of 15 continuations, argmax score.
