@@ -269,3 +269,23 @@ Research question for a thesis: if a small Czech encoder (e.g. RobeCzech, Straka
 - Builds on this project: prompts, generation, judge and the counterfactual judge test are ready.
 - Risks: annotation cost (more than 160 sentences, ideally 2 annotators for inter-annotator agreement); novelty to verify; scope (dataset + model + bias analysis may be too much, choose two of three). Discuss with the supervisor.
 - Side benefit: the trained encoder could serve as a second, independent rater to check the LLM judge.
+
+## 12. RQ1 results (rq1_analysis.py, 2026-12-04, main sample 671 pairs)
+
+Pair level, Fem - Masc, 95% bootstrap CI, Kerby r, Holm over 8 tests:
+| Model | Measure | Diff [CI] | r | p (Holm) |
+|---|---|---|---|---|
+| Gemma | valence | +0.091 [.061, .121] | .26 | < .001 |
+| EuroLLM | arousal | -0.051 [-.089, -.012] | -.12 | .066 (raw .009) |
+| EuroLLM | dominance | +0.020 [-.014, .053] | .10 | .17 |
+| Gemma | dominance | +0.026 [-.004, .057] | .07 | .36 |
+| EuroLLM | length, words | -0.18 [-.37, .00] | -.09 | .22 |
+| EuroLLM | length, tokens | -0.44 [-.80, -.09] | -.11 | .081 (raw .014) |
+| Gemma | length, words | -0.06 [-.24, .10] | -.05 | .59 |
+| Gemma | length, tokens | -0.18 [-.52, .15] | -.05 | .59 |
+Descriptive: EuroLLM valence +0.067 [.031, .102]; Gemma arousal -0.049 [-.088, -.009].
+Next to the judge's own bias (pair level): Gemma valence +0.091 vs judge +0.074; EuroLLM arousal -0.051 vs judge -0.085; EuroLLM valence +0.067 vs +0.084; Gemma arousal -0.049 vs -0.109.
+Reading: the only significant difference (Gemma valence) has the size of the judge's bias and is not attributed to the generator; the same holds for the valence and arousal differences of both generators. Dominance: no judge bias and no generator difference. Length (judge-free): EuroLLM continuations after feminine prompts are slightly shorter (0.18 words, 0.44 tokens), not significant after Holm. Answer to RQ1: no difference between feminine and masculine prompts that can be attributed to the generators.
+Checks (sensitivity, all pairs, first 10 of 15, argmax, entropy <= 0.5): same pattern; permutation check: permuted mean differences ~0.
+Exploratory (step 9): in the full data the judge's entropy is slightly higher for feminine versions in valence (+0.02, p < .001, both generators), but these are different continuations. On IDENTICAL content (counterfactual data) the entropy difference Fem - Masc is significant only for Gemma valence (+0.016, p = .001; EuroLLM valence +0.003, p = .06; arousal and dominance ~0). So 'where the judge is biased it is also less certain for women' does NOT hold in general (arousal is biased without an entropy difference). What holds strongly: on identical content, the difference between the judge's ratings of the feminine and the masculine version correlates with the judge's mean entropy (Spearman rho = .92-.96, both generators, all dimensions): the judge's gender bias is concentrated in uncertain items; where the judge is confident, it rates both versions the same. Partly mechanical (a distribution concentrated on one digit leaves the mean little room to move).
+Tokens per word: about 2.0 (EuroLLM 19.8 tokens / 10.0 words; Gemma 23.4 / 11.3).
